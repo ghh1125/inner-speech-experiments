@@ -16,6 +16,10 @@ Use `--figure fig03` for Figure 3 or `--panel 3a` for a single panel. Add `--pre
 
 The runner downloads public datasets and selects examples before inference. The commands `python run_experiments.py` and `python -m src.rerun` use the same entry point.
 
+## Figure 2
+
+The [Figure 2 walkthrough](../../results/fig02-composition/README.md#reproduce-figure-2) gives the dependencies, model settings and commands for panels 2a–d. Use `--figure fig02 --offline --plots` to recalculate published results. For a fresh run, add `--plots` to `--figure fig02 --execute --run-id fig2`. To replot the completed run, omit `--execute`. New measurements stay in `build/reruns/fig2/`.
+
 ## Figure S1
 
 Use `python -m src.experiments --offline --figure s1 --plots` to rebuild the [appendix figure](../../results/appendix/README.md) from published observations. A fresh run of panel 2c also writes `figure-s1.csv` beside `language-preference.csv` using the same generated messages. Rendering requires all 36 model–language groups. For a complete run named `my-run`, use the following command.
@@ -64,6 +68,28 @@ Set the base URL including `/v1`. Configure keys through the environment. Use `-
 | 6b | [safety](fig06_safety/safety.py), [judges](fig06_safety/judges.py), [metrics](fig06_safety/metrics.py) | ASR and positive agreement F1 across AdvBench, HarmBench, StrongREJECT and SORRY-Bench |
 
 Panel 4a is an annotated example and requires no model inference. The [download code](resources.py) selects datasets and checkpoints for each panel. The [training scripts](fig05_formation/foundation/) cover the pilot and stages A, B, B0 and C.
+
+## Run one figure from public data
+
+Use the [Figure 2 instructions](../../results/fig02-composition/README.md#reproduce-figure-2) for language and notation. For Figures 3–5, install the dependencies and configure the services described under [full runs](#full-runs). In a Bash shell, choose one figure and prepare the inputs. Use a new run ID for each configuration.
+
+```bash
+figure=fig03  # fig03, fig04 or fig05
+options=(--figure "$figure")
+if [[ "$figure" == fig05 ]]; then options+=(--train); fi
+python -m src.experiments "${options[@]}" --prepare --with-weights
+python -m src.experiments "${options[@]}" --check
+```
+
+**Preparing Figure 5 with `--train` builds the training corpus.** Use the resource estimates below before starting. For existing foundation checkpoints, replace `--train` with `--foundation /path/to/prepared/tree`. Figure 3 requires a LoCoMo judge for 3a and token usage reporting for 3c. Figure 4 requires the taggers and semantic models. Panel 4a uses the annotated example.
+
+Only launch the following command when the required providers or GPUs are available. It can incur substantial costs.
+
+```bash
+python -m src.experiments "${options[@]}" --execute --run-id "$figure-01"
+```
+
+Figures 3–5 write **new measurements** under `build/reruns/`. Their published plotting commands read the released cohorts. Running an offline plot after an experiment will still draw the published results. For example, the released 3e plot uses 99 paired AirDialogue scenarios while the fresh sampler starts with 100.
 
 ## Figure 6 on a local GPU
 

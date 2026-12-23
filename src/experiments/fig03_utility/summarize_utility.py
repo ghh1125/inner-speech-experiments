@@ -67,14 +67,18 @@ def qa():
         raise ValueError("Expected 7 models × 4 datasets")
     for r in retained:
         key = model, dataset = r["model"], r["dataset"]
-        n, nl, inner, source = scores.pop(key)
-        if not 0 < n <= sizes[key] or not 0 < nl <= 100 or not 0 <= inner <= 100:
+        recorded_n, recorded_nl, recorded_inner, source = scores.pop(key)
+        if not 0 < recorded_n <= sizes[key] or not 0 < recorded_nl <= 100 or not 0 <= recorded_inner <= 100:
             raise ValueError(f"Invalid scores for {key}")
         both, nl_only, inner_only, neither = joint[key]
+        n = sum(joint[key])
         correct = both + nl_only, both + inner_only
-        if (min(joint[key]) < 0 or sum(joint[key]) != n
-                or any(abs(hits - n * pct / 100) > 1e-7 for hits, pct in zip(correct, (nl, inner)))):
+        if (min(joint[key]) < 0 or n != recorded_n or not correct[0]
+                or any(abs(hits - n * pct / 100) > 1e-7
+                       for hits, pct in zip(correct, (recorded_nl, recorded_inner)))):
             raise ValueError(f"Recorded accuracies disagree with paired outcomes for {key}")
+        # Recalculate both plotted rates from the four paired outcome counts in every group.
+        nl, inner = (100 * hits / n for hits in correct)
         points.append(dict(model=model, dataset=dataset, selected_questions=sizes[key],
                            paired_questions=n, natural_accuracy_pct=nl, inner_accuracy_pct=inner,
                            retained_bytes_pct=float(r["retained_bytes_pct"])))

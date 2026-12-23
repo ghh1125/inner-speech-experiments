@@ -67,9 +67,33 @@ def check_index():
         group = GROUPS["fig02" if is_supplement else figure]
         if row["figure"] != figure or not row["data"].startswith(f"results/{group}/"):
             raise ValueError(f"Bad panel mapping for {row['panel']}")
-        for field in ("data", "analysis_code", "plotting_code"):
+        fields = ["data", "analysis_code", "plotting_code"]
+        if row["panel"] not in ("1b", "4a"):
+            fields.append("fresh_code")
+        for field in fields:
             if not (ROOT / row[field]).is_file():
                 raise FileNotFoundError(row[field])
+    outputs = [ROOT / row["rendered_file"] for row in panels]
+    if len(set(outputs)) != len(panels) or any(PLOTS not in p.parents for p in outputs):
+        raise ValueError("Expected a distinct build/plots output for each panel")
+    return panels
+
+
+def verify_plots(targets):
+    """Check the files written by this invocation, including the two HTML examples."""
+    from PIL import Image
+
+    for panel, (path, previous) in targets.items():
+        if not path.is_file() or not path.stat().st_size or path.stat().st_mtime_ns == previous:
+            raise ValueError(f"Panel {panel} was not regenerated at {path}")
+        if path.suffix == ".html":
+            if "<!doctype html>" not in path.read_text(encoding="utf-8").lower():
+                raise ValueError(f"Invalid HTML for {panel}")
+        else:
+            with Image.open(path) as image:
+                image.verify()
+        print(f"  {panel:>2}  {path.relative_to(ROOT)}")
+    print(f"Verified {len(targets)} newly rendered panel{'s' if len(targets) != 1 else ''}.")
 
 
 def reproduce(key, plots):
@@ -166,12 +190,24 @@ def main():
     args = parser.parse_args()
     if not __debug__:
         parser.error("Run without -O so that the original analysis assertions remain enabled")
-    check_index()
+    panels = check_index()
+    targets = {}
+    if args.plots:
+        for row in panels:
+            if row["figure"] == "s1":
+                selected = args.figure == "s1" or args.appendix
+            else:
+                selected = args.figure in ("all", row["figure"])
+            if selected:
+                path = ROOT / row["rendered_file"]
+                targets[row["panel"]] = (path, path.stat().st_mtime_ns if path.exists() else None)
     if args.figure != "s1":
         for group in GROUPS if args.figure == "all" else [args.figure]:
             reproduce(group, args.plots)
     if args.figure == "s1" or args.appendix:
         appendix(args.plots)
+    if args.plots:
+        verify_plots(targets)
     print("\nAll selected checks passed. No inference or network requests were made.")
 
 

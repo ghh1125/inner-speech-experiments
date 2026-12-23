@@ -1,6 +1,7 @@
 """Render Figure 2d from the original model-level weighted shares."""
 import argparse
 import csv
+from math import ceil
 from pathlib import Path
 
 import matplotlib
@@ -21,6 +22,13 @@ def render(source, dest):
     models = [r["model"] for r in rows]
     assert models == ["Gemini", "GPT", "DeepSeek", "Qwen", "GLM", "MiniMax", "Hunyuan", "Doubao"]
     assert sum(int(r["outputs"]) for r in rows) == 7097
+    draw(rows, dest)
+
+
+def draw(rows, dest):
+    models = [r["model"] for r in rows]
+    step = max(1, ceil(max(float(r[k]) for r in rows for k in ("symbols_pct", "emoji_pct")) / 4))
+    ticks = range(0, 4 * step + 1, step)
 
     plt.rcParams.update({"font.family":"sans-serif","font.sans-serif":["Arial","Helvetica","DejaVu Sans"],
                          "pdf.fonttype":42,"font.size":8.2,"text.color":INK,"xtick.color":INK,"ytick.color":INK})
@@ -36,14 +44,14 @@ def render(source, dest):
     fig.legend(handles,["Symbols","Emoji"],loc="center right",bbox_to_anchor=(.987,.941),
                frameon=False,ncol=2,handlelength=.9,handletextpad=.36,columnspacing=1.1,
                prop={"weight":"semibold","size":8.0},borderaxespad=0)
-    ax.set_xlim(-.54,7.55)
-    ax.set_ylim(-.075,4.18)
-    ax.set_yticks(range(5))
-    ax.set_xticks(range(8),models,fontsize=8.3,fontweight="bold")
+    ax.set_xlim(-.54,len(models) - .45)
+    ax.set_ylim(-.075 * step,4.18 * step)
+    ax.set_yticks(ticks)
+    ax.set_xticks(range(len(models)),models,fontsize=8.3,fontweight="bold")
     ax.tick_params(length=0, pad=3)
     ax.spines[:].set_visible(False)
-    ax.hlines(0,-.54,7.55,color="#9EB2A9",lw=.65,zorder=1)
-    ax.vlines(-.54,0,4.10,color="#B0C2B9",lw=.55,zorder=1)
+    ax.hlines(0,-.54,len(models) - .45,color="#9EB2A9",lw=.65,zorder=1)
+    ax.vlines(-.54,0,4.10 * step,color="#B0C2B9",lw=.55,zorder=1)
     labels = []
     for i,r in enumerate(rows):
         symbol,emoji = float(r["symbols_pct"]),float(r["emoji_pct"])
@@ -60,7 +68,7 @@ def render(source, dest):
     fig.canvas.draw()
     inv = ax.transData.inverted()
     bounds = [t.get_window_extent(fig.canvas.get_renderer()).expanded(1.13,1.10).transformed(inv) for t in labels]
-    for y in range(1,5):
+    for y in ticks[1:]:
         left,right = ax.get_xlim()
         for box in sorted((b for b in bounds if b.y0 <= y <= b.y1), key=lambda b:b.x0):
             if box.x0 > left:

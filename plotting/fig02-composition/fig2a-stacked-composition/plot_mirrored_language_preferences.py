@@ -72,6 +72,10 @@ def draw(source, dest, palette_name="fig4d"):
             values[key] = value
             assert counts.setdefault(pair, int(row["valid_outputs"])) == int(row["valid_outputs"])
     assert len(values) == 72 and len(counts) == 36 and sum(counts.values()) == 7097
+    render(values, counts, dest, palette_name)
+
+
+def render(values, counts, dest, palette_name="fig4d", *, fresh=False):
     assert all(
         values[lang, model, ENGLISH] == values[lang, model, RETAINED]
         for lang, model in counts
@@ -85,6 +89,9 @@ def draw(source, dest, palette_name="fig4d"):
         "fig4d": {model: model_color(model)[0] for model in MODEL_COLORS},
     }
     palette = palettes[palette_name]
+    if fresh:
+        selected = {family for _, family in counts}
+        palette = {m: color for m, color in palette.items() if m in selected}
     stem = STEM if palette_name == "original" else f"{STEM}-{palette_name}"
     plt.rcParams.update(
         {
@@ -115,9 +122,11 @@ def draw(source, dest, palette_name="fig4d"):
                     input_language_character_share_pct=b,
                 )
             )
-        if len(data[lang]) != 6:
+        if not fresh and len(data[lang]) != 6:
             raise ValueError("Expected six measured model families for each input language")
-    fig = draw_groups(data, palette, sum(counts.values()), len(counts))
+    if fresh:
+        data = {lang: group for lang, group in data.items() if group}
+    fig = draw_groups(data, palette, sum(counts.values()), len(counts), fresh=fresh)
     dest.mkdir(parents=True, exist_ok=True)
     fig.savefig(dest / f"{stem}.pdf", facecolor="white", transparent=False)
     fig.savefig(dest / f"{stem}.svg", facecolor="white")
@@ -143,7 +152,7 @@ def measure(t, s, f=None, weight="bold"):
 TITLE = "#1F2D2D"
 
 
-def draw_groups(data, colors, total, pairs):
+def draw_groups(data, colors, total, pairs, *, fresh=False):
     W, H, pitch0, gap, bw, angle = 665, 298, 17.95, 10.05, 9.60, 90
     font = None
     ns = min(8.42, 8.42 * 16.46 / measure("88.8", 8.42))
@@ -176,7 +185,7 @@ def draw_groups(data, colors, total, pairs):
 
     # Match the typography, title rule and flat fills of the adjacent panels.
     x0, x1 = 47.5, W - 6.3
-    top, base = 53.0, H - 37.2
+    top, base = 53.0, H - (43.2 if fresh else 37.2)
     middle = (top + base) / 2
     scale = (base - top) / 200.0
     txt(5.7, 15.5, "c", 12.9, TITLE)
@@ -188,7 +197,7 @@ def draw_groups(data, colors, total, pairs):
         box(lx, 30.8, 6.65, 5.95, col, 3)
         txt(lx + 9.3, 36.47, model, legend_size)
         lx += 9.3 + measure(model, legend_size) + 10.2
-    summary = f"{total:,} outputs  ·  {pairs} model–language pairs"
+    summary = f"{total:,} output{'s' if total != 1 else ''}  ·  {pairs} model–language pair{'s' if pairs != 1 else ''}"
     txt(x1, 36.47, summary, 8.16, MUTED, "right", weight="normal")
 
     for i, t in enumerate(["English\ncharacter share (%)", "Input-language\ncharacter share (%)"]):
@@ -207,9 +216,12 @@ def draw_groups(data, colors, total, pairs):
         )
     first = 6 * pitch0 + gap
     widths = [first] + [(x1 - x0 - first) / 5] * 5
-    start = [x0 + sum(widths[:g]) for g in range(6)]
+    if fresh:
+        widths = [(x1 - x0) / len(data)] * len(data)
+        ns = min(ns, 7.1)
+    start = [x0 + sum(widths[:g]) for g in range(len(data))]
     bar = bw
-    for g in [1, 3, 5]:
+    for g in range(1, len(data), 2):
         box(start[g], top, widths[g], base - top, "#F6F9F7", 0)
     for tick in [100, 50, 0, -50, -100]:
         yy = middle - tick * scale
@@ -221,17 +233,17 @@ def draw_groups(data, colors, total, pairs):
     values = []
     for g, (lan, d) in enumerate(data.items()):
         center = start[g] + widths[g] / 2
-        step = (widths[g] - gap) / 6
-        txt(center, base + 14, lan, 9.45, ha="center")
+        step = (widths[g] - gap) / len(d)
+        txt(center, base + (19 if fresh else 14), lan, 9.45, ha="center")
         for j, (model, (a, b, n)) in enumerate(d.items()):
-            x = center + (j - 2.5) * step
+            x = center + (j - (len(d) - 1) / 2) * step
             for sign, v in [(1, a), (-1, b)]:
                 y = middle - sign * v * scale
                 box(x - bar * 0.5, min(y, middle), bar, v * scale, colors[model], 2)
-                if lan == "Japanese" and model == "Qwen" and sign == -1 and v < 0.1:
+                if not fresh and lan == "Japanese" and model == "Qwen" and sign == -1 and v < 0.1:
                     continue  # Keep this measured bar without its callout.
                 else:
-                    label = f"{v:.1f}".rstrip("0").rstrip(".")
+                    label = "<0.1" if fresh and 0 < v < 0.1 else f"{v:.1f}".rstrip("0").rstrip(".")
                     values.append(
                         dict(
                             sign=sign,
@@ -246,7 +258,13 @@ def draw_groups(data, colors, total, pairs):
                             v=v,
                         )
                     )
-    txt((x0 + x1) / 2, base + 27.9, "Input language", 9.65, ha="center")
+    txt((x0 + x1) / 2, H - 9.3, "Input language", 9.65, ha="center")
+    if fresh:
+        # The label offsets below are tuned to the manuscript and its specific values.
+        for point in values:
+            y = point["y"] + (-2.6 if point["sign"] == 1 else 2.6 + ns * 0.72)
+            txt(point["x"], y, point["label"], ns, INK, "center")
+        return fig
     d0 = data["English"]
     for sign in [1, -1]:
         pts = [v for v in values if v["sign"] == sign]

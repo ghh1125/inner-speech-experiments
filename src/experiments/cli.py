@@ -22,6 +22,7 @@ from .core import (
     Stop,
     canonical,
     dump,
+    module,
     read,
     require,
     rows,
@@ -96,7 +97,10 @@ def parser():
         action="store_true",
         help="Recompute from published records with plotting/reproduce_figures.py",
     )
-    p.add_argument("--plots", action="store_true", help="Plot the published --offline results")
+    p.add_argument(
+        "--plots", action="store_true",
+        help="Render --offline results, or Figure 2 from --execute or a completed --run-id",
+    )
     p.add_argument("--appendix", action="store_true", help="Include Figure S1 in --offline mode")
     p.add_argument("--run-id", help="New run name, or the same name to resume in build/reruns/")
     p.add_argument(
@@ -178,10 +182,17 @@ def select(args):
     require(not args.execute or __debug__, "Scientific checks require Python assertions. Disable -O.")
     require("3d" in wanted or args.max_agents == 64, "--max-agents applies to 3d")
     require(not args.appendix or args.offline, "--appendix applies to --offline only")
-    require(
-        not args.plots or args.offline,
-        "--plots is for the published --offline figures. Fresh runs write new tables.",
-    )
+    if args.plots and not args.offline:
+        require(
+            args.figure == "fig02" and not args.panel and not args.prepare,
+            "Use --offline --plots for published figures. Fresh plots require --figure fig02 and all four panels.",
+        )
+        if not (args.execute or args.check):
+            require(args.run_id, "Specify a completed --run-id or use --offline for the published Figure 2.")
+            require(
+                not (args.limit or args.model or args.max_calls),
+                "Replotting uses all observations in the named run. Remove the sampling and call options.",
+            )
     require(
         not args.offline
         or not (
@@ -422,7 +433,7 @@ def main(argv=None):
             cmd = [sys.executable, str(ROOT / "plotting/reproduce_figures.py"), "--figure", args.figure]
             cmd += [k for k, flag in (("--plots", args.plots), ("--appendix", args.appendix)) if flag]
             return subprocess.call(cmd, cwd=ROOT)
-        if not (args.execute or args.check or args.prepare):
+        if not (args.execute or args.check or args.prepare or args.plots):
             for panel in panels:
                 print(f"{panel}  {PANELS[panel]}  [{RESOURCES.get(panel, 'authored example, no inference')}]")
             print(
@@ -430,6 +441,12 @@ def main(argv=None):
             )
             return 0
         ctx = Context(args, panels)
+        if args.plots:
+            fig2 = module("plot_fig02_run", ROOT / "plotting/fig02-composition/plot_run.py")
+            if not (args.execute or args.check):
+                fig2.render(ctx.run)
+                return 0
+            fig2.check_plotting()
         if args.prepare:
             from .resources import prepare
 
@@ -442,6 +459,8 @@ def main(argv=None):
         if args.execute and jobs:
             os.umask(0o077)
             execute(ctx, jobs)
+            if args.plots:
+                fig2.render(ctx.run)
         elif args.check:
             print("Local inputs checked. No paid or GPU inference performed.")
         return 0

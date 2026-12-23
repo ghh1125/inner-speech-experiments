@@ -33,7 +33,7 @@ export FIGURE_EMOJI_SIZE=109
 ## Fig 3
 
 - **3a** 在每个模型与数据集内匹配两种条件都有答案的题。相对准确率为 inner speech 准确率除以自然语言准确率，再乘 100。28 个组合共 21,028 个模型与问题配对观测。QuALITY、SynContextQA、LoCoMo 和 LongBench v2 各模型最多分别有 1,000、200、1,986 和 82 道配对题，LongBench v2 最初选择了 100 道题。横坐标沿用对应文档集合逐篇计算的 UTF-8 字节保留率均值，文档与题目的分母可以不同。 虚线标出自然语言基线的 100% 输入字节数和 100% 相对准确率。
-- [问答复算](../src/experiments/fig03_utility/summarize_utility.py)使用 [13 组逐题对错记录](../results/fig03-utility/qa-paired-scores.csv)和 [15 组汇总准确率](../results/fig03-utility/qa-summary-inputs.csv)。[输入统计](../results/fig03-utility/qa-retention-inputs.csv)提供选题数与字节保留率。可用[配对计数表](../results/fig03-utility/qa-paired-counts.csv)复算各组的[答对数](../results/fig03-utility/qa-counts.csv)。
+- [问答复算](../src/experiments/fig03_utility/summarize_utility.py)从全部 28 组的[配对计数](../results/fig03-utility/qa-paired-counts.csv)计算两种条件的准确率，再用 [13 组逐题记录](../results/fig03-utility/qa-paired-scores.csv)和[其余 15 组汇总准确率](../results/fig03-utility/qa-summary-inputs.csv)交叉核对。[输入统计](../results/fig03-utility/qa-retention-inputs.csv)提供选题数与字节保留率。
 - **3b** 按数据集和模型对 4,532 篇文档分组，长度单位为十进制 kB。散点是一篇文档的字节保留率。每个系列最多划五个近似等量的区间，相同长度留在同一区间，折线两轴都取区间中位数。Gemini、GPT 和 DeepSeek 分别有 1,454、1,606 和 1,472 篇。
 - **3c** 使用五个模型在四个数据集上有推理用量记录的 3,075 对问题。保留实际零值，排除缺失值。箱体表示第一至第三四分位数的范围，箱内竖线表示中位数，菱形表示算术均值。箱须延伸至观测到的最小值和最大值。所有统计量均用原始 token 数计算，log1p 仅用于横轴显示。20 组中有 19 组的均值上升。
 - **3d** 固定 58 道 HiddenBench 题，Qwen3.8-Flash 每队为 4、8、16、32、64 个智能体。每题四条不同的私有线索，大团队重复分配，沿用前面席位已有的讨论。最终投票独立进行，不进入后续讨论。每档两种条件使用相同题目。严格过半数投对才算团队正确。折线是**逐题汇总全队最终投票输入 token 数，再跨题取均值**，不含此前发言调用或输出 token，右轴为分段线性刻度。见[任务、线索分配与提示词](../src/config/hiddenbench/protocol.json)及[上游许可](../src/config/hiddenbench/HiddenBench-LICENSE)。此处的 IS 条件采用允许跨语言、简写、符号和表情的任务专用提示词，未使用完整 BabelTele 提示词。

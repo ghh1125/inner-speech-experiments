@@ -1,0 +1,11 @@
+# Figure 2 from public articles, including language identification and plotting.
+-r ../../../requirements-analysis.txt
+numpy>=1.26,<2
+requests>=2.31
+tqdm
+regex
+emoji>=2.15,<3
+unicodedataplus
+markdown-it-py
+fasttext
+lingua-language-detector

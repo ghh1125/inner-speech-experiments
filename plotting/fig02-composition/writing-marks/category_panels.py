@@ -83,12 +83,23 @@ def category_counts(path, labels):
     return {category: sum(items.values()) for category, items in counts.items()}
 
 
+def emoji_font():
+    apple = "/System/Library/Fonts/Apple Color Emoji.ttc"
+    noto = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+    path = os.getenv("FIGURE_EMOJI_FONT", apple if Path(apple).is_file() else noto)
+    size = os.getenv("FIGURE_EMOJI_SIZE", "109" if "NotoColorEmoji" in path else "160")
+    try:
+        return ImageFont.truetype(path, int(size))
+    except OSError as exc:
+        raise ValueError(
+            f"Cannot open {path} at size {size}. Install a color emoji font or set "
+            "FIGURE_EMOJI_FONT and FIGURE_EMOJI_SIZE. See plotting/README.md."
+        ) from exc
+
+
 def emoji_icons(labels):
     glyphs = [s for _, examples in labels.values() for s in examples]
-    font = ImageFont.truetype(
-        os.getenv("FIGURE_EMOJI_FONT", "/System/Library/Fonts/Apple Color Emoji.ttc"),
-        int(os.getenv("FIGURE_EMOJI_SIZE", "160")),
-    )
+    font = emoji_font()
     result = {}
     bitmap = None
     for glyph in glyphs:
@@ -122,7 +133,7 @@ def draw_panel(ax, letter, title, labels, counts, bar_color, icons=None):
     ax.set_axis_off()
     left, right, x0, x1 = 5.7, 291.3, 109.1, 179.7
     marks = (222.7, 242.8, 262.9, 283)
-    track, ink = ("#E3EFEA", EDGES[1]) if icons else ("#EFEBF2", SYMBOL_INK)
+    track, ink = ("#E3EFEA", EDGES[1]) if icons is not None else ("#EFEBF2", SYMBOL_INK)
 
     def text(x, y, value, size, color=INK, ha="left", **kwargs):
         ax.text(
@@ -144,17 +155,21 @@ def draw_panel(ax, letter, title, labels, counts, bar_color, icons=None):
     text(left, 15.5, letter, 12.2)
     text(20.6, 15.5, title, 12)
     line(left, 21, right, 21, "#D2DCD7", 0.47)
+    total = sum(counts.values())
+    if not total:
+        text(left, 43, "No occurrences in this run.", 9, MUTED)
+        return
+    maximum = next(p for p in (25, 50, 75, 100) if max(counts.values()) * 100 <= p * total)
     text(left, 31.5, "Category", 8.48)
     text(x0, 31.5, "Occurrence share", 8.25)
     text(sum(marks) / 4, 31.5, "Examples", 8.48, ha="center")
     line(left, 35.5, right, 35.5, "#B9CCC5", 0.46)
-    for x, tick in ((x0, "0"), ((x0 + x1) / 2, "12.5"), (x1, "25%")):
+    for x, tick in ((x0, "0"), ((x0 + x1) / 2, f"{maximum / 2:g}"), (x1, f"{maximum}%")):
         text(x, 43.2, tick, 6.55, MUTED, "center")
         line(x, 45.2, x, 175.65)
-    total = sum(counts.values())
     ordered = sorted(counts, key=counts.get, reverse=True)
     pitch = (176.3 - 45.6) / len(ordered)
-    height = 6.55 if icons else 7.65
+    height = 6.55 if icons is not None else 7.65
     size = 8.34
     font = FontProperties(size=size, weight="bold")
     widest = max(TextToPath().get_text_width_height_descent(labels[k][0], font, False)[0] for k in ordered)
@@ -167,11 +182,11 @@ def draw_panel(ax, letter, title, labels, counts, bar_color, icons=None):
         text(left, y + 2.9, label, size)
         share = counts[category] / total * 100
         text(210.9, y + 3, f"{share:.1f}%", 8.65, ink, "right")
-        for pct, color in ((25, track), (share, bar_color)):
+        for pct, color in ((maximum, track), (share, bar_color)):
             ax.add_patch(
                 Rectangle(
                     (x0, y - height / 2),
-                    (x1 - x0) * pct / 25,
+                    (x1 - x0) * pct / maximum,
                     height,
                     facecolor=color,
                     edgecolor="none",
@@ -229,6 +244,11 @@ def render(data, out):
             None,
         ),
     ]
+    save_panels(panels, out)
+
+
+def save_panels(panels, out):
+    out.mkdir(parents=True, exist_ok=True)
     for settings, filename in zip(panels, ["a-emoji-categories", "b-symbol-categories"]):
         fig = plt.figure(figsize=(297 / 72, 180 / 72))
         draw_panel(fig.add_axes([0, 0, 1, 1]), *settings)

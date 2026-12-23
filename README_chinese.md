@@ -41,6 +41,8 @@ python -m src.experiments --figure all
 
 按[运行指南](src/experiments/README.md#run-from-scratch)安装依赖并配置模型。用 `--prepare` 下载数据，`--check` 检查本地环境，`--execute` 执行所选实验。图 5a–c 从头训练时加上 `--train`。全量实验需要 GPU，调用模型接口可能产生费用。
 
+[以图 2 为例](results/fig02-composition/README_chinese.md#复现图-2)，可以从 CNN/DailyMail 和 XL-Sum 下载文章，运行模型并绘制图 2a–d。
+
 ## 实验结果
 
 [图 1b](results/fig01-concept/README_chinese.md) · [图 2](results/fig02-composition/README_chinese.md) · [图 3](results/fig03-utility/README_chinese.md) · [图 4](results/fig04-mechanism/README_chinese.md) · [图 5](results/fig05-formation/README_chinese.md) · [图 6](results/fig06-safety/README_chinese.md) · [附图 S1](results/appendix/README_chinese.md)
@@ -57,3 +59,19 @@ python -m src.experiments --offline --plots --appendix
 ```
 
 表格写入 `build/calculations/`，图表写入 `build/plots/`。字体配置和单图命令见[绘图指南](plotting/README_chinese.md)。
+
+### 按图复现
+
+安装上面的依赖后，可单独运行任意一行。每条命令查验仓库中的统计结果，重新生成所选子图并打印文件路径。图 1a 为手绘示意图，未纳入仓库。
+
+```bash
+python -m src.experiments --offline --plots --figure fig01  # 1b
+python -m src.experiments --offline --plots --figure fig02  # 2a–d
+python -m src.experiments --offline --plots --figure fig03  # 3a–e
+python -m src.experiments --offline --plots --figure fig04  # 4a–d
+python -m src.experiments --offline --plots --figure fig05  # 5a–e
+python -m src.experiments --offline --plots --figure fig06  # 6a–b
+python -m src.experiments --offline --plots --figure s1    # S1
+```
+
+在[索引](results/panels.csv)中，`fresh_code` 指向从公开数据运行实验的代码，`rendered_file` 是离线重绘后的主文件。图 1b 和 4a 导出为 HTML。附图 S1 复用图 2c 的消息。图 3a 的 28 组结果均有配对计数，其中 13 组可直接从公开的逐题评分重新统计。
