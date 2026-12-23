@@ -1,27 +1,66 @@
 # Experiment code
 
-[Figure 1b](../results/fig01-concept/README.md) uses three saved messages and nine responses. Run `python -m src.experiments --offline --figure fig01 --plots` to view them.
+[Run experiments](experiments/README.md) · [Published results](../results/README.md) · [Plotting guide](../plotting/README.md) · [Panel index](../results/panels.csv)
 
-[Run from public data](experiments/README.md) · [Figure S1](appendix/composition.py) · [Reproduce published figures](../plotting/README.md)
+## Code structure
 
-Use the project root as your working directory. Both commands below display the plan without downloading data or contacting models.
+```text
+src/
+├── experiments/                 # Experiment runners and analyses
+│   ├── cli.py                   # Select figures, panels and run modes
+│   ├── resources.py             # Download and verify datasets and weights
+│   ├── core.py                  # Model requests, caching and output files
+│   ├── native.py                # Local model and GPU jobs
+│   ├── shared/                  # Sampling, language detection and dialogue tasks
+│   ├── fig01_concept/           # 1b    Recorded cross-model exchanges
+│   ├── fig02_composition/       # 2a–d  Languages, emoji and symbols
+│   ├── fig03_utility/           # 3a–e  QA, compression, reasoning and agents
+│   ├── fig04_mechanism/         # 4a–d  Word classes, density and similarity
+│   ├── fig05_formation/         # 5a–e  Training and model representations
+│   │   └── foundation/          #       Training stages and representation probes
+│   └── fig06_safety/            # 6a–b  Refusals, attacks and judge agreement
+├── appendix/
+│   └── composition.py           # S1    Character profiles from Figure 2c
+├── config/                      # Datasets, model routes and checkpoints
+│   └── prompts/                 # BabelTele prompt
+├── data/                        # Sample, normalize and match input records
+├── generation/                  # Generate inner speech from source texts
+├── evaluation/                  # Construct QA prompts and score answers
+├── linguistics/                 # Parse text and extract semantic information
+├── utils/                       # File formats and experiment paths
+├── rerun/                       # Compatibility entry point for older commands
+└── verify_results.py            # Check released files and paired QA counts
+```
+
+## Code by figure
+
+| Panels | Main scripts | What they do |
+| --- | --- | --- |
+| 1b | [export_examples.py](experiments/fig01_concept/export_examples.py) | Validate three recorded messages and nine answers. |
+| 2a–d | [composition.py](experiments/fig02_composition/composition.py) · [writing-marks/](experiments/fig02_composition/writing-marks/) | Measure language shares and classify emoji and symbols. |
+| 3a–c | [qa.py](experiments/fig03_utility/qa.py) · [lengths.py](experiments/fig03_utility/lengths.py) | Compare QA accuracy, byte retention and reasoning tokens. |
+| 3d–e | [agents.py](experiments/fig03_utility/agents.py) · [mediation.py](experiments/fig03_utility/mediation.py) | Evaluate same-model scaling and cross-model communication. |
+| 4a | [summarize_mechanism.py](experiments/fig04_mechanism/summarize_mechanism.py) | Count words in the [annotated examples](../results/fig04-mechanism/illustrative-word-units.json). |
+| 4b–d | [wordclasses.py](experiments/fig04_mechanism/wordclasses.py) · [mechanism.py](experiments/fig04_mechanism/mechanism.py) | Measure word-class shares, reference density and similarity to questions. |
+| 5a–c | [formation.py](experiments/fig05_formation/formation.py) · [foundation/](experiments/fig05_formation/foundation/) | Train the model and compare language use, symbol use and representations across checkpoints. |
+| 5d–e | [posttraining.py](experiments/fig05_formation/posttraining.py) · [analyze_semantic_pairs.py](experiments/fig05_formation/analyze_semantic_pairs.py) | Compare base and post-trained models on comprehension and inner-speech generation. |
+| 6a–b | [safety.py](experiments/fig06_safety/safety.py) · [judges.py](experiments/fig06_safety/judges.py) · [metrics.py](experiments/fig06_safety/metrics.py) | Measure refusal, harmfulness detection, attack success and judge agreement. |
+| S1 | [composition.py](appendix/composition.py) | Build the supplementary table from the Figure 2c character profiles. |
+
+## Run from the repository root
+
+Preview the experiment plan without downloading data or calling models.
 
 ```bash
 python -m src.experiments --figure all
-python run_experiments.py --figure fig03
+python -m src.experiments --figure fig03
 ```
 
-| Manuscript | Source directory | Panels |
-| --- | --- | --- |
-| 1b · Cross-model examples | [fig01_concept](experiments/fig01_concept/) | Three recorded messages and nine answers |
-| 2 · Composition | [fig02_composition](experiments/fig02_composition/) | 2a–d · Emoji, symbols and language shares |
-| 3 · Utility | [fig03_utility](experiments/fig03_utility/) | 3a–e · Accuracy, input length, reasoning tokens and multi-agent communication |
-| 4 · Mechanism | [fig04_mechanism](experiments/fig04_mechanism/) | 4b–d · Word classes, retained references and similarity |
-| 5 · Formation | [fig05_formation](experiments/fig05_formation/) | 5a–e · Pretraining, representations and post-training |
-| 6 · Safety | [fig06_safety](experiments/fig06_safety/) | 6a · Refusals and harmfulness flags, 6b · Attack success and judge agreement |
+After installing the [analysis dependencies](../requirements-analysis.txt), verify the published files and redraw a single figure offline.
 
-The [download and model preparation code](experiments/resources.py) uses [dataset specifications](config/sources.json), [local checkpoints](config/checkpoints.json) and [API routes](config/models.json). The [training scripts](experiments/fig05_formation/foundation/) handle panels 5a–c. [QA scoring](evaluation/qa.py) and [safety metrics](experiments/fig06_safety/metrics.py) implement the evaluation rules.
+```bash
+python src/verify_results.py
+python -m src.experiments --offline --figure fig02 --plots
+```
 
-Run `python src/verify_results.py` to check the published files and paired QA counts offline.
-
-Panel 4a is an authored example. Find its rendering code in the [panel index](../results/panels.csv).
+Use `--figure fig01` to view the recorded exchanges in Figure 1b. The [Figure 2 walkthrough](../results/fig02-composition/README.md#reproduce-figure-2) also covers generating new results from public articles.
