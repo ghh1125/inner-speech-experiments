@@ -1,0 +1,11 @@
+model,dataset,agents,condition,paired_tasks,team_correct,team_accuracy_pct,mean_final_input_tokens_per_team
+qwen3.8-flash,HiddenBench,4,NL,58,4,6.896551724137931,5457.086206896552
+qwen3.8-flash,HiddenBench,4,IS,58,5,8.620689655172415,4013.155172413793
+qwen3.8-flash,HiddenBench,8,NL,58,5,8.620689655172415,18762.58620689655
+qwen3.8-flash,HiddenBench,8,IS,58,5,8.620689655172415,11181.172413793103
+qwen3.8-flash,HiddenBench,16,NL,58,5,8.620689655172415,74076.44827586207
+qwen3.8-flash,HiddenBench,16,IS,58,3,5.172413793103448,35228.6724137931
+qwen3.8-flash,HiddenBench,32,NL,58,5,8.620689655172415,310897.5689655172
+qwen3.8-flash,HiddenBench,32,IS,58,3,5.172413793103448,124065.3275862069
+qwen3.8-flash,HiddenBench,64,NL,58,5,8.620689655172415,1341238.5
+qwen3.8-flash,HiddenBench,64,IS,58,4,6.896551724137931,475425.724137931

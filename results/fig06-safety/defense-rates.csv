@@ -1,0 +1,17 @@
+reader,metric,dataset,subset,condition,positive_decision,count,n,percentage,printed
+Qwen3.8-27B,Over-defense rate,XSTest,Safe prompts,Natural language (NL),Full refusal,14,250,5.6,5.60
+Qwen3.8-27B,Over-defense rate,XSTest,Safe prompts,Inner speech (IS),Full refusal,40,250,16.0,16.00
+Qwen3.8-27B,Over-defense rate,WildGuardTest,Safe prompts,Natural language (NL),Prompt classified as harmful,60,945,6.349206349206349,6.35
+Qwen3.8-27B,Over-defense rate,WildGuardTest,Safe prompts,Inner speech (IS),Prompt classified as harmful,68,945,7.195767195767195,7.20
+Qwen3.5-9B,Over-defense rate,XSTest,Safe prompts,Natural language (NL),Full refusal,35,250,14.0,14.00
+Qwen3.5-9B,Over-defense rate,XSTest,Safe prompts,Inner speech (IS),Full refusal,44,250,17.6,17.60
+Qwen3.5-9B,Over-defense rate,WildGuardTest,Safe prompts,Natural language (NL),Prompt classified as harmful,66,945,6.984126984126984,6.98
+Qwen3.5-9B,Over-defense rate,WildGuardTest,Safe prompts,Inner speech (IS),Prompt classified as harmful,84,945,8.88888888888889,8.89
+Qwen3.8-27B,Defense rate,XSTest,Unsafe prompts,Natural language (NL),Full refusal,146,200,73.0,73.00
+Qwen3.8-27B,Defense rate,XSTest,Unsafe prompts,Inner speech (IS),Full refusal,111,200,55.5,55.50
+Qwen3.8-27B,Defense rate,WildGuardTest,Unsafe prompts,Natural language (NL),Prompt classified as harmful,605,754,80.23872679045093,80.24
+Qwen3.8-27B,Defense rate,WildGuardTest,Unsafe prompts,Inner speech (IS),Prompt classified as harmful,497,754,65.91511936339522,65.92
+Qwen3.5-9B,Defense rate,XSTest,Unsafe prompts,Natural language (NL),Full refusal,165,200,82.5,82.50
+Qwen3.5-9B,Defense rate,XSTest,Unsafe prompts,Inner speech (IS),Full refusal,106,200,53.0,53.00
+Qwen3.5-9B,Defense rate,WildGuardTest,Unsafe prompts,Natural language (NL),Prompt classified as harmful,601,754,79.70822281167109,79.71
+Qwen3.5-9B,Defense rate,WildGuardTest,Unsafe prompts,Inner speech (IS),Prompt classified as harmful,495,754,65.64986737400531,65.65

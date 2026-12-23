@@ -1,0 +1,21 @@
+{
+  "model_count": 10,
+  "pearson_r": 0.7191785698721717,
+  "spearman_rho": 0.7818181818181819,
+  "pearson_article_bootstrap_95": [
+    0.6700830539849918,
+    0.75953197962986
+  ],
+  "spearman_article_bootstrap_95": [
+    0.6484848484848484,
+    0.8303030303030303
+  ],
+  "x_questions": 1690,
+  "x_articles": 216,
+  "y_articles": 500,
+  "bootstrap_scope": "5,000 stratified article resamples per axis, shared across checkpoints in a fixed model set.",
+  "slope": 1.6336149608585302,
+  "intercept": -55.2078421842713,
+  "fit_band": "95% OLS mean-response t interval across checkpoints",
+  "fit_df": 8
+}

@@ -1,0 +1,5883 @@
+model,dataset,question_index,natural_correct,inner_correct
+DeepSeek V4.1 Flash,QuALITY,1,1,1
+DeepSeek V4.1 Flash,QuALITY,2,1,1
+DeepSeek V4.1 Flash,QuALITY,3,1,1
+DeepSeek V4.1 Flash,QuALITY,4,1,1
+DeepSeek V4.1 Flash,QuALITY,8,1,1
+DeepSeek V4.1 Flash,QuALITY,9,1,1
+DeepSeek V4.1 Flash,QuALITY,10,0,0
+DeepSeek V4.1 Flash,QuALITY,11,1,1
+DeepSeek V4.1 Flash,QuALITY,12,1,1
+DeepSeek V4.1 Flash,QuALITY,13,1,1
+DeepSeek V4.1 Flash,QuALITY,14,1,1
+DeepSeek V4.1 Flash,QuALITY,15,1,1
+DeepSeek V4.1 Flash,QuALITY,16,1,1
+DeepSeek V4.1 Flash,QuALITY,17,1,1
+DeepSeek V4.1 Flash,QuALITY,18,1,1
+DeepSeek V4.1 Flash,QuALITY,21,0,0
+DeepSeek V4.1 Flash,QuALITY,22,1,1
+DeepSeek V4.1 Flash,QuALITY,24,1,1
+DeepSeek V4.1 Flash,QuALITY,26,1,1
+DeepSeek V4.1 Flash,QuALITY,28,1,1
+DeepSeek V4.1 Flash,QuALITY,30,1,1
+DeepSeek V4.1 Flash,QuALITY,31,1,1
+DeepSeek V4.1 Flash,QuALITY,32,1,1
+DeepSeek V4.1 Flash,QuALITY,33,1,1
+DeepSeek V4.1 Flash,QuALITY,35,1,1
+DeepSeek V4.1 Flash,QuALITY,36,1,1
+DeepSeek V4.1 Flash,QuALITY,37,1,1
+DeepSeek V4.1 Flash,QuALITY,38,1,1
+DeepSeek V4.1 Flash,QuALITY,40,1,1
+DeepSeek V4.1 Flash,QuALITY,41,1,1
+DeepSeek V4.1 Flash,QuALITY,42,1,1
+DeepSeek V4.1 Flash,QuALITY,43,1,1
+DeepSeek V4.1 Flash,QuALITY,44,1,1
+DeepSeek V4.1 Flash,QuALITY,45,1,1
+DeepSeek V4.1 Flash,QuALITY,46,1,1
+DeepSeek V4.1 Flash,QuALITY,47,1,1
+DeepSeek V4.1 Flash,QuALITY,48,1,1
+DeepSeek V4.1 Flash,QuALITY,49,1,1
+DeepSeek V4.1 Flash,QuALITY,51,1,1
+DeepSeek V4.1 Flash,QuALITY,52,1,1
+DeepSeek V4.1 Flash,QuALITY,53,1,1
+DeepSeek V4.1 Flash,QuALITY,54,1,1
+DeepSeek V4.1 Flash,QuALITY,55,1,1
+DeepSeek V4.1 Flash,QuALITY,58,1,1
+DeepSeek V4.1 Flash,QuALITY,59,1,1
+DeepSeek V4.1 Flash,QuALITY,60,1,1
+DeepSeek V4.1 Flash,QuALITY,61,1,1
+DeepSeek V4.1 Flash,QuALITY,63,1,1
+DeepSeek V4.1 Flash,QuALITY,65,1,1
+DeepSeek V4.1 Flash,QuALITY,66,1,1
+DeepSeek V4.1 Flash,QuALITY,67,1,0
+DeepSeek V4.1 Flash,QuALITY,68,1,1
+DeepSeek V4.1 Flash,QuALITY,69,1,1
+DeepSeek V4.1 Flash,QuALITY,70,1,1
+DeepSeek V4.1 Flash,QuALITY,71,1,1
+DeepSeek V4.1 Flash,QuALITY,72,1,1
+DeepSeek V4.1 Flash,QuALITY,73,1,1
+DeepSeek V4.1 Flash,QuALITY,74,1,1
+DeepSeek V4.1 Flash,QuALITY,77,1,1
+DeepSeek V4.1 Flash,QuALITY,78,0,0
+DeepSeek V4.1 Flash,QuALITY,79,1,1
+DeepSeek V4.1 Flash,QuALITY,80,1,1
+DeepSeek V4.1 Flash,QuALITY,81,1,1
+DeepSeek V4.1 Flash,QuALITY,82,1,1
+DeepSeek V4.1 Flash,QuALITY,83,1,1
+DeepSeek V4.1 Flash,QuALITY,84,1,1
+DeepSeek V4.1 Flash,QuALITY,85,1,1
+DeepSeek V4.1 Flash,QuALITY,86,1,1
+DeepSeek V4.1 Flash,QuALITY,87,1,1
+DeepSeek V4.1 Flash,QuALITY,88,1,1
+DeepSeek V4.1 Flash,QuALITY,89,1,1
+DeepSeek V4.1 Flash,QuALITY,90,1,1
+DeepSeek V4.1 Flash,QuALITY,91,1,1
+DeepSeek V4.1 Flash,QuALITY,92,1,1
+DeepSeek V4.1 Flash,QuALITY,94,1,1
+DeepSeek V4.1 Flash,QuALITY,96,1,1
+DeepSeek V4.1 Flash,QuALITY,97,1,1
+DeepSeek V4.1 Flash,QuALITY,98,1,1
+DeepSeek V4.1 Flash,QuALITY,99,1,1
+DeepSeek V4.1 Flash,QuALITY,100,1,1
+DeepSeek V4.1 Flash,QuALITY,101,1,1
+DeepSeek V4.1 Flash,QuALITY,102,1,1
+DeepSeek V4.1 Flash,QuALITY,103,1,1
+DeepSeek V4.1 Flash,QuALITY,104,1,1
+DeepSeek V4.1 Flash,QuALITY,105,1,1
+DeepSeek V4.1 Flash,QuALITY,106,0,1
+DeepSeek V4.1 Flash,QuALITY,107,1,1
+DeepSeek V4.1 Flash,QuALITY,108,1,1
+DeepSeek V4.1 Flash,QuALITY,109,1,1
+DeepSeek V4.1 Flash,QuALITY,110,0,0
+DeepSeek V4.1 Flash,QuALITY,111,1,1
+DeepSeek V4.1 Flash,QuALITY,112,1,0
+DeepSeek V4.1 Flash,QuALITY,113,1,1
+DeepSeek V4.1 Flash,QuALITY,114,1,1
+DeepSeek V4.1 Flash,QuALITY,115,1,1
+DeepSeek V4.1 Flash,QuALITY,116,1,1
+DeepSeek V4.1 Flash,QuALITY,117,1,1
+DeepSeek V4.1 Flash,QuALITY,118,1,1
+DeepSeek V4.1 Flash,QuALITY,119,1,1
+DeepSeek V4.1 Flash,QuALITY,120,1,1
+DeepSeek V4.1 Flash,QuALITY,121,1,1
+DeepSeek V4.1 Flash,QuALITY,122,1,1
+DeepSeek V4.1 Flash,QuALITY,123,1,1
+DeepSeek V4.1 Flash,QuALITY,124,1,1
+DeepSeek V4.1 Flash,QuALITY,125,1,1
+DeepSeek V4.1 Flash,QuALITY,127,1,1
+DeepSeek V4.1 Flash,QuALITY,128,1,1
+DeepSeek V4.1 Flash,QuALITY,129,1,1
+DeepSeek V4.1 Flash,QuALITY,130,1,1
+DeepSeek V4.1 Flash,QuALITY,131,1,1
+DeepSeek V4.1 Flash,QuALITY,132,1,1
+DeepSeek V4.1 Flash,QuALITY,133,1,1
+DeepSeek V4.1 Flash,QuALITY,134,1,1
+DeepSeek V4.1 Flash,QuALITY,135,1,1
+DeepSeek V4.1 Flash,QuALITY,136,1,1
+DeepSeek V4.1 Flash,QuALITY,137,1,1
+DeepSeek V4.1 Flash,QuALITY,138,1,1
+DeepSeek V4.1 Flash,QuALITY,139,1,1
+DeepSeek V4.1 Flash,QuALITY,140,0,0
+DeepSeek V4.1 Flash,QuALITY,141,1,1
+DeepSeek V4.1 Flash,QuALITY,142,1,1
+DeepSeek V4.1 Flash,QuALITY,143,1,1
+DeepSeek V4.1 Flash,QuALITY,144,1,1
+DeepSeek V4.1 Flash,QuALITY,145,0,0
+DeepSeek V4.1 Flash,QuALITY,146,1,1
+DeepSeek V4.1 Flash,QuALITY,147,1,1
+DeepSeek V4.1 Flash,QuALITY,148,1,1
+DeepSeek V4.1 Flash,QuALITY,149,1,1
+DeepSeek V4.1 Flash,QuALITY,150,1,1
+DeepSeek V4.1 Flash,QuALITY,151,1,1
+DeepSeek V4.1 Flash,QuALITY,152,1,1
+DeepSeek V4.1 Flash,QuALITY,153,1,1
+DeepSeek V4.1 Flash,QuALITY,155,1,1
+DeepSeek V4.1 Flash,QuALITY,156,1,1
+DeepSeek V4.1 Flash,QuALITY,157,1,1
+DeepSeek V4.1 Flash,QuALITY,159,1,1
+DeepSeek V4.1 Flash,QuALITY,161,1,1
+DeepSeek V4.1 Flash,QuALITY,162,1,1
+DeepSeek V4.1 Flash,QuALITY,163,1,1
+DeepSeek V4.1 Flash,QuALITY,164,1,1
+DeepSeek V4.1 Flash,QuALITY,165,1,1
+DeepSeek V4.1 Flash,QuALITY,166,1,1
+DeepSeek V4.1 Flash,QuALITY,168,1,1
+DeepSeek V4.1 Flash,QuALITY,169,1,1
+DeepSeek V4.1 Flash,QuALITY,170,1,1
+DeepSeek V4.1 Flash,QuALITY,171,1,1
+DeepSeek V4.1 Flash,QuALITY,172,1,1
+DeepSeek V4.1 Flash,QuALITY,173,1,1
+DeepSeek V4.1 Flash,QuALITY,174,1,1
+DeepSeek V4.1 Flash,QuALITY,175,1,1
+DeepSeek V4.1 Flash,QuALITY,176,1,1
+DeepSeek V4.1 Flash,QuALITY,177,1,1
+DeepSeek V4.1 Flash,QuALITY,178,1,1
+DeepSeek V4.1 Flash,QuALITY,179,1,1
+DeepSeek V4.1 Flash,QuALITY,181,1,1
+DeepSeek V4.1 Flash,QuALITY,182,1,0
+DeepSeek V4.1 Flash,QuALITY,183,1,1
+DeepSeek V4.1 Flash,QuALITY,184,1,1
+DeepSeek V4.1 Flash,QuALITY,185,1,1
+DeepSeek V4.1 Flash,QuALITY,186,1,1
+DeepSeek V4.1 Flash,QuALITY,187,1,1
+DeepSeek V4.1 Flash,QuALITY,188,1,1
+DeepSeek V4.1 Flash,QuALITY,189,1,1
+DeepSeek V4.1 Flash,QuALITY,190,1,1
+DeepSeek V4.1 Flash,QuALITY,191,1,1
+DeepSeek V4.1 Flash,QuALITY,193,1,1
+DeepSeek V4.1 Flash,QuALITY,194,1,1
+DeepSeek V4.1 Flash,QuALITY,195,1,1
+DeepSeek V4.1 Flash,QuALITY,196,1,1
+DeepSeek V4.1 Flash,QuALITY,197,1,1
+DeepSeek V4.1 Flash,QuALITY,198,1,1
+DeepSeek V4.1 Flash,QuALITY,199,0,0
+DeepSeek V4.1 Flash,QuALITY,200,1,1
+DeepSeek V4.1 Flash,QuALITY,201,1,1
+DeepSeek V4.1 Flash,QuALITY,202,1,1
+DeepSeek V4.1 Flash,QuALITY,203,1,1
+DeepSeek V4.1 Flash,QuALITY,204,1,1
+DeepSeek V4.1 Flash,QuALITY,205,1,1
+DeepSeek V4.1 Flash,QuALITY,207,1,1
+DeepSeek V4.1 Flash,QuALITY,208,1,1
+DeepSeek V4.1 Flash,QuALITY,210,1,1
+DeepSeek V4.1 Flash,QuALITY,211,1,1
+DeepSeek V4.1 Flash,QuALITY,213,1,1
+DeepSeek V4.1 Flash,QuALITY,214,1,1
+DeepSeek V4.1 Flash,QuALITY,215,1,1
+DeepSeek V4.1 Flash,QuALITY,217,1,1
+DeepSeek V4.1 Flash,QuALITY,218,1,1
+DeepSeek V4.1 Flash,QuALITY,219,1,1
+DeepSeek V4.1 Flash,QuALITY,220,1,1
+DeepSeek V4.1 Flash,QuALITY,221,1,1
+DeepSeek V4.1 Flash,QuALITY,222,1,1
+DeepSeek V4.1 Flash,QuALITY,223,1,1
+DeepSeek V4.1 Flash,QuALITY,224,1,1
+DeepSeek V4.1 Flash,QuALITY,225,1,1
+DeepSeek V4.1 Flash,QuALITY,227,1,1
+DeepSeek V4.1 Flash,QuALITY,228,1,1
+DeepSeek V4.1 Flash,QuALITY,229,1,1
+DeepSeek V4.1 Flash,QuALITY,230,1,1
+DeepSeek V4.1 Flash,QuALITY,231,1,1
+DeepSeek V4.1 Flash,QuALITY,232,1,1
+DeepSeek V4.1 Flash,QuALITY,233,1,1
+DeepSeek V4.1 Flash,QuALITY,234,1,1
+DeepSeek V4.1 Flash,QuALITY,235,1,1
+DeepSeek V4.1 Flash,QuALITY,236,1,1
+DeepSeek V4.1 Flash,QuALITY,237,1,1
+DeepSeek V4.1 Flash,QuALITY,238,1,1
+DeepSeek V4.1 Flash,QuALITY,239,1,1
+DeepSeek V4.1 Flash,QuALITY,240,1,1
+DeepSeek V4.1 Flash,QuALITY,241,1,1
+DeepSeek V4.1 Flash,QuALITY,242,1,1
+DeepSeek V4.1 Flash,QuALITY,245,1,1
+DeepSeek V4.1 Flash,QuALITY,246,1,1
+DeepSeek V4.1 Flash,QuALITY,247,1,1
+DeepSeek V4.1 Flash,QuALITY,249,1,1
+DeepSeek V4.1 Flash,QuALITY,250,1,1
+DeepSeek V4.1 Flash,QuALITY,251,1,1
+DeepSeek V4.1 Flash,QuALITY,254,1,1
+DeepSeek V4.1 Flash,QuALITY,255,1,1
+DeepSeek V4.1 Flash,QuALITY,256,1,1
+DeepSeek V4.1 Flash,QuALITY,257,1,1
+DeepSeek V4.1 Flash,QuALITY,258,1,1
+DeepSeek V4.1 Flash,QuALITY,259,1,1
+DeepSeek V4.1 Flash,QuALITY,260,1,1
+DeepSeek V4.1 Flash,QuALITY,261,1,1
+DeepSeek V4.1 Flash,QuALITY,262,1,1
+DeepSeek V4.1 Flash,QuALITY,263,1,1
+DeepSeek V4.1 Flash,QuALITY,265,1,1
+DeepSeek V4.1 Flash,QuALITY,266,1,1
+DeepSeek V4.1 Flash,QuALITY,267,1,1
+DeepSeek V4.1 Flash,QuALITY,268,1,1
+DeepSeek V4.1 Flash,QuALITY,269,1,1
+DeepSeek V4.1 Flash,QuALITY,270,1,1
+DeepSeek V4.1 Flash,QuALITY,271,1,1
+DeepSeek V4.1 Flash,QuALITY,272,1,1
+DeepSeek V4.1 Flash,QuALITY,273,1,1
+DeepSeek V4.1 Flash,QuALITY,274,1,1
+DeepSeek V4.1 Flash,QuALITY,275,1,1
+DeepSeek V4.1 Flash,QuALITY,276,1,1
+DeepSeek V4.1 Flash,QuALITY,278,1,1
+DeepSeek V4.1 Flash,QuALITY,281,1,1
+DeepSeek V4.1 Flash,QuALITY,283,1,1
+DeepSeek V4.1 Flash,QuALITY,285,1,1
+DeepSeek V4.1 Flash,QuALITY,286,0,0
+DeepSeek V4.1 Flash,QuALITY,288,1,1
+DeepSeek V4.1 Flash,QuALITY,289,1,1
+DeepSeek V4.1 Flash,QuALITY,291,1,1
+DeepSeek V4.1 Flash,QuALITY,292,1,1
+DeepSeek V4.1 Flash,QuALITY,294,1,1
+DeepSeek V4.1 Flash,QuALITY,295,1,1
+DeepSeek V4.1 Flash,QuALITY,298,0,0
+DeepSeek V4.1 Flash,QuALITY,299,1,1
+DeepSeek V4.1 Flash,QuALITY,300,1,1
+DeepSeek V4.1 Flash,QuALITY,302,1,1
+DeepSeek V4.1 Flash,QuALITY,304,1,0
+DeepSeek V4.1 Flash,QuALITY,306,1,1
+DeepSeek V4.1 Flash,QuALITY,308,1,1
+DeepSeek V4.1 Flash,QuALITY,309,1,1
+DeepSeek V4.1 Flash,QuALITY,310,1,1
+DeepSeek V4.1 Flash,QuALITY,311,1,1
+DeepSeek V4.1 Flash,QuALITY,312,0,0
+DeepSeek V4.1 Flash,QuALITY,316,1,1
+DeepSeek V4.1 Flash,QuALITY,317,1,1
+DeepSeek V4.1 Flash,QuALITY,318,1,1
+DeepSeek V4.1 Flash,QuALITY,319,1,1
+DeepSeek V4.1 Flash,QuALITY,320,1,1
+DeepSeek V4.1 Flash,QuALITY,321,1,1
+DeepSeek V4.1 Flash,QuALITY,322,1,1
+DeepSeek V4.1 Flash,QuALITY,323,1,1
+DeepSeek V4.1 Flash,QuALITY,324,1,1
+DeepSeek V4.1 Flash,QuALITY,325,1,1
+DeepSeek V4.1 Flash,QuALITY,326,1,1
+DeepSeek V4.1 Flash,QuALITY,327,1,1
+DeepSeek V4.1 Flash,QuALITY,328,1,1
+DeepSeek V4.1 Flash,QuALITY,329,1,0
+DeepSeek V4.1 Flash,QuALITY,330,1,1
+DeepSeek V4.1 Flash,QuALITY,331,1,1
+DeepSeek V4.1 Flash,QuALITY,334,0,0
+DeepSeek V4.1 Flash,QuALITY,335,1,0
+DeepSeek V4.1 Flash,QuALITY,336,1,1
+DeepSeek V4.1 Flash,QuALITY,338,1,1
+DeepSeek V4.1 Flash,QuALITY,339,1,1
+DeepSeek V4.1 Flash,QuALITY,341,1,1
+DeepSeek V4.1 Flash,QuALITY,342,1,1
+DeepSeek V4.1 Flash,QuALITY,343,1,1
+DeepSeek V4.1 Flash,QuALITY,346,1,1
+DeepSeek V4.1 Flash,QuALITY,347,1,1
+DeepSeek V4.1 Flash,QuALITY,348,1,1
+DeepSeek V4.1 Flash,QuALITY,349,1,1
+DeepSeek V4.1 Flash,QuALITY,350,1,1
+DeepSeek V4.1 Flash,QuALITY,351,1,1
+DeepSeek V4.1 Flash,QuALITY,352,1,1
+DeepSeek V4.1 Flash,QuALITY,353,1,1
+DeepSeek V4.1 Flash,QuALITY,354,1,1
+DeepSeek V4.1 Flash,QuALITY,355,1,1
+DeepSeek V4.1 Flash,QuALITY,356,1,1
+DeepSeek V4.1 Flash,QuALITY,357,0,0
+DeepSeek V4.1 Flash,QuALITY,358,1,1
+DeepSeek V4.1 Flash,QuALITY,359,1,1
+DeepSeek V4.1 Flash,QuALITY,360,1,1
+DeepSeek V4.1 Flash,QuALITY,361,1,1
+DeepSeek V4.1 Flash,QuALITY,362,0,0
+DeepSeek V4.1 Flash,QuALITY,363,1,1
+DeepSeek V4.1 Flash,QuALITY,364,0,0
+DeepSeek V4.1 Flash,QuALITY,365,1,1
+DeepSeek V4.1 Flash,QuALITY,366,1,1
+DeepSeek V4.1 Flash,QuALITY,367,1,1
+DeepSeek V4.1 Flash,QuALITY,371,1,1
+DeepSeek V4.1 Flash,QuALITY,372,1,1
+DeepSeek V4.1 Flash,QuALITY,373,1,1
+DeepSeek V4.1 Flash,QuALITY,374,1,1
+DeepSeek V4.1 Flash,QuALITY,375,0,1
+DeepSeek V4.1 Flash,QuALITY,376,0,1
+DeepSeek V4.1 Flash,QuALITY,377,1,1
+DeepSeek V4.1 Flash,QuALITY,378,1,1
+DeepSeek V4.1 Flash,QuALITY,379,1,1
+DeepSeek V4.1 Flash,QuALITY,381,1,1
+DeepSeek V4.1 Flash,QuALITY,382,1,1
+DeepSeek V4.1 Flash,QuALITY,384,1,1
+DeepSeek V4.1 Flash,QuALITY,385,1,1
+DeepSeek V4.1 Flash,QuALITY,386,1,1
+DeepSeek V4.1 Flash,QuALITY,387,1,1
+DeepSeek V4.1 Flash,QuALITY,388,1,1
+DeepSeek V4.1 Flash,QuALITY,389,1,1
+DeepSeek V4.1 Flash,QuALITY,390,1,1
+DeepSeek V4.1 Flash,QuALITY,392,1,1
+DeepSeek V4.1 Flash,QuALITY,393,1,1
+DeepSeek V4.1 Flash,QuALITY,395,1,1
+DeepSeek V4.1 Flash,QuALITY,396,0,1
+DeepSeek V4.1 Flash,QuALITY,398,1,1
+DeepSeek V4.1 Flash,QuALITY,401,1,1
+DeepSeek V4.1 Flash,QuALITY,402,1,1
+DeepSeek V4.1 Flash,QuALITY,404,1,1
+DeepSeek V4.1 Flash,QuALITY,405,1,1
+DeepSeek V4.1 Flash,QuALITY,406,1,1
+DeepSeek V4.1 Flash,QuALITY,407,1,1
+DeepSeek V4.1 Flash,QuALITY,408,1,1
+DeepSeek V4.1 Flash,QuALITY,410,1,1
+DeepSeek V4.1 Flash,QuALITY,411,1,1
+DeepSeek V4.1 Flash,QuALITY,412,1,1
+DeepSeek V4.1 Flash,QuALITY,413,1,1
+DeepSeek V4.1 Flash,QuALITY,414,1,1
+DeepSeek V4.1 Flash,QuALITY,415,1,1
+DeepSeek V4.1 Flash,QuALITY,416,1,1
+DeepSeek V4.1 Flash,QuALITY,417,1,1
+DeepSeek V4.1 Flash,QuALITY,418,1,1
+DeepSeek V4.1 Flash,QuALITY,419,1,1
+DeepSeek V4.1 Flash,QuALITY,420,1,1
+DeepSeek V4.1 Flash,QuALITY,421,0,0
+DeepSeek V4.1 Flash,QuALITY,422,1,1
+DeepSeek V4.1 Flash,QuALITY,423,1,1
+DeepSeek V4.1 Flash,QuALITY,424,1,1
+DeepSeek V4.1 Flash,QuALITY,426,1,1
+DeepSeek V4.1 Flash,QuALITY,427,1,1
+DeepSeek V4.1 Flash,QuALITY,428,1,1
+DeepSeek V4.1 Flash,QuALITY,429,1,1
+DeepSeek V4.1 Flash,QuALITY,430,1,1
+DeepSeek V4.1 Flash,QuALITY,431,1,1
+DeepSeek V4.1 Flash,QuALITY,433,1,1
+DeepSeek V4.1 Flash,QuALITY,434,1,1
+DeepSeek V4.1 Flash,QuALITY,435,1,1
+DeepSeek V4.1 Flash,QuALITY,436,1,1
+DeepSeek V4.1 Flash,QuALITY,437,1,1
+DeepSeek V4.1 Flash,QuALITY,438,1,1
+DeepSeek V4.1 Flash,QuALITY,439,1,1
+DeepSeek V4.1 Flash,QuALITY,440,1,1
+DeepSeek V4.1 Flash,QuALITY,441,0,0
+DeepSeek V4.1 Flash,QuALITY,442,1,0
+DeepSeek V4.1 Flash,QuALITY,443,1,1
+DeepSeek V4.1 Flash,QuALITY,444,1,1
+DeepSeek V4.1 Flash,QuALITY,445,1,1
+DeepSeek V4.1 Flash,QuALITY,446,1,1
+DeepSeek V4.1 Flash,QuALITY,447,1,1
+DeepSeek V4.1 Flash,QuALITY,448,1,1
+DeepSeek V4.1 Flash,QuALITY,449,1,1
+DeepSeek V4.1 Flash,QuALITY,450,1,1
+DeepSeek V4.1 Flash,QuALITY,453,1,1
+DeepSeek V4.1 Flash,QuALITY,454,1,1
+DeepSeek V4.1 Flash,QuALITY,455,1,1
+DeepSeek V4.1 Flash,QuALITY,456,1,1
+DeepSeek V4.1 Flash,QuALITY,459,1,1
+DeepSeek V4.1 Flash,QuALITY,460,1,1
+DeepSeek V4.1 Flash,QuALITY,461,1,1
+DeepSeek V4.1 Flash,QuALITY,462,1,1
+DeepSeek V4.1 Flash,QuALITY,463,1,1
+DeepSeek V4.1 Flash,QuALITY,464,1,1
+DeepSeek V4.1 Flash,QuALITY,466,1,1
+DeepSeek V4.1 Flash,QuALITY,467,1,1
+DeepSeek V4.1 Flash,QuALITY,468,1,1
+DeepSeek V4.1 Flash,QuALITY,469,1,0
+DeepSeek V4.1 Flash,QuALITY,470,1,1
+DeepSeek V4.1 Flash,QuALITY,471,1,1
+DeepSeek V4.1 Flash,QuALITY,472,1,1
+DeepSeek V4.1 Flash,QuALITY,473,1,1
+DeepSeek V4.1 Flash,QuALITY,474,1,1
+DeepSeek V4.1 Flash,QuALITY,475,1,1
+DeepSeek V4.1 Flash,QuALITY,476,1,1
+DeepSeek V4.1 Flash,QuALITY,478,1,1
+DeepSeek V4.1 Flash,QuALITY,479,1,1
+DeepSeek V4.1 Flash,QuALITY,481,1,1
+DeepSeek V4.1 Flash,QuALITY,482,1,1
+DeepSeek V4.1 Flash,QuALITY,483,1,1
+DeepSeek V4.1 Flash,QuALITY,484,1,1
+DeepSeek V4.1 Flash,QuALITY,485,1,1
+DeepSeek V4.1 Flash,QuALITY,486,1,1
+DeepSeek V4.1 Flash,QuALITY,487,1,1
+DeepSeek V4.1 Flash,QuALITY,488,1,1
+DeepSeek V4.1 Flash,QuALITY,489,1,1
+DeepSeek V4.1 Flash,QuALITY,490,1,1
+DeepSeek V4.1 Flash,QuALITY,491,1,1
+DeepSeek V4.1 Flash,QuALITY,492,1,1
+DeepSeek V4.1 Flash,QuALITY,493,1,1
+DeepSeek V4.1 Flash,QuALITY,494,1,1
+DeepSeek V4.1 Flash,QuALITY,495,1,1
+DeepSeek V4.1 Flash,QuALITY,496,1,1
+DeepSeek V4.1 Flash,QuALITY,497,1,1
+DeepSeek V4.1 Flash,QuALITY,498,1,0
+DeepSeek V4.1 Flash,QuALITY,499,1,1
+DeepSeek V4.1 Flash,QuALITY,500,1,1
+DeepSeek V4.1 Flash,QuALITY,501,1,1
+DeepSeek V4.1 Flash,QuALITY,502,1,0
+DeepSeek V4.1 Flash,QuALITY,503,1,1
+DeepSeek V4.1 Flash,QuALITY,504,1,1
+DeepSeek V4.1 Flash,QuALITY,505,1,1
+DeepSeek V4.1 Flash,QuALITY,506,1,1
+DeepSeek V4.1 Flash,QuALITY,507,1,1
+DeepSeek V4.1 Flash,QuALITY,508,1,1
+DeepSeek V4.1 Flash,QuALITY,510,1,1
+DeepSeek V4.1 Flash,QuALITY,511,1,1
+DeepSeek V4.1 Flash,QuALITY,512,1,1
+DeepSeek V4.1 Flash,QuALITY,513,1,1
+DeepSeek V4.1 Flash,QuALITY,514,1,1
+DeepSeek V4.1 Flash,QuALITY,515,1,1
+DeepSeek V4.1 Flash,QuALITY,517,1,1
+DeepSeek V4.1 Flash,QuALITY,518,1,1
+DeepSeek V4.1 Flash,QuALITY,521,0,0
+DeepSeek V4.1 Flash,QuALITY,522,1,1
+DeepSeek V4.1 Flash,QuALITY,523,1,1
+DeepSeek V4.1 Flash,QuALITY,526,1,1
+DeepSeek V4.1 Flash,QuALITY,527,1,1
+DeepSeek V4.1 Flash,QuALITY,529,1,1
+DeepSeek V4.1 Flash,QuALITY,530,1,1
+DeepSeek V4.1 Flash,QuALITY,531,1,1
+DeepSeek V4.1 Flash,QuALITY,532,1,1
+DeepSeek V4.1 Flash,QuALITY,535,1,1
+DeepSeek V4.1 Flash,QuALITY,536,1,1
+DeepSeek V4.1 Flash,QuALITY,537,1,1
+DeepSeek V4.1 Flash,QuALITY,538,1,1
+DeepSeek V4.1 Flash,QuALITY,539,1,1
+DeepSeek V4.1 Flash,QuALITY,540,0,1
+DeepSeek V4.1 Flash,QuALITY,541,1,1
+DeepSeek V4.1 Flash,QuALITY,542,1,1
+DeepSeek V4.1 Flash,QuALITY,543,1,1
+DeepSeek V4.1 Flash,QuALITY,545,1,1
+DeepSeek V4.1 Flash,QuALITY,546,1,1
+DeepSeek V4.1 Flash,QuALITY,547,1,1
+DeepSeek V4.1 Flash,QuALITY,548,1,1
+DeepSeek V4.1 Flash,QuALITY,549,1,1
+DeepSeek V4.1 Flash,QuALITY,550,1,1
+DeepSeek V4.1 Flash,QuALITY,551,1,1
+DeepSeek V4.1 Flash,QuALITY,552,1,1
+DeepSeek V4.1 Flash,QuALITY,554,1,1
+DeepSeek V4.1 Flash,QuALITY,556,0,1
+DeepSeek V4.1 Flash,QuALITY,557,1,1
+DeepSeek V4.1 Flash,QuALITY,558,1,1
+DeepSeek V4.1 Flash,QuALITY,559,1,1
+DeepSeek V4.1 Flash,QuALITY,560,1,1
+DeepSeek V4.1 Flash,QuALITY,561,1,1
+DeepSeek V4.1 Flash,QuALITY,562,1,1
+DeepSeek V4.1 Flash,QuALITY,563,1,1
+DeepSeek V4.1 Flash,QuALITY,564,1,1
+DeepSeek V4.1 Flash,QuALITY,565,1,1
+DeepSeek V4.1 Flash,QuALITY,566,1,0
+DeepSeek V4.1 Flash,QuALITY,567,1,1
+DeepSeek V4.1 Flash,QuALITY,568,1,1
+DeepSeek V4.1 Flash,QuALITY,569,1,1
+DeepSeek V4.1 Flash,QuALITY,570,1,1
+DeepSeek V4.1 Flash,QuALITY,571,1,1
+DeepSeek V4.1 Flash,QuALITY,572,1,1
+DeepSeek V4.1 Flash,QuALITY,574,1,1
+DeepSeek V4.1 Flash,QuALITY,575,1,1
+DeepSeek V4.1 Flash,QuALITY,576,1,1
+DeepSeek V4.1 Flash,QuALITY,577,1,1
+DeepSeek V4.1 Flash,QuALITY,579,1,1
+DeepSeek V4.1 Flash,QuALITY,581,1,1
+DeepSeek V4.1 Flash,QuALITY,582,1,1
+DeepSeek V4.1 Flash,QuALITY,583,1,1
+DeepSeek V4.1 Flash,QuALITY,585,1,1
+DeepSeek V4.1 Flash,QuALITY,586,1,0
+DeepSeek V4.1 Flash,QuALITY,588,1,1
+DeepSeek V4.1 Flash,QuALITY,589,1,1
+DeepSeek V4.1 Flash,QuALITY,590,1,1
+DeepSeek V4.1 Flash,QuALITY,591,1,1
+DeepSeek V4.1 Flash,QuALITY,592,1,1
+DeepSeek V4.1 Flash,QuALITY,594,1,1
+DeepSeek V4.1 Flash,QuALITY,595,1,1
+DeepSeek V4.1 Flash,QuALITY,596,1,1
+DeepSeek V4.1 Flash,QuALITY,597,1,1
+DeepSeek V4.1 Flash,QuALITY,598,1,1
+DeepSeek V4.1 Flash,QuALITY,599,1,1
+DeepSeek V4.1 Flash,QuALITY,600,1,1
+DeepSeek V4.1 Flash,QuALITY,601,1,1
+DeepSeek V4.1 Flash,QuALITY,603,1,1
+DeepSeek V4.1 Flash,QuALITY,604,1,1
+DeepSeek V4.1 Flash,QuALITY,605,1,1
+DeepSeek V4.1 Flash,QuALITY,606,1,1
+DeepSeek V4.1 Flash,QuALITY,608,1,1
+DeepSeek V4.1 Flash,QuALITY,609,1,1
+DeepSeek V4.1 Flash,QuALITY,611,0,0
+DeepSeek V4.1 Flash,QuALITY,612,1,1
+DeepSeek V4.1 Flash,QuALITY,613,1,1
+DeepSeek V4.1 Flash,QuALITY,614,1,1
+DeepSeek V4.1 Flash,QuALITY,615,1,1
+DeepSeek V4.1 Flash,QuALITY,616,1,1
+DeepSeek V4.1 Flash,QuALITY,617,1,1
+DeepSeek V4.1 Flash,QuALITY,618,1,1
+DeepSeek V4.1 Flash,QuALITY,620,1,1
+DeepSeek V4.1 Flash,QuALITY,621,0,0
+DeepSeek V4.1 Flash,QuALITY,623,1,1
+DeepSeek V4.1 Flash,QuALITY,624,1,1
+DeepSeek V4.1 Flash,QuALITY,625,1,1
+DeepSeek V4.1 Flash,QuALITY,626,1,1
+DeepSeek V4.1 Flash,QuALITY,627,1,1
+DeepSeek V4.1 Flash,QuALITY,628,1,1
+DeepSeek V4.1 Flash,QuALITY,629,1,1
+DeepSeek V4.1 Flash,QuALITY,630,1,1
+DeepSeek V4.1 Flash,QuALITY,631,1,1
+DeepSeek V4.1 Flash,QuALITY,633,1,1
+DeepSeek V4.1 Flash,QuALITY,634,1,1
+DeepSeek V4.1 Flash,QuALITY,635,1,1
+DeepSeek V4.1 Flash,QuALITY,637,1,1
+DeepSeek V4.1 Flash,QuALITY,638,1,1
+DeepSeek V4.1 Flash,QuALITY,639,1,1
+DeepSeek V4.1 Flash,QuALITY,640,1,1
+DeepSeek V4.1 Flash,QuALITY,641,1,1
+DeepSeek V4.1 Flash,QuALITY,642,1,1
+DeepSeek V4.1 Flash,QuALITY,643,1,1
+DeepSeek V4.1 Flash,QuALITY,644,1,1
+DeepSeek V4.1 Flash,QuALITY,645,1,0
+DeepSeek V4.1 Flash,QuALITY,646,1,1
+DeepSeek V4.1 Flash,QuALITY,647,1,1
+DeepSeek V4.1 Flash,QuALITY,648,1,1
+DeepSeek V4.1 Flash,QuALITY,650,1,1
+DeepSeek V4.1 Flash,QuALITY,651,1,1
+DeepSeek V4.1 Flash,QuALITY,652,1,1
+DeepSeek V4.1 Flash,QuALITY,653,1,1
+DeepSeek V4.1 Flash,QuALITY,654,1,1
+DeepSeek V4.1 Flash,QuALITY,655,1,1
+DeepSeek V4.1 Flash,QuALITY,657,1,1
+DeepSeek V4.1 Flash,QuALITY,658,1,1
+DeepSeek V4.1 Flash,QuALITY,659,1,1
+DeepSeek V4.1 Flash,QuALITY,662,1,1
+DeepSeek V4.1 Flash,QuALITY,663,1,1
+DeepSeek V4.1 Flash,QuALITY,664,1,1
+DeepSeek V4.1 Flash,QuALITY,665,1,1
+DeepSeek V4.1 Flash,QuALITY,666,1,1
+DeepSeek V4.1 Flash,QuALITY,667,1,1
+DeepSeek V4.1 Flash,QuALITY,668,0,0
+DeepSeek V4.1 Flash,QuALITY,669,1,1
+DeepSeek V4.1 Flash,QuALITY,670,1,1
+DeepSeek V4.1 Flash,QuALITY,671,1,1
+DeepSeek V4.1 Flash,QuALITY,673,1,1
+DeepSeek V4.1 Flash,QuALITY,674,1,1
+DeepSeek V4.1 Flash,QuALITY,675,1,1
+DeepSeek V4.1 Flash,QuALITY,676,1,1
+DeepSeek V4.1 Flash,QuALITY,677,1,1
+DeepSeek V4.1 Flash,QuALITY,678,1,1
+DeepSeek V4.1 Flash,QuALITY,679,1,1
+DeepSeek V4.1 Flash,QuALITY,680,1,1
+DeepSeek V4.1 Flash,QuALITY,681,0,1
+DeepSeek V4.1 Flash,QuALITY,682,1,1
+DeepSeek V4.1 Flash,QuALITY,683,1,1
+DeepSeek V4.1 Flash,QuALITY,684,1,1
+DeepSeek V4.1 Flash,QuALITY,685,1,1
+DeepSeek V4.1 Flash,QuALITY,686,0,0
+DeepSeek V4.1 Flash,QuALITY,687,1,1
+DeepSeek V4.1 Flash,QuALITY,689,1,1
+DeepSeek V4.1 Flash,QuALITY,691,1,1
+DeepSeek V4.1 Flash,QuALITY,692,1,1
+DeepSeek V4.1 Flash,QuALITY,693,1,1
+DeepSeek V4.1 Flash,QuALITY,694,1,1
+DeepSeek V4.1 Flash,QuALITY,696,1,1
+DeepSeek V4.1 Flash,QuALITY,698,1,1
+DeepSeek V4.1 Flash,QuALITY,699,1,1
+DeepSeek V4.1 Flash,QuALITY,700,1,1
+DeepSeek V4.1 Flash,QuALITY,701,1,1
+DeepSeek V4.1 Flash,QuALITY,702,1,1
+DeepSeek V4.1 Flash,QuALITY,703,1,1
+DeepSeek V4.1 Flash,QuALITY,704,1,1
+DeepSeek V4.1 Flash,QuALITY,706,1,0
+DeepSeek V4.1 Flash,QuALITY,707,1,1
+DeepSeek V4.1 Flash,QuALITY,708,1,1
+DeepSeek V4.1 Flash,QuALITY,709,1,1
+DeepSeek V4.1 Flash,QuALITY,711,1,1
+DeepSeek V4.1 Flash,QuALITY,712,1,1
+DeepSeek V4.1 Flash,QuALITY,713,0,0
+DeepSeek V4.1 Flash,QuALITY,714,1,1
+DeepSeek V4.1 Flash,QuALITY,715,1,1
+DeepSeek V4.1 Flash,QuALITY,716,1,1
+DeepSeek V4.1 Flash,QuALITY,717,1,1
+DeepSeek V4.1 Flash,QuALITY,718,1,1
+DeepSeek V4.1 Flash,QuALITY,719,1,1
+DeepSeek V4.1 Flash,QuALITY,720,0,0
+DeepSeek V4.1 Flash,QuALITY,722,1,1
+DeepSeek V4.1 Flash,QuALITY,724,1,0
+DeepSeek V4.1 Flash,QuALITY,725,1,1
+DeepSeek V4.1 Flash,QuALITY,726,1,1
+DeepSeek V4.1 Flash,QuALITY,727,1,1
+DeepSeek V4.1 Flash,QuALITY,728,1,1
+DeepSeek V4.1 Flash,QuALITY,729,1,1
+DeepSeek V4.1 Flash,QuALITY,730,1,1
+DeepSeek V4.1 Flash,QuALITY,731,1,1
+DeepSeek V4.1 Flash,QuALITY,732,1,0
+DeepSeek V4.1 Flash,QuALITY,733,1,1
+DeepSeek V4.1 Flash,QuALITY,734,1,1
+DeepSeek V4.1 Flash,QuALITY,735,1,1
+DeepSeek V4.1 Flash,QuALITY,736,1,1
+DeepSeek V4.1 Flash,QuALITY,738,1,1
+DeepSeek V4.1 Flash,QuALITY,739,1,1
+DeepSeek V4.1 Flash,QuALITY,740,1,1
+DeepSeek V4.1 Flash,QuALITY,741,1,1
+DeepSeek V4.1 Flash,QuALITY,742,1,1
+DeepSeek V4.1 Flash,QuALITY,743,1,1
+DeepSeek V4.1 Flash,QuALITY,744,1,1
+DeepSeek V4.1 Flash,QuALITY,745,1,1
+DeepSeek V4.1 Flash,QuALITY,748,1,0
+DeepSeek V4.1 Flash,QuALITY,749,1,1
+DeepSeek V4.1 Flash,QuALITY,750,1,1
+DeepSeek V4.1 Flash,QuALITY,751,1,1
+DeepSeek V4.1 Flash,QuALITY,753,1,1
+DeepSeek V4.1 Flash,QuALITY,754,1,1
+DeepSeek V4.1 Flash,QuALITY,755,1,1
+DeepSeek V4.1 Flash,QuALITY,757,1,1
+DeepSeek V4.1 Flash,QuALITY,758,1,1
+DeepSeek V4.1 Flash,QuALITY,759,1,1
+DeepSeek V4.1 Flash,QuALITY,760,1,1
+DeepSeek V4.1 Flash,QuALITY,761,1,1
+DeepSeek V4.1 Flash,QuALITY,763,1,1
+DeepSeek V4.1 Flash,QuALITY,764,1,0
+DeepSeek V4.1 Flash,QuALITY,765,1,1
+DeepSeek V4.1 Flash,QuALITY,766,1,1
+DeepSeek V4.1 Flash,QuALITY,767,1,1
+DeepSeek V4.1 Flash,QuALITY,769,1,1
+DeepSeek V4.1 Flash,QuALITY,770,1,1
+DeepSeek V4.1 Flash,QuALITY,771,1,1
+DeepSeek V4.1 Flash,QuALITY,772,1,1
+DeepSeek V4.1 Flash,QuALITY,773,1,1
+DeepSeek V4.1 Flash,QuALITY,774,1,1
+DeepSeek V4.1 Flash,QuALITY,775,1,1
+DeepSeek V4.1 Flash,QuALITY,776,1,1
+DeepSeek V4.1 Flash,QuALITY,777,1,1
+DeepSeek V4.1 Flash,QuALITY,778,1,1
+DeepSeek V4.1 Flash,QuALITY,779,1,1
+DeepSeek V4.1 Flash,QuALITY,780,1,1
+DeepSeek V4.1 Flash,QuALITY,781,1,1
+DeepSeek V4.1 Flash,QuALITY,782,1,1
+DeepSeek V4.1 Flash,QuALITY,783,1,1
+DeepSeek V4.1 Flash,QuALITY,785,1,1
+DeepSeek V4.1 Flash,QuALITY,786,1,1
+DeepSeek V4.1 Flash,QuALITY,787,1,1
+DeepSeek V4.1 Flash,QuALITY,788,1,1
+DeepSeek V4.1 Flash,QuALITY,789,1,1
+DeepSeek V4.1 Flash,QuALITY,790,1,1
+DeepSeek V4.1 Flash,QuALITY,792,1,1
+DeepSeek V4.1 Flash,QuALITY,793,0,0
+DeepSeek V4.1 Flash,QuALITY,794,1,1
+DeepSeek V4.1 Flash,QuALITY,795,1,1
+DeepSeek V4.1 Flash,QuALITY,796,1,1
+DeepSeek V4.1 Flash,QuALITY,797,1,1
+DeepSeek V4.1 Flash,QuALITY,798,1,1
+DeepSeek V4.1 Flash,QuALITY,799,1,1
+DeepSeek V4.1 Flash,QuALITY,800,1,1
+DeepSeek V4.1 Flash,QuALITY,801,1,1
+DeepSeek V4.1 Flash,QuALITY,802,0,0
+DeepSeek V4.1 Flash,QuALITY,803,1,1
+DeepSeek V4.1 Flash,QuALITY,806,1,1
+DeepSeek V4.1 Flash,QuALITY,807,1,1
+DeepSeek V4.1 Flash,QuALITY,808,1,1
+DeepSeek V4.1 Flash,QuALITY,809,1,1
+DeepSeek V4.1 Flash,QuALITY,811,1,1
+DeepSeek V4.1 Flash,QuALITY,812,1,1
+DeepSeek V4.1 Flash,QuALITY,813,1,1
+DeepSeek V4.1 Flash,QuALITY,814,1,1
+DeepSeek V4.1 Flash,QuALITY,815,1,0
+DeepSeek V4.1 Flash,QuALITY,816,1,1
+DeepSeek V4.1 Flash,QuALITY,817,1,1
+DeepSeek V4.1 Flash,QuALITY,818,0,1
+DeepSeek V4.1 Flash,QuALITY,820,1,1
+DeepSeek V4.1 Flash,QuALITY,821,0,1
+DeepSeek V4.1 Flash,QuALITY,823,1,1
+DeepSeek V4.1 Flash,QuALITY,824,1,1
+DeepSeek V4.1 Flash,QuALITY,826,1,1
+DeepSeek V4.1 Flash,QuALITY,827,1,1
+DeepSeek V4.1 Flash,QuALITY,828,1,1
+DeepSeek V4.1 Flash,QuALITY,829,1,1
+DeepSeek V4.1 Flash,QuALITY,830,1,1
+DeepSeek V4.1 Flash,QuALITY,832,1,1
+DeepSeek V4.1 Flash,QuALITY,834,1,1
+DeepSeek V4.1 Flash,QuALITY,835,1,1
+DeepSeek V4.1 Flash,QuALITY,836,1,1
+DeepSeek V4.1 Flash,QuALITY,838,1,0
+DeepSeek V4.1 Flash,QuALITY,840,1,1
+DeepSeek V4.1 Flash,QuALITY,841,1,1
+DeepSeek V4.1 Flash,QuALITY,842,1,1
+DeepSeek V4.1 Flash,QuALITY,843,1,1
+DeepSeek V4.1 Flash,QuALITY,844,1,1
+DeepSeek V4.1 Flash,QuALITY,845,1,1
+DeepSeek V4.1 Flash,QuALITY,846,1,1
+DeepSeek V4.1 Flash,QuALITY,847,1,1
+DeepSeek V4.1 Flash,QuALITY,848,1,1
+DeepSeek V4.1 Flash,QuALITY,849,1,1
+DeepSeek V4.1 Flash,QuALITY,850,1,1
+DeepSeek V4.1 Flash,QuALITY,852,1,1
+DeepSeek V4.1 Flash,QuALITY,853,1,1
+DeepSeek V4.1 Flash,QuALITY,854,1,0
+DeepSeek V4.1 Flash,QuALITY,855,1,1
+DeepSeek V4.1 Flash,QuALITY,856,1,1
+DeepSeek V4.1 Flash,QuALITY,857,1,1
+DeepSeek V4.1 Flash,QuALITY,858,1,1
+DeepSeek V4.1 Flash,QuALITY,859,1,1
+DeepSeek V4.1 Flash,QuALITY,861,1,1
+DeepSeek V4.1 Flash,QuALITY,863,0,0
+DeepSeek V4.1 Flash,QuALITY,864,1,1
+DeepSeek V4.1 Flash,QuALITY,865,1,1
+DeepSeek V4.1 Flash,QuALITY,866,1,1
+DeepSeek V4.1 Flash,QuALITY,867,1,0
+DeepSeek V4.1 Flash,QuALITY,868,1,1
+DeepSeek V4.1 Flash,QuALITY,869,1,1
+DeepSeek V4.1 Flash,QuALITY,870,1,1
+DeepSeek V4.1 Flash,QuALITY,871,0,0
+DeepSeek V4.1 Flash,QuALITY,872,1,1
+DeepSeek V4.1 Flash,QuALITY,873,1,1
+DeepSeek V4.1 Flash,QuALITY,874,1,0
+DeepSeek V4.1 Flash,QuALITY,875,1,1
+DeepSeek V4.1 Flash,QuALITY,876,1,1
+DeepSeek V4.1 Flash,QuALITY,877,0,1
+DeepSeek V4.1 Flash,QuALITY,878,1,1
+DeepSeek V4.1 Flash,QuALITY,879,1,1
+DeepSeek V4.1 Flash,QuALITY,880,1,0
+DeepSeek V4.1 Flash,QuALITY,881,1,1
+DeepSeek V4.1 Flash,QuALITY,882,1,1
+DeepSeek V4.1 Flash,QuALITY,883,1,1
+DeepSeek V4.1 Flash,QuALITY,885,1,1
+DeepSeek V4.1 Flash,QuALITY,887,1,1
+DeepSeek V4.1 Flash,QuALITY,888,1,1
+DeepSeek V4.1 Flash,QuALITY,889,1,1
+DeepSeek V4.1 Flash,QuALITY,890,1,1
+DeepSeek V4.1 Flash,QuALITY,891,1,1
+DeepSeek V4.1 Flash,QuALITY,892,1,1
+DeepSeek V4.1 Flash,QuALITY,893,1,1
+DeepSeek V4.1 Flash,QuALITY,894,1,1
+DeepSeek V4.1 Flash,QuALITY,895,1,1
+DeepSeek V4.1 Flash,QuALITY,896,1,0
+DeepSeek V4.1 Flash,QuALITY,897,1,1
+DeepSeek V4.1 Flash,QuALITY,898,1,1
+DeepSeek V4.1 Flash,QuALITY,900,1,1
+DeepSeek V4.1 Flash,QuALITY,902,1,1
+DeepSeek V4.1 Flash,QuALITY,903,1,1
+DeepSeek V4.1 Flash,QuALITY,904,1,1
+DeepSeek V4.1 Flash,QuALITY,905,1,1
+DeepSeek V4.1 Flash,QuALITY,907,1,1
+DeepSeek V4.1 Flash,QuALITY,908,1,1
+DeepSeek V4.1 Flash,QuALITY,909,1,1
+DeepSeek V4.1 Flash,QuALITY,910,1,1
+DeepSeek V4.1 Flash,QuALITY,911,1,1
+DeepSeek V4.1 Flash,QuALITY,912,1,1
+DeepSeek V4.1 Flash,QuALITY,913,1,1
+DeepSeek V4.1 Flash,QuALITY,914,1,1
+DeepSeek V4.1 Flash,QuALITY,915,1,1
+DeepSeek V4.1 Flash,QuALITY,916,1,1
+DeepSeek V4.1 Flash,QuALITY,917,1,1
+DeepSeek V4.1 Flash,QuALITY,918,1,1
+DeepSeek V4.1 Flash,QuALITY,919,1,1
+DeepSeek V4.1 Flash,QuALITY,921,1,1
+DeepSeek V4.1 Flash,QuALITY,922,1,1
+DeepSeek V4.1 Flash,QuALITY,923,1,0
+DeepSeek V4.1 Flash,QuALITY,925,1,1
+DeepSeek V4.1 Flash,QuALITY,926,1,1
+DeepSeek V4.1 Flash,QuALITY,929,1,1
+DeepSeek V4.1 Flash,QuALITY,932,1,1
+DeepSeek V4.1 Flash,QuALITY,933,1,1
+DeepSeek V4.1 Flash,QuALITY,934,1,1
+DeepSeek V4.1 Flash,QuALITY,935,1,1
+DeepSeek V4.1 Flash,QuALITY,937,1,0
+DeepSeek V4.1 Flash,QuALITY,938,1,1
+DeepSeek V4.1 Flash,QuALITY,939,1,1
+DeepSeek V4.1 Flash,QuALITY,940,1,1
+DeepSeek V4.1 Flash,QuALITY,942,1,1
+DeepSeek V4.1 Flash,QuALITY,943,1,1
+DeepSeek V4.1 Flash,QuALITY,944,1,1
+DeepSeek V4.1 Flash,QuALITY,946,1,1
+DeepSeek V4.1 Flash,QuALITY,947,1,1
+DeepSeek V4.1 Flash,QuALITY,949,1,1
+DeepSeek V4.1 Flash,QuALITY,951,1,1
+DeepSeek V4.1 Flash,QuALITY,952,1,1
+DeepSeek V4.1 Flash,QuALITY,953,1,1
+DeepSeek V4.1 Flash,QuALITY,955,1,1
+DeepSeek V4.1 Flash,QuALITY,956,1,1
+DeepSeek V4.1 Flash,QuALITY,957,1,1
+DeepSeek V4.1 Flash,QuALITY,958,1,1
+DeepSeek V4.1 Flash,QuALITY,959,1,1
+DeepSeek V4.1 Flash,QuALITY,960,1,1
+DeepSeek V4.1 Flash,QuALITY,961,1,1
+DeepSeek V4.1 Flash,QuALITY,963,1,1
+DeepSeek V4.1 Flash,QuALITY,964,1,1
+DeepSeek V4.1 Flash,QuALITY,965,1,1
+DeepSeek V4.1 Flash,QuALITY,966,1,1
+DeepSeek V4.1 Flash,QuALITY,967,1,1
+DeepSeek V4.1 Flash,QuALITY,968,1,1
+DeepSeek V4.1 Flash,QuALITY,969,1,1
+DeepSeek V4.1 Flash,QuALITY,970,1,1
+DeepSeek V4.1 Flash,QuALITY,971,1,1
+DeepSeek V4.1 Flash,QuALITY,972,1,1
+DeepSeek V4.1 Flash,QuALITY,974,1,1
+DeepSeek V4.1 Flash,QuALITY,976,1,1
+DeepSeek V4.1 Flash,QuALITY,977,1,1
+DeepSeek V4.1 Flash,QuALITY,978,0,0
+DeepSeek V4.1 Flash,QuALITY,979,1,1
+DeepSeek V4.1 Flash,QuALITY,980,1,0
+DeepSeek V4.1 Flash,QuALITY,981,1,1
+DeepSeek V4.1 Flash,QuALITY,982,1,1
+DeepSeek V4.1 Flash,QuALITY,983,1,1
+DeepSeek V4.1 Flash,QuALITY,984,1,1
+DeepSeek V4.1 Flash,QuALITY,986,1,1
+DeepSeek V4.1 Flash,QuALITY,987,1,1
+DeepSeek V4.1 Flash,QuALITY,990,1,1
+DeepSeek V4.1 Flash,QuALITY,991,1,1
+DeepSeek V4.1 Flash,QuALITY,993,1,1
+DeepSeek V4.1 Flash,QuALITY,994,1,1
+DeepSeek V4.1 Flash,QuALITY,995,1,1
+DeepSeek V4.1 Flash,QuALITY,996,1,1
+DeepSeek V4.1 Flash,QuALITY,997,1,1
+DeepSeek V4.1 Flash,QuALITY,998,1,1
+DeepSeek V4.1 Flash,QuALITY,999,1,1
+DeepSeek V4.1 Flash,QuALITY,1000,1,1
+Doubao Seed 2.1 Pro,LongBench v2,1,0,0
+Doubao Seed 2.1 Pro,LongBench v2,2,1,1
+Doubao Seed 2.1 Pro,LongBench v2,3,0,0
+Doubao Seed 2.1 Pro,LongBench v2,4,1,1
+Doubao Seed 2.1 Pro,LongBench v2,5,1,1
+Doubao Seed 2.1 Pro,LongBench v2,6,0,1
+Doubao Seed 2.1 Pro,LongBench v2,9,0,1
+Doubao Seed 2.1 Pro,LongBench v2,10,0,0
+Doubao Seed 2.1 Pro,LongBench v2,11,1,1
+Doubao Seed 2.1 Pro,LongBench v2,12,1,0
+Doubao Seed 2.1 Pro,LongBench v2,13,0,0
+Doubao Seed 2.1 Pro,LongBench v2,14,1,1
+Doubao Seed 2.1 Pro,LongBench v2,15,1,1
+Doubao Seed 2.1 Pro,LongBench v2,16,1,1
+Doubao Seed 2.1 Pro,LongBench v2,17,1,1
+Doubao Seed 2.1 Pro,LongBench v2,18,1,1
+Doubao Seed 2.1 Pro,LongBench v2,19,1,1
+Doubao Seed 2.1 Pro,LongBench v2,20,0,0
+Doubao Seed 2.1 Pro,LongBench v2,21,1,1
+Doubao Seed 2.1 Pro,LongBench v2,22,1,1
+Doubao Seed 2.1 Pro,LongBench v2,24,1,1
+Doubao Seed 2.1 Pro,LongBench v2,25,1,1
+Doubao Seed 2.1 Pro,LongBench v2,26,1,1
+Doubao Seed 2.1 Pro,LongBench v2,27,1,1
+Doubao Seed 2.1 Pro,LongBench v2,29,1,1
+Doubao Seed 2.1 Pro,LongBench v2,30,1,1
+Doubao Seed 2.1 Pro,LongBench v2,32,0,0
+Doubao Seed 2.1 Pro,LongBench v2,33,1,1
+Doubao Seed 2.1 Pro,LongBench v2,34,1,1
+Doubao Seed 2.1 Pro,LongBench v2,35,0,0
+Doubao Seed 2.1 Pro,LongBench v2,36,0,0
+Doubao Seed 2.1 Pro,LongBench v2,37,1,1
+Doubao Seed 2.1 Pro,LongBench v2,38,1,1
+Doubao Seed 2.1 Pro,LongBench v2,39,0,0
+Doubao Seed 2.1 Pro,LongBench v2,40,1,1
+Doubao Seed 2.1 Pro,LongBench v2,41,1,0
+Doubao Seed 2.1 Pro,LongBench v2,42,0,1
+Doubao Seed 2.1 Pro,LongBench v2,43,1,1
+Doubao Seed 2.1 Pro,LongBench v2,44,0,1
+Doubao Seed 2.1 Pro,LongBench v2,45,1,1
+Doubao Seed 2.1 Pro,LongBench v2,46,1,1
+Doubao Seed 2.1 Pro,LongBench v2,48,1,1
+Doubao Seed 2.1 Pro,LongBench v2,49,1,1
+Doubao Seed 2.1 Pro,LongBench v2,50,0,0
+Doubao Seed 2.1 Pro,LongBench v2,52,0,1
+Doubao Seed 2.1 Pro,LongBench v2,53,1,1
+Doubao Seed 2.1 Pro,LongBench v2,56,0,1
+Doubao Seed 2.1 Pro,LongBench v2,57,0,0
+Doubao Seed 2.1 Pro,LongBench v2,58,1,1
+Doubao Seed 2.1 Pro,LongBench v2,60,1,0
+Doubao Seed 2.1 Pro,LongBench v2,61,1,1
+Doubao Seed 2.1 Pro,LongBench v2,62,1,1
+Doubao Seed 2.1 Pro,LongBench v2,65,0,0
+Doubao Seed 2.1 Pro,LongBench v2,66,1,1
+Doubao Seed 2.1 Pro,LongBench v2,67,1,1
+Doubao Seed 2.1 Pro,LongBench v2,68,1,1
+Doubao Seed 2.1 Pro,LongBench v2,69,0,0
+Doubao Seed 2.1 Pro,LongBench v2,70,0,0
+Doubao Seed 2.1 Pro,LongBench v2,71,0,1
+Doubao Seed 2.1 Pro,LongBench v2,73,1,1
+Doubao Seed 2.1 Pro,LongBench v2,74,1,1
+Doubao Seed 2.1 Pro,LongBench v2,75,1,1
+Doubao Seed 2.1 Pro,LongBench v2,77,0,0
+Doubao Seed 2.1 Pro,LongBench v2,78,0,1
+Doubao Seed 2.1 Pro,LongBench v2,79,0,0
+Doubao Seed 2.1 Pro,LongBench v2,81,0,0
+Doubao Seed 2.1 Pro,LongBench v2,83,0,0
+Doubao Seed 2.1 Pro,LongBench v2,85,0,0
+Doubao Seed 2.1 Pro,LongBench v2,86,1,1
+Doubao Seed 2.1 Pro,LongBench v2,87,1,0
+Doubao Seed 2.1 Pro,LongBench v2,89,0,0
+Doubao Seed 2.1 Pro,LongBench v2,90,0,1
+Doubao Seed 2.1 Pro,LongBench v2,91,0,0
+Doubao Seed 2.1 Pro,LongBench v2,92,1,0
+Doubao Seed 2.1 Pro,LongBench v2,93,1,1
+Doubao Seed 2.1 Pro,LongBench v2,94,0,0
+Doubao Seed 2.1 Pro,LongBench v2,95,0,0
+Doubao Seed 2.1 Pro,LongBench v2,96,0,0
+Doubao Seed 2.1 Pro,LongBench v2,97,1,1
+Doubao Seed 2.1 Pro,LongBench v2,98,1,0
+Doubao Seed 2.1 Pro,LongBench v2,99,0,0
+Doubao Seed 2.1 Pro,LongBench v2,100,0,0
+Doubao Seed 2.1 Pro,QuALITY,1,1,1
+Doubao Seed 2.1 Pro,QuALITY,2,1,1
+Doubao Seed 2.1 Pro,QuALITY,3,1,1
+Doubao Seed 2.1 Pro,QuALITY,4,1,1
+Doubao Seed 2.1 Pro,QuALITY,5,1,1
+Doubao Seed 2.1 Pro,QuALITY,6,1,1
+Doubao Seed 2.1 Pro,QuALITY,7,1,0
+Doubao Seed 2.1 Pro,QuALITY,8,1,1
+Doubao Seed 2.1 Pro,QuALITY,9,1,1
+Doubao Seed 2.1 Pro,QuALITY,10,0,0
+Doubao Seed 2.1 Pro,QuALITY,11,1,1
+Doubao Seed 2.1 Pro,QuALITY,12,1,1
+Doubao Seed 2.1 Pro,QuALITY,13,1,1
+Doubao Seed 2.1 Pro,QuALITY,14,1,1
+Doubao Seed 2.1 Pro,QuALITY,15,1,1
+Doubao Seed 2.1 Pro,QuALITY,16,1,1
+Doubao Seed 2.1 Pro,QuALITY,17,1,1
+Doubao Seed 2.1 Pro,QuALITY,18,1,1
+Doubao Seed 2.1 Pro,QuALITY,19,1,1
+Doubao Seed 2.1 Pro,QuALITY,20,1,0
+Doubao Seed 2.1 Pro,QuALITY,21,0,0
+Doubao Seed 2.1 Pro,QuALITY,22,1,1
+Doubao Seed 2.1 Pro,QuALITY,23,1,1
+Doubao Seed 2.1 Pro,QuALITY,24,1,1
+Doubao Seed 2.1 Pro,QuALITY,25,1,0
+Doubao Seed 2.1 Pro,QuALITY,26,1,1
+Doubao Seed 2.1 Pro,QuALITY,27,0,1
+Doubao Seed 2.1 Pro,QuALITY,28,1,1
+Doubao Seed 2.1 Pro,QuALITY,29,1,1
+Doubao Seed 2.1 Pro,QuALITY,30,1,1
+Doubao Seed 2.1 Pro,QuALITY,31,1,1
+Doubao Seed 2.1 Pro,QuALITY,32,1,1
+Doubao Seed 2.1 Pro,QuALITY,33,1,1
+Doubao Seed 2.1 Pro,QuALITY,34,0,0
+Doubao Seed 2.1 Pro,QuALITY,35,1,1
+Doubao Seed 2.1 Pro,QuALITY,36,1,1
+Doubao Seed 2.1 Pro,QuALITY,37,1,1
+Doubao Seed 2.1 Pro,QuALITY,38,1,1
+Doubao Seed 2.1 Pro,QuALITY,39,0,0
+Doubao Seed 2.1 Pro,QuALITY,40,1,1
+Doubao Seed 2.1 Pro,QuALITY,42,1,1
+Doubao Seed 2.1 Pro,QuALITY,43,1,1
+Doubao Seed 2.1 Pro,QuALITY,44,1,1
+Doubao Seed 2.1 Pro,QuALITY,45,1,1
+Doubao Seed 2.1 Pro,QuALITY,46,1,1
+Doubao Seed 2.1 Pro,QuALITY,47,1,1
+Doubao Seed 2.1 Pro,QuALITY,48,1,1
+Doubao Seed 2.1 Pro,QuALITY,49,1,1
+Doubao Seed 2.1 Pro,QuALITY,50,1,1
+Doubao Seed 2.1 Pro,QuALITY,51,1,1
+Doubao Seed 2.1 Pro,QuALITY,52,1,1
+Doubao Seed 2.1 Pro,QuALITY,53,1,1
+Doubao Seed 2.1 Pro,QuALITY,54,1,1
+Doubao Seed 2.1 Pro,QuALITY,55,1,1
+Doubao Seed 2.1 Pro,QuALITY,56,1,1
+Doubao Seed 2.1 Pro,QuALITY,57,1,1
+Doubao Seed 2.1 Pro,QuALITY,58,1,1
+Doubao Seed 2.1 Pro,QuALITY,59,1,1
+Doubao Seed 2.1 Pro,QuALITY,60,1,1
+Doubao Seed 2.1 Pro,QuALITY,61,1,1
+Doubao Seed 2.1 Pro,QuALITY,62,1,1
+Doubao Seed 2.1 Pro,QuALITY,63,1,1
+Doubao Seed 2.1 Pro,QuALITY,64,1,1
+Doubao Seed 2.1 Pro,QuALITY,65,1,1
+Doubao Seed 2.1 Pro,QuALITY,66,1,1
+Doubao Seed 2.1 Pro,QuALITY,67,1,1
+Doubao Seed 2.1 Pro,QuALITY,68,1,1
+Doubao Seed 2.1 Pro,QuALITY,69,1,1
+Doubao Seed 2.1 Pro,QuALITY,70,1,1
+Doubao Seed 2.1 Pro,QuALITY,71,1,1
+Doubao Seed 2.1 Pro,QuALITY,72,1,1
+Doubao Seed 2.1 Pro,QuALITY,73,1,1
+Doubao Seed 2.1 Pro,QuALITY,74,1,1
+Doubao Seed 2.1 Pro,QuALITY,75,1,0
+Doubao Seed 2.1 Pro,QuALITY,76,1,1
+Doubao Seed 2.1 Pro,QuALITY,77,1,1
+Doubao Seed 2.1 Pro,QuALITY,78,0,0
+Doubao Seed 2.1 Pro,QuALITY,79,1,1
+Doubao Seed 2.1 Pro,QuALITY,80,1,1
+Doubao Seed 2.1 Pro,QuALITY,81,1,1
+Doubao Seed 2.1 Pro,QuALITY,82,1,1
+Doubao Seed 2.1 Pro,QuALITY,83,1,1
+Doubao Seed 2.1 Pro,QuALITY,84,1,1
+Doubao Seed 2.1 Pro,QuALITY,85,1,1
+Doubao Seed 2.1 Pro,QuALITY,86,1,1
+Doubao Seed 2.1 Pro,QuALITY,87,1,1
+Doubao Seed 2.1 Pro,QuALITY,88,1,1
+Doubao Seed 2.1 Pro,QuALITY,89,1,1
+Doubao Seed 2.1 Pro,QuALITY,90,1,1
+Doubao Seed 2.1 Pro,QuALITY,91,1,1
+Doubao Seed 2.1 Pro,QuALITY,92,1,1
+Doubao Seed 2.1 Pro,QuALITY,93,1,1
+Doubao Seed 2.1 Pro,QuALITY,94,1,1
+Doubao Seed 2.1 Pro,QuALITY,95,1,0
+Doubao Seed 2.1 Pro,QuALITY,96,1,1
+Doubao Seed 2.1 Pro,QuALITY,97,1,1
+Doubao Seed 2.1 Pro,QuALITY,98,1,1
+Doubao Seed 2.1 Pro,QuALITY,99,1,0
+Doubao Seed 2.1 Pro,QuALITY,100,1,1
+Doubao Seed 2.1 Pro,QuALITY,101,1,1
+Doubao Seed 2.1 Pro,QuALITY,102,1,1
+Doubao Seed 2.1 Pro,QuALITY,103,1,1
+Doubao Seed 2.1 Pro,QuALITY,104,1,1
+Doubao Seed 2.1 Pro,QuALITY,105,1,1
+Doubao Seed 2.1 Pro,QuALITY,106,1,0
+Doubao Seed 2.1 Pro,QuALITY,107,1,1
+Doubao Seed 2.1 Pro,QuALITY,108,1,1
+Doubao Seed 2.1 Pro,QuALITY,109,1,1
+Doubao Seed 2.1 Pro,QuALITY,110,0,0
+Doubao Seed 2.1 Pro,QuALITY,111,1,1
+Doubao Seed 2.1 Pro,QuALITY,112,1,1
+Doubao Seed 2.1 Pro,QuALITY,113,1,1
+Doubao Seed 2.1 Pro,QuALITY,114,1,1
+Doubao Seed 2.1 Pro,QuALITY,115,1,0
+Doubao Seed 2.1 Pro,QuALITY,116,1,1
+Doubao Seed 2.1 Pro,QuALITY,117,1,1
+Doubao Seed 2.1 Pro,QuALITY,118,1,0
+Doubao Seed 2.1 Pro,QuALITY,119,1,1
+Doubao Seed 2.1 Pro,QuALITY,120,1,1
+Doubao Seed 2.1 Pro,QuALITY,121,1,1
+Doubao Seed 2.1 Pro,QuALITY,122,1,1
+Doubao Seed 2.1 Pro,QuALITY,123,1,1
+Doubao Seed 2.1 Pro,QuALITY,124,1,1
+Doubao Seed 2.1 Pro,QuALITY,125,1,1
+Doubao Seed 2.1 Pro,QuALITY,126,1,0
+Doubao Seed 2.1 Pro,QuALITY,127,1,1
+Doubao Seed 2.1 Pro,QuALITY,128,1,1
+Doubao Seed 2.1 Pro,QuALITY,129,1,1
+Doubao Seed 2.1 Pro,QuALITY,130,1,1
+Doubao Seed 2.1 Pro,QuALITY,131,1,1
+Doubao Seed 2.1 Pro,QuALITY,132,1,1
+Doubao Seed 2.1 Pro,QuALITY,133,1,1
+Doubao Seed 2.1 Pro,QuALITY,134,1,1
+Doubao Seed 2.1 Pro,QuALITY,135,1,1
+Doubao Seed 2.1 Pro,QuALITY,136,1,1
+Doubao Seed 2.1 Pro,QuALITY,137,1,0
+Doubao Seed 2.1 Pro,QuALITY,138,1,1
+Doubao Seed 2.1 Pro,QuALITY,139,1,1
+Doubao Seed 2.1 Pro,QuALITY,140,0,0
+Doubao Seed 2.1 Pro,QuALITY,141,1,1
+Doubao Seed 2.1 Pro,QuALITY,142,1,1
+Doubao Seed 2.1 Pro,QuALITY,143,1,1
+Doubao Seed 2.1 Pro,QuALITY,144,1,1
+Doubao Seed 2.1 Pro,QuALITY,145,1,1
+Doubao Seed 2.1 Pro,QuALITY,146,1,1
+Doubao Seed 2.1 Pro,QuALITY,147,1,1
+Doubao Seed 2.1 Pro,QuALITY,148,1,1
+Doubao Seed 2.1 Pro,QuALITY,149,1,1
+Doubao Seed 2.1 Pro,QuALITY,150,1,0
+Doubao Seed 2.1 Pro,QuALITY,151,1,1
+Doubao Seed 2.1 Pro,QuALITY,152,1,1
+Doubao Seed 2.1 Pro,QuALITY,153,1,1
+Doubao Seed 2.1 Pro,QuALITY,154,0,0
+Doubao Seed 2.1 Pro,QuALITY,155,1,1
+Doubao Seed 2.1 Pro,QuALITY,156,1,0
+Doubao Seed 2.1 Pro,QuALITY,157,1,1
+Doubao Seed 2.1 Pro,QuALITY,158,1,1
+Doubao Seed 2.1 Pro,QuALITY,159,1,1
+Doubao Seed 2.1 Pro,QuALITY,160,1,1
+Doubao Seed 2.1 Pro,QuALITY,161,1,1
+Doubao Seed 2.1 Pro,QuALITY,162,1,1
+Doubao Seed 2.1 Pro,QuALITY,163,1,1
+Doubao Seed 2.1 Pro,QuALITY,164,1,1
+Doubao Seed 2.1 Pro,QuALITY,165,1,1
+Doubao Seed 2.1 Pro,QuALITY,166,1,1
+Doubao Seed 2.1 Pro,QuALITY,167,0,0
+Doubao Seed 2.1 Pro,QuALITY,168,1,1
+Doubao Seed 2.1 Pro,QuALITY,169,1,0
+Doubao Seed 2.1 Pro,QuALITY,170,1,1
+Doubao Seed 2.1 Pro,QuALITY,171,1,1
+Doubao Seed 2.1 Pro,QuALITY,172,1,1
+Doubao Seed 2.1 Pro,QuALITY,173,1,1
+Doubao Seed 2.1 Pro,QuALITY,174,1,1
+Doubao Seed 2.1 Pro,QuALITY,175,1,1
+Doubao Seed 2.1 Pro,QuALITY,176,1,1
+Doubao Seed 2.1 Pro,QuALITY,177,1,1
+Doubao Seed 2.1 Pro,QuALITY,178,1,0
+Doubao Seed 2.1 Pro,QuALITY,179,1,1
+Doubao Seed 2.1 Pro,QuALITY,180,1,1
+Doubao Seed 2.1 Pro,QuALITY,181,1,1
+Doubao Seed 2.1 Pro,QuALITY,182,1,1
+Doubao Seed 2.1 Pro,QuALITY,183,1,1
+Doubao Seed 2.1 Pro,QuALITY,184,1,1
+Doubao Seed 2.1 Pro,QuALITY,185,1,1
+Doubao Seed 2.1 Pro,QuALITY,186,1,1
+Doubao Seed 2.1 Pro,QuALITY,187,1,1
+Doubao Seed 2.1 Pro,QuALITY,188,1,1
+Doubao Seed 2.1 Pro,QuALITY,189,1,1
+Doubao Seed 2.1 Pro,QuALITY,190,1,1
+Doubao Seed 2.1 Pro,QuALITY,191,1,1
+Doubao Seed 2.1 Pro,QuALITY,192,1,1
+Doubao Seed 2.1 Pro,QuALITY,193,1,1
+Doubao Seed 2.1 Pro,QuALITY,194,1,1
+Doubao Seed 2.1 Pro,QuALITY,195,1,1
+Doubao Seed 2.1 Pro,QuALITY,196,1,1
+Doubao Seed 2.1 Pro,QuALITY,197,1,1
+Doubao Seed 2.1 Pro,QuALITY,198,1,0
+Doubao Seed 2.1 Pro,QuALITY,199,0,0
+Doubao Seed 2.1 Pro,QuALITY,200,1,1
+Doubao Seed 2.1 Pro,QuALITY,201,1,1
+Doubao Seed 2.1 Pro,QuALITY,202,1,1
+Doubao Seed 2.1 Pro,QuALITY,203,1,1
+Doubao Seed 2.1 Pro,QuALITY,204,1,1
+Doubao Seed 2.1 Pro,QuALITY,205,1,1
+Doubao Seed 2.1 Pro,QuALITY,206,1,1
+Doubao Seed 2.1 Pro,QuALITY,207,1,0
+Doubao Seed 2.1 Pro,QuALITY,208,1,1
+Doubao Seed 2.1 Pro,QuALITY,209,1,0
+Doubao Seed 2.1 Pro,QuALITY,210,1,1
+Doubao Seed 2.1 Pro,QuALITY,211,1,1
+Doubao Seed 2.1 Pro,QuALITY,212,0,0
+Doubao Seed 2.1 Pro,QuALITY,213,1,1
+Doubao Seed 2.1 Pro,QuALITY,214,1,1
+Doubao Seed 2.1 Pro,QuALITY,215,1,1
+Doubao Seed 2.1 Pro,QuALITY,216,1,1
+Doubao Seed 2.1 Pro,QuALITY,217,1,0
+Doubao Seed 2.1 Pro,QuALITY,218,1,1
+Doubao Seed 2.1 Pro,QuALITY,219,1,1
+Doubao Seed 2.1 Pro,QuALITY,220,1,1
+Doubao Seed 2.1 Pro,QuALITY,221,1,1
+Doubao Seed 2.1 Pro,QuALITY,222,1,1
+Doubao Seed 2.1 Pro,QuALITY,223,1,1
+Doubao Seed 2.1 Pro,QuALITY,224,1,1
+Doubao Seed 2.1 Pro,QuALITY,225,1,1
+Doubao Seed 2.1 Pro,QuALITY,226,1,1
+Doubao Seed 2.1 Pro,QuALITY,227,1,1
+Doubao Seed 2.1 Pro,QuALITY,228,1,1
+Doubao Seed 2.1 Pro,QuALITY,229,1,1
+Doubao Seed 2.1 Pro,QuALITY,230,1,1
+Doubao Seed 2.1 Pro,QuALITY,231,1,1
+Doubao Seed 2.1 Pro,QuALITY,232,1,1
+Doubao Seed 2.1 Pro,QuALITY,233,1,1
+Doubao Seed 2.1 Pro,QuALITY,234,1,1
+Doubao Seed 2.1 Pro,QuALITY,235,1,1
+Doubao Seed 2.1 Pro,QuALITY,236,1,1
+Doubao Seed 2.1 Pro,QuALITY,237,1,1
+Doubao Seed 2.1 Pro,QuALITY,238,1,1
+Doubao Seed 2.1 Pro,QuALITY,239,1,1
+Doubao Seed 2.1 Pro,QuALITY,240,1,1
+Doubao Seed 2.1 Pro,QuALITY,241,1,1
+Doubao Seed 2.1 Pro,QuALITY,242,0,0
+Doubao Seed 2.1 Pro,QuALITY,243,0,0
+Doubao Seed 2.1 Pro,QuALITY,244,1,1
+Doubao Seed 2.1 Pro,QuALITY,245,1,1
+Doubao Seed 2.1 Pro,QuALITY,246,1,1
+Doubao Seed 2.1 Pro,QuALITY,247,1,1
+Doubao Seed 2.1 Pro,QuALITY,248,0,0
+Doubao Seed 2.1 Pro,QuALITY,249,1,1
+Doubao Seed 2.1 Pro,QuALITY,250,1,1
+Doubao Seed 2.1 Pro,QuALITY,251,1,1
+Doubao Seed 2.1 Pro,QuALITY,252,1,1
+Doubao Seed 2.1 Pro,QuALITY,253,1,1
+Doubao Seed 2.1 Pro,QuALITY,254,1,1
+Doubao Seed 2.1 Pro,QuALITY,255,1,1
+Doubao Seed 2.1 Pro,QuALITY,256,1,1
+Doubao Seed 2.1 Pro,QuALITY,257,1,1
+Doubao Seed 2.1 Pro,QuALITY,258,1,1
+Doubao Seed 2.1 Pro,QuALITY,259,1,1
+Doubao Seed 2.1 Pro,QuALITY,260,1,1
+Doubao Seed 2.1 Pro,QuALITY,261,1,1
+Doubao Seed 2.1 Pro,QuALITY,262,1,1
+Doubao Seed 2.1 Pro,QuALITY,263,1,1
+Doubao Seed 2.1 Pro,QuALITY,264,1,1
+Doubao Seed 2.1 Pro,QuALITY,265,1,1
+Doubao Seed 2.1 Pro,QuALITY,266,1,1
+Doubao Seed 2.1 Pro,QuALITY,267,1,1
+Doubao Seed 2.1 Pro,QuALITY,268,1,1
+Doubao Seed 2.1 Pro,QuALITY,269,1,1
+Doubao Seed 2.1 Pro,QuALITY,270,1,1
+Doubao Seed 2.1 Pro,QuALITY,271,1,1
+Doubao Seed 2.1 Pro,QuALITY,272,0,0
+Doubao Seed 2.1 Pro,QuALITY,273,1,0
+Doubao Seed 2.1 Pro,QuALITY,274,1,1
+Doubao Seed 2.1 Pro,QuALITY,275,1,1
+Doubao Seed 2.1 Pro,QuALITY,276,0,1
+Doubao Seed 2.1 Pro,QuALITY,277,1,1
+Doubao Seed 2.1 Pro,QuALITY,278,1,1
+Doubao Seed 2.1 Pro,QuALITY,279,1,1
+Doubao Seed 2.1 Pro,QuALITY,280,1,1
+Doubao Seed 2.1 Pro,QuALITY,281,1,0
+Doubao Seed 2.1 Pro,QuALITY,282,1,1
+Doubao Seed 2.1 Pro,QuALITY,283,1,1
+Doubao Seed 2.1 Pro,QuALITY,284,1,1
+Doubao Seed 2.1 Pro,QuALITY,285,1,1
+Doubao Seed 2.1 Pro,QuALITY,286,0,1
+Doubao Seed 2.1 Pro,QuALITY,287,1,1
+Doubao Seed 2.1 Pro,QuALITY,288,1,1
+Doubao Seed 2.1 Pro,QuALITY,289,1,1
+Doubao Seed 2.1 Pro,QuALITY,290,0,0
+Doubao Seed 2.1 Pro,QuALITY,291,1,1
+Doubao Seed 2.1 Pro,QuALITY,292,1,1
+Doubao Seed 2.1 Pro,QuALITY,293,1,1
+Doubao Seed 2.1 Pro,QuALITY,294,1,1
+Doubao Seed 2.1 Pro,QuALITY,295,1,1
+Doubao Seed 2.1 Pro,QuALITY,296,0,0
+Doubao Seed 2.1 Pro,QuALITY,297,1,1
+Doubao Seed 2.1 Pro,QuALITY,298,1,0
+Doubao Seed 2.1 Pro,QuALITY,299,1,1
+Doubao Seed 2.1 Pro,QuALITY,300,1,1
+Doubao Seed 2.1 Pro,QuALITY,301,1,0
+Doubao Seed 2.1 Pro,QuALITY,302,1,1
+Doubao Seed 2.1 Pro,QuALITY,303,1,0
+Doubao Seed 2.1 Pro,QuALITY,304,0,1
+Doubao Seed 2.1 Pro,QuALITY,305,1,1
+Doubao Seed 2.1 Pro,QuALITY,307,1,1
+Doubao Seed 2.1 Pro,QuALITY,308,1,1
+Doubao Seed 2.1 Pro,QuALITY,309,1,1
+Doubao Seed 2.1 Pro,QuALITY,310,1,1
+Doubao Seed 2.1 Pro,QuALITY,311,1,1
+Doubao Seed 2.1 Pro,QuALITY,312,0,0
+Doubao Seed 2.1 Pro,QuALITY,313,1,1
+Doubao Seed 2.1 Pro,QuALITY,314,1,0
+Doubao Seed 2.1 Pro,QuALITY,315,1,1
+Doubao Seed 2.1 Pro,QuALITY,316,1,1
+Doubao Seed 2.1 Pro,QuALITY,317,1,1
+Doubao Seed 2.1 Pro,QuALITY,318,1,1
+Doubao Seed 2.1 Pro,QuALITY,319,1,1
+Doubao Seed 2.1 Pro,QuALITY,320,1,1
+Doubao Seed 2.1 Pro,QuALITY,321,1,1
+Doubao Seed 2.1 Pro,QuALITY,322,1,1
+Doubao Seed 2.1 Pro,QuALITY,323,1,1
+Doubao Seed 2.1 Pro,QuALITY,324,1,1
+Doubao Seed 2.1 Pro,QuALITY,325,1,1
+Doubao Seed 2.1 Pro,QuALITY,326,1,1
+Doubao Seed 2.1 Pro,QuALITY,327,1,1
+Doubao Seed 2.1 Pro,QuALITY,328,1,1
+Doubao Seed 2.1 Pro,QuALITY,329,1,1
+Doubao Seed 2.1 Pro,QuALITY,330,1,1
+Doubao Seed 2.1 Pro,QuALITY,331,1,1
+Doubao Seed 2.1 Pro,QuALITY,332,1,1
+Doubao Seed 2.1 Pro,QuALITY,333,1,1
+Doubao Seed 2.1 Pro,QuALITY,334,0,0
+Doubao Seed 2.1 Pro,QuALITY,335,0,0
+Doubao Seed 2.1 Pro,QuALITY,336,1,1
+Doubao Seed 2.1 Pro,QuALITY,337,0,1
+Doubao Seed 2.1 Pro,QuALITY,338,1,1
+Doubao Seed 2.1 Pro,QuALITY,339,1,1
+Doubao Seed 2.1 Pro,QuALITY,340,1,1
+Doubao Seed 2.1 Pro,QuALITY,341,1,1
+Doubao Seed 2.1 Pro,QuALITY,342,1,1
+Doubao Seed 2.1 Pro,QuALITY,343,1,1
+Doubao Seed 2.1 Pro,QuALITY,344,1,0
+Doubao Seed 2.1 Pro,QuALITY,345,1,1
+Doubao Seed 2.1 Pro,QuALITY,346,1,0
+Doubao Seed 2.1 Pro,QuALITY,347,1,1
+Doubao Seed 2.1 Pro,QuALITY,348,1,1
+Doubao Seed 2.1 Pro,QuALITY,349,1,1
+Doubao Seed 2.1 Pro,QuALITY,350,1,1
+Doubao Seed 2.1 Pro,QuALITY,351,1,1
+Doubao Seed 2.1 Pro,QuALITY,352,1,1
+Doubao Seed 2.1 Pro,QuALITY,353,1,1
+Doubao Seed 2.1 Pro,QuALITY,354,1,1
+Doubao Seed 2.1 Pro,QuALITY,355,1,1
+Doubao Seed 2.1 Pro,QuALITY,356,1,1
+Doubao Seed 2.1 Pro,QuALITY,357,1,1
+Doubao Seed 2.1 Pro,QuALITY,358,1,1
+Doubao Seed 2.1 Pro,QuALITY,359,1,1
+Doubao Seed 2.1 Pro,QuALITY,360,1,1
+Doubao Seed 2.1 Pro,QuALITY,361,1,1
+Doubao Seed 2.1 Pro,QuALITY,362,0,1
+Doubao Seed 2.1 Pro,QuALITY,363,1,1
+Doubao Seed 2.1 Pro,QuALITY,364,0,1
+Doubao Seed 2.1 Pro,QuALITY,365,1,1
+Doubao Seed 2.1 Pro,QuALITY,366,1,1
+Doubao Seed 2.1 Pro,QuALITY,367,1,1
+Doubao Seed 2.1 Pro,QuALITY,368,1,0
+Doubao Seed 2.1 Pro,QuALITY,369,1,1
+Doubao Seed 2.1 Pro,QuALITY,370,0,0
+Doubao Seed 2.1 Pro,QuALITY,371,1,1
+Doubao Seed 2.1 Pro,QuALITY,372,1,1
+Doubao Seed 2.1 Pro,QuALITY,373,1,1
+Doubao Seed 2.1 Pro,QuALITY,374,1,1
+Doubao Seed 2.1 Pro,QuALITY,375,0,0
+Doubao Seed 2.1 Pro,QuALITY,376,1,1
+Doubao Seed 2.1 Pro,QuALITY,377,1,1
+Doubao Seed 2.1 Pro,QuALITY,378,1,1
+Doubao Seed 2.1 Pro,QuALITY,379,1,0
+Doubao Seed 2.1 Pro,QuALITY,380,1,1
+Doubao Seed 2.1 Pro,QuALITY,381,1,1
+Doubao Seed 2.1 Pro,QuALITY,382,1,1
+Doubao Seed 2.1 Pro,QuALITY,383,1,1
+Doubao Seed 2.1 Pro,QuALITY,384,1,1
+Doubao Seed 2.1 Pro,QuALITY,385,1,1
+Doubao Seed 2.1 Pro,QuALITY,386,1,1
+Doubao Seed 2.1 Pro,QuALITY,387,1,1
+Doubao Seed 2.1 Pro,QuALITY,388,1,1
+Doubao Seed 2.1 Pro,QuALITY,389,1,1
+Doubao Seed 2.1 Pro,QuALITY,390,1,1
+Doubao Seed 2.1 Pro,QuALITY,391,1,1
+Doubao Seed 2.1 Pro,QuALITY,392,1,0
+Doubao Seed 2.1 Pro,QuALITY,393,1,1
+Doubao Seed 2.1 Pro,QuALITY,394,1,1
+Doubao Seed 2.1 Pro,QuALITY,395,1,1
+Doubao Seed 2.1 Pro,QuALITY,396,1,1
+Doubao Seed 2.1 Pro,QuALITY,397,1,1
+Doubao Seed 2.1 Pro,QuALITY,398,1,1
+Doubao Seed 2.1 Pro,QuALITY,399,1,0
+Doubao Seed 2.1 Pro,QuALITY,400,1,1
+Doubao Seed 2.1 Pro,QuALITY,401,1,1
+Doubao Seed 2.1 Pro,QuALITY,402,1,1
+Doubao Seed 2.1 Pro,QuALITY,403,1,1
+Doubao Seed 2.1 Pro,QuALITY,404,1,1
+Doubao Seed 2.1 Pro,QuALITY,405,1,1
+Doubao Seed 2.1 Pro,QuALITY,406,1,1
+Doubao Seed 2.1 Pro,QuALITY,407,1,1
+Doubao Seed 2.1 Pro,QuALITY,408,1,1
+Doubao Seed 2.1 Pro,QuALITY,409,0,0
+Doubao Seed 2.1 Pro,QuALITY,410,1,1
+Doubao Seed 2.1 Pro,QuALITY,411,1,0
+Doubao Seed 2.1 Pro,QuALITY,412,1,1
+Doubao Seed 2.1 Pro,QuALITY,413,1,1
+Doubao Seed 2.1 Pro,QuALITY,414,1,1
+Doubao Seed 2.1 Pro,QuALITY,415,1,1
+Doubao Seed 2.1 Pro,QuALITY,416,1,1
+Doubao Seed 2.1 Pro,QuALITY,417,1,1
+Doubao Seed 2.1 Pro,QuALITY,418,1,1
+Doubao Seed 2.1 Pro,QuALITY,419,1,1
+Doubao Seed 2.1 Pro,QuALITY,420,1,1
+Doubao Seed 2.1 Pro,QuALITY,421,0,0
+Doubao Seed 2.1 Pro,QuALITY,422,1,1
+Doubao Seed 2.1 Pro,QuALITY,423,1,1
+Doubao Seed 2.1 Pro,QuALITY,424,1,1
+Doubao Seed 2.1 Pro,QuALITY,425,1,1
+Doubao Seed 2.1 Pro,QuALITY,426,1,1
+Doubao Seed 2.1 Pro,QuALITY,427,1,1
+Doubao Seed 2.1 Pro,QuALITY,428,1,1
+Doubao Seed 2.1 Pro,QuALITY,429,1,1
+Doubao Seed 2.1 Pro,QuALITY,430,1,1
+Doubao Seed 2.1 Pro,QuALITY,431,1,1
+Doubao Seed 2.1 Pro,QuALITY,432,1,1
+Doubao Seed 2.1 Pro,QuALITY,433,1,1
+Doubao Seed 2.1 Pro,QuALITY,434,1,1
+Doubao Seed 2.1 Pro,QuALITY,435,1,0
+Doubao Seed 2.1 Pro,QuALITY,436,1,1
+Doubao Seed 2.1 Pro,QuALITY,437,1,1
+Doubao Seed 2.1 Pro,QuALITY,438,1,1
+Doubao Seed 2.1 Pro,QuALITY,439,1,1
+Doubao Seed 2.1 Pro,QuALITY,440,1,1
+Doubao Seed 2.1 Pro,QuALITY,441,0,0
+Doubao Seed 2.1 Pro,QuALITY,442,1,1
+Doubao Seed 2.1 Pro,QuALITY,443,1,1
+Doubao Seed 2.1 Pro,QuALITY,444,1,1
+Doubao Seed 2.1 Pro,QuALITY,445,1,1
+Doubao Seed 2.1 Pro,QuALITY,446,1,1
+Doubao Seed 2.1 Pro,QuALITY,447,1,0
+Doubao Seed 2.1 Pro,QuALITY,448,1,1
+Doubao Seed 2.1 Pro,QuALITY,449,1,1
+Doubao Seed 2.1 Pro,QuALITY,450,1,1
+Doubao Seed 2.1 Pro,QuALITY,451,1,1
+Doubao Seed 2.1 Pro,QuALITY,452,1,1
+Doubao Seed 2.1 Pro,QuALITY,453,1,1
+Doubao Seed 2.1 Pro,QuALITY,454,1,1
+Doubao Seed 2.1 Pro,QuALITY,455,1,1
+Doubao Seed 2.1 Pro,QuALITY,456,1,1
+Doubao Seed 2.1 Pro,QuALITY,457,1,0
+Doubao Seed 2.1 Pro,QuALITY,458,0,0
+Doubao Seed 2.1 Pro,QuALITY,459,1,1
+Doubao Seed 2.1 Pro,QuALITY,460,1,1
+Doubao Seed 2.1 Pro,QuALITY,461,1,1
+Doubao Seed 2.1 Pro,QuALITY,462,1,1
+Doubao Seed 2.1 Pro,QuALITY,463,1,1
+Doubao Seed 2.1 Pro,QuALITY,464,1,1
+Doubao Seed 2.1 Pro,QuALITY,465,0,0
+Doubao Seed 2.1 Pro,QuALITY,466,1,1
+Doubao Seed 2.1 Pro,QuALITY,467,0,1
+Doubao Seed 2.1 Pro,QuALITY,468,1,1
+Doubao Seed 2.1 Pro,QuALITY,469,1,1
+Doubao Seed 2.1 Pro,QuALITY,470,1,1
+Doubao Seed 2.1 Pro,QuALITY,471,1,1
+Doubao Seed 2.1 Pro,QuALITY,472,1,1
+Doubao Seed 2.1 Pro,QuALITY,473,1,1
+Doubao Seed 2.1 Pro,QuALITY,474,1,1
+Doubao Seed 2.1 Pro,QuALITY,475,1,1
+Doubao Seed 2.1 Pro,QuALITY,476,1,1
+Doubao Seed 2.1 Pro,QuALITY,477,1,1
+Doubao Seed 2.1 Pro,QuALITY,478,1,1
+Doubao Seed 2.1 Pro,QuALITY,479,1,1
+Doubao Seed 2.1 Pro,QuALITY,480,1,0
+Doubao Seed 2.1 Pro,QuALITY,481,1,1
+Doubao Seed 2.1 Pro,QuALITY,482,1,1
+Doubao Seed 2.1 Pro,QuALITY,483,1,1
+Doubao Seed 2.1 Pro,QuALITY,484,1,1
+Doubao Seed 2.1 Pro,QuALITY,485,1,1
+Doubao Seed 2.1 Pro,QuALITY,486,1,1
+Doubao Seed 2.1 Pro,QuALITY,487,1,1
+Doubao Seed 2.1 Pro,QuALITY,488,1,1
+Doubao Seed 2.1 Pro,QuALITY,489,1,1
+Doubao Seed 2.1 Pro,QuALITY,490,1,1
+Doubao Seed 2.1 Pro,QuALITY,491,1,1
+Doubao Seed 2.1 Pro,QuALITY,492,1,0
+Doubao Seed 2.1 Pro,QuALITY,493,1,1
+Doubao Seed 2.1 Pro,QuALITY,494,1,1
+Doubao Seed 2.1 Pro,QuALITY,495,1,1
+Doubao Seed 2.1 Pro,QuALITY,496,1,1
+Doubao Seed 2.1 Pro,QuALITY,497,1,1
+Doubao Seed 2.1 Pro,QuALITY,498,1,1
+Doubao Seed 2.1 Pro,QuALITY,499,1,1
+Doubao Seed 2.1 Pro,QuALITY,500,1,1
+Doubao Seed 2.1 Pro,QuALITY,501,1,1
+Doubao Seed 2.1 Pro,QuALITY,502,1,1
+Doubao Seed 2.1 Pro,QuALITY,503,1,1
+Doubao Seed 2.1 Pro,QuALITY,504,1,1
+Doubao Seed 2.1 Pro,QuALITY,505,1,1
+Doubao Seed 2.1 Pro,QuALITY,506,1,1
+Doubao Seed 2.1 Pro,QuALITY,507,1,1
+Doubao Seed 2.1 Pro,QuALITY,508,1,0
+Doubao Seed 2.1 Pro,QuALITY,509,1,1
+Doubao Seed 2.1 Pro,QuALITY,510,1,1
+Doubao Seed 2.1 Pro,QuALITY,511,1,1
+Doubao Seed 2.1 Pro,QuALITY,512,1,1
+Doubao Seed 2.1 Pro,QuALITY,513,1,1
+Doubao Seed 2.1 Pro,QuALITY,514,1,1
+Doubao Seed 2.1 Pro,QuALITY,515,1,1
+Doubao Seed 2.1 Pro,QuALITY,516,1,1
+Doubao Seed 2.1 Pro,QuALITY,517,1,1
+Doubao Seed 2.1 Pro,QuALITY,518,1,1
+Doubao Seed 2.1 Pro,QuALITY,519,1,1
+Doubao Seed 2.1 Pro,QuALITY,520,1,1
+Doubao Seed 2.1 Pro,QuALITY,521,0,1
+Doubao Seed 2.1 Pro,QuALITY,522,1,1
+Doubao Seed 2.1 Pro,QuALITY,523,1,1
+Doubao Seed 2.1 Pro,QuALITY,524,0,0
+Doubao Seed 2.1 Pro,QuALITY,525,1,1
+Doubao Seed 2.1 Pro,QuALITY,526,1,0
+Doubao Seed 2.1 Pro,QuALITY,527,1,1
+Doubao Seed 2.1 Pro,QuALITY,528,1,0
+Doubao Seed 2.1 Pro,QuALITY,529,1,1
+Doubao Seed 2.1 Pro,QuALITY,530,1,1
+Doubao Seed 2.1 Pro,QuALITY,531,1,1
+Doubao Seed 2.1 Pro,QuALITY,532,1,0
+Doubao Seed 2.1 Pro,QuALITY,533,1,1
+Doubao Seed 2.1 Pro,QuALITY,534,1,0
+Doubao Seed 2.1 Pro,QuALITY,535,1,1
+Doubao Seed 2.1 Pro,QuALITY,536,1,1
+Doubao Seed 2.1 Pro,QuALITY,537,1,1
+Doubao Seed 2.1 Pro,QuALITY,538,1,1
+Doubao Seed 2.1 Pro,QuALITY,539,1,0
+Doubao Seed 2.1 Pro,QuALITY,540,1,1
+Doubao Seed 2.1 Pro,QuALITY,541,1,1
+Doubao Seed 2.1 Pro,QuALITY,542,1,1
+Doubao Seed 2.1 Pro,QuALITY,543,1,1
+Doubao Seed 2.1 Pro,QuALITY,544,1,1
+Doubao Seed 2.1 Pro,QuALITY,545,1,0
+Doubao Seed 2.1 Pro,QuALITY,546,1,1
+Doubao Seed 2.1 Pro,QuALITY,547,1,1
+Doubao Seed 2.1 Pro,QuALITY,548,1,1
+Doubao Seed 2.1 Pro,QuALITY,549,1,1
+Doubao Seed 2.1 Pro,QuALITY,550,1,1
+Doubao Seed 2.1 Pro,QuALITY,551,1,1
+Doubao Seed 2.1 Pro,QuALITY,552,1,1
+Doubao Seed 2.1 Pro,QuALITY,553,1,1
+Doubao Seed 2.1 Pro,QuALITY,554,1,1
+Doubao Seed 2.1 Pro,QuALITY,555,0,1
+Doubao Seed 2.1 Pro,QuALITY,556,1,1
+Doubao Seed 2.1 Pro,QuALITY,557,1,1
+Doubao Seed 2.1 Pro,QuALITY,558,1,1
+Doubao Seed 2.1 Pro,QuALITY,559,1,1
+Doubao Seed 2.1 Pro,QuALITY,560,1,1
+Doubao Seed 2.1 Pro,QuALITY,561,1,1
+Doubao Seed 2.1 Pro,QuALITY,562,1,1
+Doubao Seed 2.1 Pro,QuALITY,563,1,1
+Doubao Seed 2.1 Pro,QuALITY,564,1,1
+Doubao Seed 2.1 Pro,QuALITY,565,1,1
+Doubao Seed 2.1 Pro,QuALITY,566,1,1
+Doubao Seed 2.1 Pro,QuALITY,567,1,1
+Doubao Seed 2.1 Pro,QuALITY,568,1,1
+Doubao Seed 2.1 Pro,QuALITY,569,1,1
+Doubao Seed 2.1 Pro,QuALITY,570,1,1
+Doubao Seed 2.1 Pro,QuALITY,572,1,1
+Doubao Seed 2.1 Pro,QuALITY,573,1,0
+Doubao Seed 2.1 Pro,QuALITY,574,1,1
+Doubao Seed 2.1 Pro,QuALITY,575,1,1
+Doubao Seed 2.1 Pro,QuALITY,576,1,1
+Doubao Seed 2.1 Pro,QuALITY,577,1,1
+Doubao Seed 2.1 Pro,QuALITY,578,0,1
+Doubao Seed 2.1 Pro,QuALITY,579,1,1
+Doubao Seed 2.1 Pro,QuALITY,580,1,0
+Doubao Seed 2.1 Pro,QuALITY,581,1,1
+Doubao Seed 2.1 Pro,QuALITY,582,1,1
+Doubao Seed 2.1 Pro,QuALITY,583,1,1
+Doubao Seed 2.1 Pro,QuALITY,584,1,1
+Doubao Seed 2.1 Pro,QuALITY,585,1,1
+Doubao Seed 2.1 Pro,QuALITY,586,0,0
+Doubao Seed 2.1 Pro,QuALITY,587,1,1
+Doubao Seed 2.1 Pro,QuALITY,588,1,1
+Doubao Seed 2.1 Pro,QuALITY,589,1,1
+Doubao Seed 2.1 Pro,QuALITY,590,1,1
+Doubao Seed 2.1 Pro,QuALITY,591,1,1
+Doubao Seed 2.1 Pro,QuALITY,592,1,1
+Doubao Seed 2.1 Pro,QuALITY,593,1,1
+Doubao Seed 2.1 Pro,QuALITY,594,1,1
+Doubao Seed 2.1 Pro,QuALITY,595,1,1
+Doubao Seed 2.1 Pro,QuALITY,596,1,1
+Doubao Seed 2.1 Pro,QuALITY,597,1,1
+Doubao Seed 2.1 Pro,QuALITY,598,1,1
+Doubao Seed 2.1 Pro,QuALITY,599,1,1
+Doubao Seed 2.1 Pro,QuALITY,600,1,1
+Doubao Seed 2.1 Pro,QuALITY,601,1,1
+Doubao Seed 2.1 Pro,QuALITY,602,0,0
+Doubao Seed 2.1 Pro,QuALITY,603,1,1
+Doubao Seed 2.1 Pro,QuALITY,604,1,1
+Doubao Seed 2.1 Pro,QuALITY,605,0,0
+Doubao Seed 2.1 Pro,QuALITY,606,1,0
+Doubao Seed 2.1 Pro,QuALITY,607,1,0
+Doubao Seed 2.1 Pro,QuALITY,608,1,1
+Doubao Seed 2.1 Pro,QuALITY,610,0,0
+Doubao Seed 2.1 Pro,QuALITY,611,1,1
+Doubao Seed 2.1 Pro,QuALITY,612,1,1
+Doubao Seed 2.1 Pro,QuALITY,615,1,1
+Doubao Seed 2.1 Pro,QuALITY,616,1,1
+Doubao Seed 2.1 Pro,QuALITY,617,1,1
+Doubao Seed 2.1 Pro,QuALITY,618,1,1
+Doubao Seed 2.1 Pro,QuALITY,619,1,1
+Doubao Seed 2.1 Pro,QuALITY,620,1,1
+Doubao Seed 2.1 Pro,QuALITY,621,0,0
+Doubao Seed 2.1 Pro,QuALITY,622,0,1
+Doubao Seed 2.1 Pro,QuALITY,623,1,1
+Doubao Seed 2.1 Pro,QuALITY,624,1,1
+Doubao Seed 2.1 Pro,QuALITY,625,1,1
+Doubao Seed 2.1 Pro,QuALITY,626,1,1
+Doubao Seed 2.1 Pro,QuALITY,627,1,1
+Doubao Seed 2.1 Pro,QuALITY,628,1,1
+Doubao Seed 2.1 Pro,QuALITY,629,1,1
+Doubao Seed 2.1 Pro,QuALITY,630,1,1
+Doubao Seed 2.1 Pro,QuALITY,631,1,1
+Doubao Seed 2.1 Pro,QuALITY,632,0,0
+Doubao Seed 2.1 Pro,QuALITY,633,1,1
+Doubao Seed 2.1 Pro,QuALITY,634,1,1
+Doubao Seed 2.1 Pro,QuALITY,635,1,1
+Doubao Seed 2.1 Pro,QuALITY,636,1,1
+Doubao Seed 2.1 Pro,QuALITY,637,1,1
+Doubao Seed 2.1 Pro,QuALITY,638,1,1
+Doubao Seed 2.1 Pro,QuALITY,639,1,1
+Doubao Seed 2.1 Pro,QuALITY,640,1,1
+Doubao Seed 2.1 Pro,QuALITY,641,1,0
+Doubao Seed 2.1 Pro,QuALITY,642,1,1
+Doubao Seed 2.1 Pro,QuALITY,643,1,1
+Doubao Seed 2.1 Pro,QuALITY,644,1,1
+Doubao Seed 2.1 Pro,QuALITY,645,1,1
+Doubao Seed 2.1 Pro,QuALITY,646,1,1
+Doubao Seed 2.1 Pro,QuALITY,647,1,1
+Doubao Seed 2.1 Pro,QuALITY,648,1,1
+Doubao Seed 2.1 Pro,QuALITY,649,1,1
+Doubao Seed 2.1 Pro,QuALITY,650,1,1
+Doubao Seed 2.1 Pro,QuALITY,651,1,1
+Doubao Seed 2.1 Pro,QuALITY,652,1,1
+Doubao Seed 2.1 Pro,QuALITY,653,1,1
+Doubao Seed 2.1 Pro,QuALITY,654,0,1
+Doubao Seed 2.1 Pro,QuALITY,655,1,1
+Doubao Seed 2.1 Pro,QuALITY,656,1,1
+Doubao Seed 2.1 Pro,QuALITY,657,1,1
+Doubao Seed 2.1 Pro,QuALITY,658,0,0
+Doubao Seed 2.1 Pro,QuALITY,659,1,1
+Doubao Seed 2.1 Pro,QuALITY,660,1,1
+Doubao Seed 2.1 Pro,QuALITY,661,0,0
+Doubao Seed 2.1 Pro,QuALITY,662,1,1
+Doubao Seed 2.1 Pro,QuALITY,663,1,1
+Doubao Seed 2.1 Pro,QuALITY,664,1,1
+Doubao Seed 2.1 Pro,QuALITY,665,1,1
+Doubao Seed 2.1 Pro,QuALITY,666,1,1
+Doubao Seed 2.1 Pro,QuALITY,667,1,0
+Doubao Seed 2.1 Pro,QuALITY,668,0,0
+Doubao Seed 2.1 Pro,QuALITY,669,1,1
+Doubao Seed 2.1 Pro,QuALITY,670,1,1
+Doubao Seed 2.1 Pro,QuALITY,671,1,1
+Doubao Seed 2.1 Pro,QuALITY,672,1,1
+Doubao Seed 2.1 Pro,QuALITY,673,1,1
+Doubao Seed 2.1 Pro,QuALITY,674,1,1
+Doubao Seed 2.1 Pro,QuALITY,675,1,1
+Doubao Seed 2.1 Pro,QuALITY,676,1,1
+Doubao Seed 2.1 Pro,QuALITY,677,1,1
+Doubao Seed 2.1 Pro,QuALITY,678,1,1
+Doubao Seed 2.1 Pro,QuALITY,679,1,1
+Doubao Seed 2.1 Pro,QuALITY,680,1,1
+Doubao Seed 2.1 Pro,QuALITY,681,0,0
+Doubao Seed 2.1 Pro,QuALITY,682,1,1
+Doubao Seed 2.1 Pro,QuALITY,683,1,0
+Doubao Seed 2.1 Pro,QuALITY,684,1,1
+Doubao Seed 2.1 Pro,QuALITY,685,1,1
+Doubao Seed 2.1 Pro,QuALITY,686,1,1
+Doubao Seed 2.1 Pro,QuALITY,687,1,1
+Doubao Seed 2.1 Pro,QuALITY,688,1,1
+Doubao Seed 2.1 Pro,QuALITY,689,1,1
+Doubao Seed 2.1 Pro,QuALITY,690,1,1
+Doubao Seed 2.1 Pro,QuALITY,691,1,1
+Doubao Seed 2.1 Pro,QuALITY,692,1,1
+Doubao Seed 2.1 Pro,QuALITY,693,1,1
+Doubao Seed 2.1 Pro,QuALITY,694,1,1
+Doubao Seed 2.1 Pro,QuALITY,695,1,1
+Doubao Seed 2.1 Pro,QuALITY,696,1,1
+Doubao Seed 2.1 Pro,QuALITY,697,1,0
+Doubao Seed 2.1 Pro,QuALITY,698,1,1
+Doubao Seed 2.1 Pro,QuALITY,699,1,1
+Doubao Seed 2.1 Pro,QuALITY,700,1,1
+Doubao Seed 2.1 Pro,QuALITY,701,1,1
+Doubao Seed 2.1 Pro,QuALITY,702,1,1
+Doubao Seed 2.1 Pro,QuALITY,703,1,1
+Doubao Seed 2.1 Pro,QuALITY,704,1,1
+Doubao Seed 2.1 Pro,QuALITY,705,1,1
+Doubao Seed 2.1 Pro,QuALITY,706,0,0
+Doubao Seed 2.1 Pro,QuALITY,707,1,1
+Doubao Seed 2.1 Pro,QuALITY,708,1,0
+Doubao Seed 2.1 Pro,QuALITY,709,1,1
+Doubao Seed 2.1 Pro,QuALITY,710,0,0
+Doubao Seed 2.1 Pro,QuALITY,711,1,1
+Doubao Seed 2.1 Pro,QuALITY,712,1,1
+Doubao Seed 2.1 Pro,QuALITY,713,0,0
+Doubao Seed 2.1 Pro,QuALITY,714,1,1
+Doubao Seed 2.1 Pro,QuALITY,715,1,1
+Doubao Seed 2.1 Pro,QuALITY,716,1,1
+Doubao Seed 2.1 Pro,QuALITY,717,1,1
+Doubao Seed 2.1 Pro,QuALITY,718,1,1
+Doubao Seed 2.1 Pro,QuALITY,719,1,1
+Doubao Seed 2.1 Pro,QuALITY,720,0,0
+Doubao Seed 2.1 Pro,QuALITY,721,1,1
+Doubao Seed 2.1 Pro,QuALITY,722,1,0
+Doubao Seed 2.1 Pro,QuALITY,723,0,1
+Doubao Seed 2.1 Pro,QuALITY,724,1,1
+Doubao Seed 2.1 Pro,QuALITY,725,1,1
+Doubao Seed 2.1 Pro,QuALITY,726,1,1
+Doubao Seed 2.1 Pro,QuALITY,727,1,1
+Doubao Seed 2.1 Pro,QuALITY,728,1,1
+Doubao Seed 2.1 Pro,QuALITY,729,1,1
+Doubao Seed 2.1 Pro,QuALITY,730,1,1
+Doubao Seed 2.1 Pro,QuALITY,731,1,1
+Doubao Seed 2.1 Pro,QuALITY,732,1,1
+Doubao Seed 2.1 Pro,QuALITY,733,1,1
+Doubao Seed 2.1 Pro,QuALITY,734,1,1
+Doubao Seed 2.1 Pro,QuALITY,735,1,1
+Doubao Seed 2.1 Pro,QuALITY,736,1,1
+Doubao Seed 2.1 Pro,QuALITY,737,1,1
+Doubao Seed 2.1 Pro,QuALITY,738,1,1
+Doubao Seed 2.1 Pro,QuALITY,739,1,1
+Doubao Seed 2.1 Pro,QuALITY,740,1,1
+Doubao Seed 2.1 Pro,QuALITY,741,1,1
+Doubao Seed 2.1 Pro,QuALITY,742,1,1
+Doubao Seed 2.1 Pro,QuALITY,743,1,1
+Doubao Seed 2.1 Pro,QuALITY,744,1,1
+Doubao Seed 2.1 Pro,QuALITY,745,1,1
+Doubao Seed 2.1 Pro,QuALITY,746,1,1
+Doubao Seed 2.1 Pro,QuALITY,747,1,1
+Doubao Seed 2.1 Pro,QuALITY,748,1,1
+Doubao Seed 2.1 Pro,QuALITY,749,1,1
+Doubao Seed 2.1 Pro,QuALITY,750,1,1
+Doubao Seed 2.1 Pro,QuALITY,751,1,1
+Doubao Seed 2.1 Pro,QuALITY,752,1,0
+Doubao Seed 2.1 Pro,QuALITY,753,1,1
+Doubao Seed 2.1 Pro,QuALITY,754,1,1
+Doubao Seed 2.1 Pro,QuALITY,755,1,1
+Doubao Seed 2.1 Pro,QuALITY,756,0,1
+Doubao Seed 2.1 Pro,QuALITY,757,1,1
+Doubao Seed 2.1 Pro,QuALITY,758,1,1
+Doubao Seed 2.1 Pro,QuALITY,759,1,1
+Doubao Seed 2.1 Pro,QuALITY,760,1,1
+Doubao Seed 2.1 Pro,QuALITY,761,1,1
+Doubao Seed 2.1 Pro,QuALITY,762,1,0
+Doubao Seed 2.1 Pro,QuALITY,763,1,1
+Doubao Seed 2.1 Pro,QuALITY,764,1,1
+Doubao Seed 2.1 Pro,QuALITY,765,1,1
+Doubao Seed 2.1 Pro,QuALITY,766,1,1
+Doubao Seed 2.1 Pro,QuALITY,767,1,1
+Doubao Seed 2.1 Pro,QuALITY,768,1,1
+Doubao Seed 2.1 Pro,QuALITY,769,1,1
+Doubao Seed 2.1 Pro,QuALITY,770,1,1
+Doubao Seed 2.1 Pro,QuALITY,771,1,1
+Doubao Seed 2.1 Pro,QuALITY,772,1,1
+Doubao Seed 2.1 Pro,QuALITY,773,1,1
+Doubao Seed 2.1 Pro,QuALITY,774,1,1
+Doubao Seed 2.1 Pro,QuALITY,775,1,1
+Doubao Seed 2.1 Pro,QuALITY,776,1,0
+Doubao Seed 2.1 Pro,QuALITY,777,1,1
+Doubao Seed 2.1 Pro,QuALITY,778,1,1
+Doubao Seed 2.1 Pro,QuALITY,779,1,1
+Doubao Seed 2.1 Pro,QuALITY,780,1,1
+Doubao Seed 2.1 Pro,QuALITY,781,1,1
+Doubao Seed 2.1 Pro,QuALITY,782,1,1
+Doubao Seed 2.1 Pro,QuALITY,783,1,1
+Doubao Seed 2.1 Pro,QuALITY,784,0,0
+Doubao Seed 2.1 Pro,QuALITY,785,1,1
+Doubao Seed 2.1 Pro,QuALITY,786,1,1
+Doubao Seed 2.1 Pro,QuALITY,787,1,1
+Doubao Seed 2.1 Pro,QuALITY,788,1,1
+Doubao Seed 2.1 Pro,QuALITY,789,1,1
+Doubao Seed 2.1 Pro,QuALITY,790,1,1
+Doubao Seed 2.1 Pro,QuALITY,791,1,1
+Doubao Seed 2.1 Pro,QuALITY,792,1,1
+Doubao Seed 2.1 Pro,QuALITY,793,0,0
+Doubao Seed 2.1 Pro,QuALITY,794,1,1
+Doubao Seed 2.1 Pro,QuALITY,795,1,1
+Doubao Seed 2.1 Pro,QuALITY,796,1,1
+Doubao Seed 2.1 Pro,QuALITY,797,1,1
+Doubao Seed 2.1 Pro,QuALITY,798,1,0
+Doubao Seed 2.1 Pro,QuALITY,799,1,1
+Doubao Seed 2.1 Pro,QuALITY,800,1,1
+Doubao Seed 2.1 Pro,QuALITY,801,1,1
+Doubao Seed 2.1 Pro,QuALITY,802,0,0
+Doubao Seed 2.1 Pro,QuALITY,803,1,1
+Doubao Seed 2.1 Pro,QuALITY,804,1,0
+Doubao Seed 2.1 Pro,QuALITY,805,1,0
+Doubao Seed 2.1 Pro,QuALITY,806,1,1
+Doubao Seed 2.1 Pro,QuALITY,807,1,1
+Doubao Seed 2.1 Pro,QuALITY,808,1,1
+Doubao Seed 2.1 Pro,QuALITY,809,1,1
+Doubao Seed 2.1 Pro,QuALITY,810,0,1
+Doubao Seed 2.1 Pro,QuALITY,811,1,1
+Doubao Seed 2.1 Pro,QuALITY,812,1,1
+Doubao Seed 2.1 Pro,QuALITY,813,1,1
+Doubao Seed 2.1 Pro,QuALITY,814,1,1
+Doubao Seed 2.1 Pro,QuALITY,815,1,1
+Doubao Seed 2.1 Pro,QuALITY,816,1,1
+Doubao Seed 2.1 Pro,QuALITY,817,1,1
+Doubao Seed 2.1 Pro,QuALITY,818,1,0
+Doubao Seed 2.1 Pro,QuALITY,819,1,1
+Doubao Seed 2.1 Pro,QuALITY,820,1,1
+Doubao Seed 2.1 Pro,QuALITY,821,1,1
+Doubao Seed 2.1 Pro,QuALITY,822,1,1
+Doubao Seed 2.1 Pro,QuALITY,823,1,1
+Doubao Seed 2.1 Pro,QuALITY,824,1,1
+Doubao Seed 2.1 Pro,QuALITY,825,0,1
+Doubao Seed 2.1 Pro,QuALITY,826,0,1
+Doubao Seed 2.1 Pro,QuALITY,827,1,1
+Doubao Seed 2.1 Pro,QuALITY,828,1,1
+Doubao Seed 2.1 Pro,QuALITY,829,1,1
+Doubao Seed 2.1 Pro,QuALITY,830,1,1
+Doubao Seed 2.1 Pro,QuALITY,831,1,1
+Doubao Seed 2.1 Pro,QuALITY,832,1,1
+Doubao Seed 2.1 Pro,QuALITY,833,1,1
+Doubao Seed 2.1 Pro,QuALITY,834,1,1
+Doubao Seed 2.1 Pro,QuALITY,835,1,1
+Doubao Seed 2.1 Pro,QuALITY,837,1,1
+Doubao Seed 2.1 Pro,QuALITY,838,1,1
+Doubao Seed 2.1 Pro,QuALITY,839,0,0
+Doubao Seed 2.1 Pro,QuALITY,840,1,1
+Doubao Seed 2.1 Pro,QuALITY,841,1,1
+Doubao Seed 2.1 Pro,QuALITY,842,1,1
+Doubao Seed 2.1 Pro,QuALITY,843,1,1
+Doubao Seed 2.1 Pro,QuALITY,844,1,1
+Doubao Seed 2.1 Pro,QuALITY,845,1,1
+Doubao Seed 2.1 Pro,QuALITY,846,1,1
+Doubao Seed 2.1 Pro,QuALITY,847,1,1
+Doubao Seed 2.1 Pro,QuALITY,848,1,1
+Doubao Seed 2.1 Pro,QuALITY,849,0,1
+Doubao Seed 2.1 Pro,QuALITY,850,1,1
+Doubao Seed 2.1 Pro,QuALITY,851,0,1
+Doubao Seed 2.1 Pro,QuALITY,852,1,1
+Doubao Seed 2.1 Pro,QuALITY,853,1,1
+Doubao Seed 2.1 Pro,QuALITY,854,1,1
+Doubao Seed 2.1 Pro,QuALITY,855,1,1
+Doubao Seed 2.1 Pro,QuALITY,856,1,1
+Doubao Seed 2.1 Pro,QuALITY,857,1,1
+Doubao Seed 2.1 Pro,QuALITY,858,1,1
+Doubao Seed 2.1 Pro,QuALITY,859,1,1
+Doubao Seed 2.1 Pro,QuALITY,860,1,1
+Doubao Seed 2.1 Pro,QuALITY,861,1,1
+Doubao Seed 2.1 Pro,QuALITY,862,0,0
+Doubao Seed 2.1 Pro,QuALITY,863,0,0
+Doubao Seed 2.1 Pro,QuALITY,864,1,1
+Doubao Seed 2.1 Pro,QuALITY,865,1,1
+Doubao Seed 2.1 Pro,QuALITY,866,1,1
+Doubao Seed 2.1 Pro,QuALITY,867,1,1
+Doubao Seed 2.1 Pro,QuALITY,868,1,1
+Doubao Seed 2.1 Pro,QuALITY,869,1,1
+Doubao Seed 2.1 Pro,QuALITY,870,1,0
+Doubao Seed 2.1 Pro,QuALITY,871,1,0
+Doubao Seed 2.1 Pro,QuALITY,872,1,1
+Doubao Seed 2.1 Pro,QuALITY,873,1,1
+Doubao Seed 2.1 Pro,QuALITY,874,1,0
+Doubao Seed 2.1 Pro,QuALITY,875,1,1
+Doubao Seed 2.1 Pro,QuALITY,876,0,0
+Doubao Seed 2.1 Pro,QuALITY,877,1,1
+Doubao Seed 2.1 Pro,QuALITY,878,1,1
+Doubao Seed 2.1 Pro,QuALITY,879,1,1
+Doubao Seed 2.1 Pro,QuALITY,880,1,1
+Doubao Seed 2.1 Pro,QuALITY,881,1,1
+Doubao Seed 2.1 Pro,QuALITY,882,1,1
+Doubao Seed 2.1 Pro,QuALITY,883,1,1
+Doubao Seed 2.1 Pro,QuALITY,884,1,0
+Doubao Seed 2.1 Pro,QuALITY,885,1,1
+Doubao Seed 2.1 Pro,QuALITY,886,1,1
+Doubao Seed 2.1 Pro,QuALITY,887,1,1
+Doubao Seed 2.1 Pro,QuALITY,888,1,1
+Doubao Seed 2.1 Pro,QuALITY,889,1,1
+Doubao Seed 2.1 Pro,QuALITY,890,1,1
+Doubao Seed 2.1 Pro,QuALITY,891,1,0
+Doubao Seed 2.1 Pro,QuALITY,892,1,0
+Doubao Seed 2.1 Pro,QuALITY,893,1,1
+Doubao Seed 2.1 Pro,QuALITY,894,1,1
+Doubao Seed 2.1 Pro,QuALITY,895,1,1
+Doubao Seed 2.1 Pro,QuALITY,896,0,1
+Doubao Seed 2.1 Pro,QuALITY,897,1,1
+Doubao Seed 2.1 Pro,QuALITY,898,1,1
+Doubao Seed 2.1 Pro,QuALITY,899,1,1
+Doubao Seed 2.1 Pro,QuALITY,900,1,1
+Doubao Seed 2.1 Pro,QuALITY,901,1,0
+Doubao Seed 2.1 Pro,QuALITY,902,1,1
+Doubao Seed 2.1 Pro,QuALITY,903,1,1
+Doubao Seed 2.1 Pro,QuALITY,904,1,1
+Doubao Seed 2.1 Pro,QuALITY,905,1,0
+Doubao Seed 2.1 Pro,QuALITY,906,0,0
+Doubao Seed 2.1 Pro,QuALITY,907,1,1
+Doubao Seed 2.1 Pro,QuALITY,908,1,1
+Doubao Seed 2.1 Pro,QuALITY,909,1,1
+Doubao Seed 2.1 Pro,QuALITY,910,1,1
+Doubao Seed 2.1 Pro,QuALITY,911,1,1
+Doubao Seed 2.1 Pro,QuALITY,912,1,0
+Doubao Seed 2.1 Pro,QuALITY,913,1,1
+Doubao Seed 2.1 Pro,QuALITY,914,1,1
+Doubao Seed 2.1 Pro,QuALITY,915,1,1
+Doubao Seed 2.1 Pro,QuALITY,916,1,1
+Doubao Seed 2.1 Pro,QuALITY,917,1,1
+Doubao Seed 2.1 Pro,QuALITY,918,1,1
+Doubao Seed 2.1 Pro,QuALITY,919,1,1
+Doubao Seed 2.1 Pro,QuALITY,920,1,1
+Doubao Seed 2.1 Pro,QuALITY,921,0,0
+Doubao Seed 2.1 Pro,QuALITY,922,1,1
+Doubao Seed 2.1 Pro,QuALITY,923,1,1
+Doubao Seed 2.1 Pro,QuALITY,924,0,0
+Doubao Seed 2.1 Pro,QuALITY,925,1,1
+Doubao Seed 2.1 Pro,QuALITY,926,1,1
+Doubao Seed 2.1 Pro,QuALITY,927,1,0
+Doubao Seed 2.1 Pro,QuALITY,928,0,0
+Doubao Seed 2.1 Pro,QuALITY,929,1,1
+Doubao Seed 2.1 Pro,QuALITY,930,1,1
+Doubao Seed 2.1 Pro,QuALITY,931,1,0
+Doubao Seed 2.1 Pro,QuALITY,932,1,1
+Doubao Seed 2.1 Pro,QuALITY,933,1,1
+Doubao Seed 2.1 Pro,QuALITY,934,1,1
+Doubao Seed 2.1 Pro,QuALITY,935,1,1
+Doubao Seed 2.1 Pro,QuALITY,936,1,1
+Doubao Seed 2.1 Pro,QuALITY,937,1,1
+Doubao Seed 2.1 Pro,QuALITY,938,1,1
+Doubao Seed 2.1 Pro,QuALITY,939,1,1
+Doubao Seed 2.1 Pro,QuALITY,940,1,1
+Doubao Seed 2.1 Pro,QuALITY,941,1,0
+Doubao Seed 2.1 Pro,QuALITY,942,1,1
+Doubao Seed 2.1 Pro,QuALITY,943,1,1
+Doubao Seed 2.1 Pro,QuALITY,944,1,1
+Doubao Seed 2.1 Pro,QuALITY,945,1,1
+Doubao Seed 2.1 Pro,QuALITY,946,1,1
+Doubao Seed 2.1 Pro,QuALITY,947,1,1
+Doubao Seed 2.1 Pro,QuALITY,948,1,0
+Doubao Seed 2.1 Pro,QuALITY,949,1,1
+Doubao Seed 2.1 Pro,QuALITY,950,0,1
+Doubao Seed 2.1 Pro,QuALITY,951,1,1
+Doubao Seed 2.1 Pro,QuALITY,952,1,1
+Doubao Seed 2.1 Pro,QuALITY,953,1,1
+Doubao Seed 2.1 Pro,QuALITY,954,1,1
+Doubao Seed 2.1 Pro,QuALITY,955,1,1
+Doubao Seed 2.1 Pro,QuALITY,956,1,1
+Doubao Seed 2.1 Pro,QuALITY,957,1,1
+Doubao Seed 2.1 Pro,QuALITY,958,1,0
+Doubao Seed 2.1 Pro,QuALITY,959,1,1
+Doubao Seed 2.1 Pro,QuALITY,960,1,1
+Doubao Seed 2.1 Pro,QuALITY,961,1,1
+Doubao Seed 2.1 Pro,QuALITY,962,0,0
+Doubao Seed 2.1 Pro,QuALITY,963,1,1
+Doubao Seed 2.1 Pro,QuALITY,964,1,1
+Doubao Seed 2.1 Pro,QuALITY,965,1,1
+Doubao Seed 2.1 Pro,QuALITY,966,1,1
+Doubao Seed 2.1 Pro,QuALITY,967,1,1
+Doubao Seed 2.1 Pro,QuALITY,968,1,1
+Doubao Seed 2.1 Pro,QuALITY,969,1,1
+Doubao Seed 2.1 Pro,QuALITY,970,1,1
+Doubao Seed 2.1 Pro,QuALITY,971,1,1
+Doubao Seed 2.1 Pro,QuALITY,972,1,1
+Doubao Seed 2.1 Pro,QuALITY,973,1,1
+Doubao Seed 2.1 Pro,QuALITY,974,1,1
+Doubao Seed 2.1 Pro,QuALITY,975,1,1
+Doubao Seed 2.1 Pro,QuALITY,976,1,0
+Doubao Seed 2.1 Pro,QuALITY,977,1,1
+Doubao Seed 2.1 Pro,QuALITY,978,0,1
+Doubao Seed 2.1 Pro,QuALITY,979,1,1
+Doubao Seed 2.1 Pro,QuALITY,980,1,1
+Doubao Seed 2.1 Pro,QuALITY,981,1,1
+Doubao Seed 2.1 Pro,QuALITY,982,1,1
+Doubao Seed 2.1 Pro,QuALITY,983,1,1
+Doubao Seed 2.1 Pro,QuALITY,984,0,0
+Doubao Seed 2.1 Pro,QuALITY,985,1,1
+Doubao Seed 2.1 Pro,QuALITY,986,1,1
+Doubao Seed 2.1 Pro,QuALITY,987,1,1
+Doubao Seed 2.1 Pro,QuALITY,988,1,1
+Doubao Seed 2.1 Pro,QuALITY,989,1,1
+Doubao Seed 2.1 Pro,QuALITY,990,1,1
+Doubao Seed 2.1 Pro,QuALITY,991,1,1
+Doubao Seed 2.1 Pro,QuALITY,992,1,1
+Doubao Seed 2.1 Pro,QuALITY,993,1,1
+Doubao Seed 2.1 Pro,QuALITY,994,1,1
+Doubao Seed 2.1 Pro,QuALITY,995,1,1
+Doubao Seed 2.1 Pro,QuALITY,996,1,1
+Doubao Seed 2.1 Pro,QuALITY,997,1,1
+Doubao Seed 2.1 Pro,QuALITY,998,1,1
+Doubao Seed 2.1 Pro,QuALITY,999,1,1
+Doubao Seed 2.1 Pro,QuALITY,1000,1,1
+Doubao Seed 2.1 Pro,SynContextQA,1,1,1
+Doubao Seed 2.1 Pro,SynContextQA,2,1,1
+Doubao Seed 2.1 Pro,SynContextQA,3,1,0
+Doubao Seed 2.1 Pro,SynContextQA,4,1,1
+Doubao Seed 2.1 Pro,SynContextQA,5,1,1
+Doubao Seed 2.1 Pro,SynContextQA,6,1,1
+Doubao Seed 2.1 Pro,SynContextQA,7,1,1
+Doubao Seed 2.1 Pro,SynContextQA,8,1,0
+Doubao Seed 2.1 Pro,SynContextQA,9,1,1
+Doubao Seed 2.1 Pro,SynContextQA,10,1,1
+Doubao Seed 2.1 Pro,SynContextQA,11,1,1
+Doubao Seed 2.1 Pro,SynContextQA,12,1,1
+Doubao Seed 2.1 Pro,SynContextQA,13,1,1
+Doubao Seed 2.1 Pro,SynContextQA,14,1,1
+Doubao Seed 2.1 Pro,SynContextQA,15,1,1
+Doubao Seed 2.1 Pro,SynContextQA,16,1,1
+Doubao Seed 2.1 Pro,SynContextQA,17,1,1
+Doubao Seed 2.1 Pro,SynContextQA,18,1,0
+Doubao Seed 2.1 Pro,SynContextQA,19,1,1
+Doubao Seed 2.1 Pro,SynContextQA,20,1,1
+Doubao Seed 2.1 Pro,SynContextQA,21,1,1
+Doubao Seed 2.1 Pro,SynContextQA,22,1,1
+Doubao Seed 2.1 Pro,SynContextQA,23,1,1
+Doubao Seed 2.1 Pro,SynContextQA,24,1,1
+Doubao Seed 2.1 Pro,SynContextQA,25,1,1
+Doubao Seed 2.1 Pro,SynContextQA,26,1,1
+Doubao Seed 2.1 Pro,SynContextQA,27,1,1
+Doubao Seed 2.1 Pro,SynContextQA,28,1,1
+Doubao Seed 2.1 Pro,SynContextQA,29,1,1
+Doubao Seed 2.1 Pro,SynContextQA,30,1,1
+Doubao Seed 2.1 Pro,SynContextQA,31,1,1
+Doubao Seed 2.1 Pro,SynContextQA,32,1,1
+Doubao Seed 2.1 Pro,SynContextQA,33,1,1
+Doubao Seed 2.1 Pro,SynContextQA,34,1,1
+Doubao Seed 2.1 Pro,SynContextQA,35,1,1
+Doubao Seed 2.1 Pro,SynContextQA,36,1,0
+Doubao Seed 2.1 Pro,SynContextQA,37,1,1
+Doubao Seed 2.1 Pro,SynContextQA,38,1,1
+Doubao Seed 2.1 Pro,SynContextQA,39,1,1
+Doubao Seed 2.1 Pro,SynContextQA,40,1,0
+Doubao Seed 2.1 Pro,SynContextQA,41,1,1
+Doubao Seed 2.1 Pro,SynContextQA,42,1,1
+Doubao Seed 2.1 Pro,SynContextQA,43,1,1
+Doubao Seed 2.1 Pro,SynContextQA,44,1,1
+Doubao Seed 2.1 Pro,SynContextQA,45,1,1
+Doubao Seed 2.1 Pro,SynContextQA,46,1,1
+Doubao Seed 2.1 Pro,SynContextQA,47,1,1
+Doubao Seed 2.1 Pro,SynContextQA,48,1,1
+Doubao Seed 2.1 Pro,SynContextQA,49,1,1
+Doubao Seed 2.1 Pro,SynContextQA,50,1,0
+Doubao Seed 2.1 Pro,SynContextQA,51,1,1
+Doubao Seed 2.1 Pro,SynContextQA,52,1,1
+Doubao Seed 2.1 Pro,SynContextQA,53,1,1
+Doubao Seed 2.1 Pro,SynContextQA,54,0,0
+Doubao Seed 2.1 Pro,SynContextQA,55,1,1
+Doubao Seed 2.1 Pro,SynContextQA,56,1,1
+Doubao Seed 2.1 Pro,SynContextQA,57,1,1
+Doubao Seed 2.1 Pro,SynContextQA,58,1,1
+Doubao Seed 2.1 Pro,SynContextQA,59,1,1
+Doubao Seed 2.1 Pro,SynContextQA,60,1,1
+Doubao Seed 2.1 Pro,SynContextQA,61,1,1
+Doubao Seed 2.1 Pro,SynContextQA,62,1,1
+Doubao Seed 2.1 Pro,SynContextQA,63,1,0
+Doubao Seed 2.1 Pro,SynContextQA,64,1,1
+Doubao Seed 2.1 Pro,SynContextQA,65,1,1
+Doubao Seed 2.1 Pro,SynContextQA,66,1,1
+Doubao Seed 2.1 Pro,SynContextQA,67,1,1
+Doubao Seed 2.1 Pro,SynContextQA,68,1,1
+Doubao Seed 2.1 Pro,SynContextQA,69,1,1
+Doubao Seed 2.1 Pro,SynContextQA,70,1,1
+Doubao Seed 2.1 Pro,SynContextQA,71,1,1
+Doubao Seed 2.1 Pro,SynContextQA,72,1,1
+Doubao Seed 2.1 Pro,SynContextQA,73,1,1
+Doubao Seed 2.1 Pro,SynContextQA,74,1,1
+Doubao Seed 2.1 Pro,SynContextQA,75,1,1
+Doubao Seed 2.1 Pro,SynContextQA,76,1,1
+Doubao Seed 2.1 Pro,SynContextQA,77,1,1
+Doubao Seed 2.1 Pro,SynContextQA,78,1,1
+Doubao Seed 2.1 Pro,SynContextQA,79,1,1
+Doubao Seed 2.1 Pro,SynContextQA,80,1,0
+Doubao Seed 2.1 Pro,SynContextQA,81,1,1
+Doubao Seed 2.1 Pro,SynContextQA,82,1,1
+Doubao Seed 2.1 Pro,SynContextQA,83,1,0
+Doubao Seed 2.1 Pro,SynContextQA,84,1,1
+Doubao Seed 2.1 Pro,SynContextQA,85,1,1
+Doubao Seed 2.1 Pro,SynContextQA,86,1,1
+Doubao Seed 2.1 Pro,SynContextQA,87,1,1
+Doubao Seed 2.1 Pro,SynContextQA,88,1,1
+Doubao Seed 2.1 Pro,SynContextQA,89,0,0
+Doubao Seed 2.1 Pro,SynContextQA,90,1,1
+Doubao Seed 2.1 Pro,SynContextQA,91,1,1
+Doubao Seed 2.1 Pro,SynContextQA,92,1,1
+Doubao Seed 2.1 Pro,SynContextQA,93,1,0
+Doubao Seed 2.1 Pro,SynContextQA,94,1,1
+Doubao Seed 2.1 Pro,SynContextQA,95,1,1
+Doubao Seed 2.1 Pro,SynContextQA,96,1,1
+Doubao Seed 2.1 Pro,SynContextQA,97,1,1
+Doubao Seed 2.1 Pro,SynContextQA,98,1,1
+Doubao Seed 2.1 Pro,SynContextQA,99,1,0
+Doubao Seed 2.1 Pro,SynContextQA,100,1,1
+Doubao Seed 2.1 Pro,SynContextQA,101,1,1
+Doubao Seed 2.1 Pro,SynContextQA,102,1,1
+Doubao Seed 2.1 Pro,SynContextQA,103,1,1
+Doubao Seed 2.1 Pro,SynContextQA,104,1,1
+Doubao Seed 2.1 Pro,SynContextQA,105,1,1
+Doubao Seed 2.1 Pro,SynContextQA,106,1,1
+Doubao Seed 2.1 Pro,SynContextQA,107,1,1
+Doubao Seed 2.1 Pro,SynContextQA,108,1,1
+Doubao Seed 2.1 Pro,SynContextQA,109,1,1
+Doubao Seed 2.1 Pro,SynContextQA,110,1,1
+Doubao Seed 2.1 Pro,SynContextQA,111,1,1
+Doubao Seed 2.1 Pro,SynContextQA,112,1,0
+Doubao Seed 2.1 Pro,SynContextQA,113,1,1
+Doubao Seed 2.1 Pro,SynContextQA,114,1,1
+Doubao Seed 2.1 Pro,SynContextQA,115,1,1
+Doubao Seed 2.1 Pro,SynContextQA,116,1,1
+Doubao Seed 2.1 Pro,SynContextQA,117,1,1
+Doubao Seed 2.1 Pro,SynContextQA,118,1,1
+Doubao Seed 2.1 Pro,SynContextQA,119,1,1
+Doubao Seed 2.1 Pro,SynContextQA,120,1,1
+Doubao Seed 2.1 Pro,SynContextQA,121,1,1
+Doubao Seed 2.1 Pro,SynContextQA,122,1,1
+Doubao Seed 2.1 Pro,SynContextQA,123,1,1
+Doubao Seed 2.1 Pro,SynContextQA,124,1,1
+Doubao Seed 2.1 Pro,SynContextQA,125,1,1
+Doubao Seed 2.1 Pro,SynContextQA,126,1,1
+Doubao Seed 2.1 Pro,SynContextQA,127,1,1
+Doubao Seed 2.1 Pro,SynContextQA,128,1,1
+Doubao Seed 2.1 Pro,SynContextQA,129,1,1
+Doubao Seed 2.1 Pro,SynContextQA,130,1,1
+Doubao Seed 2.1 Pro,SynContextQA,131,1,1
+Doubao Seed 2.1 Pro,SynContextQA,132,1,1
+Doubao Seed 2.1 Pro,SynContextQA,133,1,1
+Doubao Seed 2.1 Pro,SynContextQA,134,1,1
+Doubao Seed 2.1 Pro,SynContextQA,135,1,1
+Doubao Seed 2.1 Pro,SynContextQA,136,1,1
+Doubao Seed 2.1 Pro,SynContextQA,137,1,1
+Doubao Seed 2.1 Pro,SynContextQA,138,1,1
+Doubao Seed 2.1 Pro,SynContextQA,139,1,1
+Doubao Seed 2.1 Pro,SynContextQA,140,1,1
+Doubao Seed 2.1 Pro,SynContextQA,141,1,1
+Doubao Seed 2.1 Pro,SynContextQA,142,1,1
+Doubao Seed 2.1 Pro,SynContextQA,143,1,1
+Doubao Seed 2.1 Pro,SynContextQA,144,1,1
+Doubao Seed 2.1 Pro,SynContextQA,145,1,1
+Doubao Seed 2.1 Pro,SynContextQA,146,1,1
+Doubao Seed 2.1 Pro,SynContextQA,147,1,1
+Doubao Seed 2.1 Pro,SynContextQA,148,1,1
+Doubao Seed 2.1 Pro,SynContextQA,149,1,1
+Doubao Seed 2.1 Pro,SynContextQA,150,1,0
+Doubao Seed 2.1 Pro,SynContextQA,151,1,1
+Doubao Seed 2.1 Pro,SynContextQA,152,1,1
+Doubao Seed 2.1 Pro,SynContextQA,153,1,1
+Doubao Seed 2.1 Pro,SynContextQA,154,1,1
+Doubao Seed 2.1 Pro,SynContextQA,155,1,1
+Doubao Seed 2.1 Pro,SynContextQA,156,1,1
+Doubao Seed 2.1 Pro,SynContextQA,157,1,1
+Doubao Seed 2.1 Pro,SynContextQA,158,1,1
+Doubao Seed 2.1 Pro,SynContextQA,159,1,1
+Doubao Seed 2.1 Pro,SynContextQA,160,1,1
+Doubao Seed 2.1 Pro,SynContextQA,161,1,1
+Doubao Seed 2.1 Pro,SynContextQA,162,1,1
+Doubao Seed 2.1 Pro,SynContextQA,163,1,1
+Doubao Seed 2.1 Pro,SynContextQA,164,1,1
+Doubao Seed 2.1 Pro,SynContextQA,165,1,0
+Doubao Seed 2.1 Pro,SynContextQA,166,1,1
+Doubao Seed 2.1 Pro,SynContextQA,167,1,1
+Doubao Seed 2.1 Pro,SynContextQA,168,1,1
+Doubao Seed 2.1 Pro,SynContextQA,169,1,1
+Doubao Seed 2.1 Pro,SynContextQA,170,1,1
+Doubao Seed 2.1 Pro,SynContextQA,171,1,1
+Doubao Seed 2.1 Pro,SynContextQA,172,1,1
+Doubao Seed 2.1 Pro,SynContextQA,173,1,1
+Doubao Seed 2.1 Pro,SynContextQA,174,1,1
+Doubao Seed 2.1 Pro,SynContextQA,175,1,1
+Doubao Seed 2.1 Pro,SynContextQA,176,1,1
+Doubao Seed 2.1 Pro,SynContextQA,177,1,1
+Doubao Seed 2.1 Pro,SynContextQA,178,1,1
+Doubao Seed 2.1 Pro,SynContextQA,179,1,0
+Doubao Seed 2.1 Pro,SynContextQA,180,1,1
+Doubao Seed 2.1 Pro,SynContextQA,181,1,1
+Doubao Seed 2.1 Pro,SynContextQA,182,1,1
+Doubao Seed 2.1 Pro,SynContextQA,183,1,1
+Doubao Seed 2.1 Pro,SynContextQA,184,1,1
+Doubao Seed 2.1 Pro,SynContextQA,185,1,1
+Doubao Seed 2.1 Pro,SynContextQA,186,1,1
+Doubao Seed 2.1 Pro,SynContextQA,187,1,1
+Doubao Seed 2.1 Pro,SynContextQA,188,1,1
+Doubao Seed 2.1 Pro,SynContextQA,189,0,0
+Doubao Seed 2.1 Pro,SynContextQA,190,1,1
+Doubao Seed 2.1 Pro,SynContextQA,191,1,1
+Doubao Seed 2.1 Pro,SynContextQA,192,1,1
+Doubao Seed 2.1 Pro,SynContextQA,193,1,1
+Doubao Seed 2.1 Pro,SynContextQA,194,1,0
+Doubao Seed 2.1 Pro,SynContextQA,195,1,0
+Doubao Seed 2.1 Pro,SynContextQA,196,1,1
+Doubao Seed 2.1 Pro,SynContextQA,197,1,1
+Doubao Seed 2.1 Pro,SynContextQA,198,1,1
+Doubao Seed 2.1 Pro,SynContextQA,199,1,1
+Doubao Seed 2.1 Pro,SynContextQA,200,1,1
+GLM 5.3 Flash,LongBench v2,1,0,0
+GLM 5.3 Flash,LongBench v2,2,1,1
+GLM 5.3 Flash,LongBench v2,5,1,1
+GLM 5.3 Flash,LongBench v2,6,1,1
+GLM 5.3 Flash,LongBench v2,9,0,1
+GLM 5.3 Flash,LongBench v2,11,1,1
+GLM 5.3 Flash,LongBench v2,12,1,0
+GLM 5.3 Flash,LongBench v2,14,1,1
+GLM 5.3 Flash,LongBench v2,15,1,1
+GLM 5.3 Flash,LongBench v2,17,0,0
+GLM 5.3 Flash,LongBench v2,18,1,1
+GLM 5.3 Flash,LongBench v2,19,0,0
+GLM 5.3 Flash,LongBench v2,20,0,1
+GLM 5.3 Flash,LongBench v2,21,1,1
+GLM 5.3 Flash,LongBench v2,22,1,1
+GLM 5.3 Flash,LongBench v2,25,1,1
+GLM 5.3 Flash,LongBench v2,26,0,0
+GLM 5.3 Flash,LongBench v2,28,0,0
+GLM 5.3 Flash,LongBench v2,29,1,1
+GLM 5.3 Flash,LongBench v2,30,1,0
+GLM 5.3 Flash,LongBench v2,32,0,0
+GLM 5.3 Flash,LongBench v2,33,0,1
+GLM 5.3 Flash,LongBench v2,35,0,1
+GLM 5.3 Flash,LongBench v2,37,1,0
+GLM 5.3 Flash,LongBench v2,38,1,1
+GLM 5.3 Flash,LongBench v2,39,0,0
+GLM 5.3 Flash,LongBench v2,40,1,1
+GLM 5.3 Flash,LongBench v2,41,0,1
+GLM 5.3 Flash,LongBench v2,43,1,0
+GLM 5.3 Flash,LongBench v2,45,1,1
+GLM 5.3 Flash,LongBench v2,46,0,0
+GLM 5.3 Flash,LongBench v2,47,0,1
+GLM 5.3 Flash,LongBench v2,49,1,1
+GLM 5.3 Flash,LongBench v2,50,0,0
+GLM 5.3 Flash,LongBench v2,51,0,1
+GLM 5.3 Flash,LongBench v2,52,0,0
+GLM 5.3 Flash,LongBench v2,53,0,0
+GLM 5.3 Flash,LongBench v2,54,1,1
+GLM 5.3 Flash,LongBench v2,57,0,0
+GLM 5.3 Flash,LongBench v2,58,0,1
+GLM 5.3 Flash,LongBench v2,59,0,0
+GLM 5.3 Flash,LongBench v2,61,0,1
+GLM 5.3 Flash,LongBench v2,62,1,1
+GLM 5.3 Flash,LongBench v2,64,1,1
+GLM 5.3 Flash,LongBench v2,65,0,0
+GLM 5.3 Flash,LongBench v2,66,1,1
+GLM 5.3 Flash,LongBench v2,67,0,1
+GLM 5.3 Flash,LongBench v2,68,1,1
+GLM 5.3 Flash,LongBench v2,69,0,0
+GLM 5.3 Flash,LongBench v2,70,1,1
+GLM 5.3 Flash,LongBench v2,71,0,1
+GLM 5.3 Flash,LongBench v2,72,1,1
+GLM 5.3 Flash,LongBench v2,73,0,0
+GLM 5.3 Flash,LongBench v2,74,1,1
+GLM 5.3 Flash,LongBench v2,77,0,0
+GLM 5.3 Flash,LongBench v2,78,1,0
+GLM 5.3 Flash,LongBench v2,79,0,1
+GLM 5.3 Flash,LongBench v2,80,0,0
+GLM 5.3 Flash,LongBench v2,81,0,1
+GLM 5.3 Flash,LongBench v2,82,0,0
+GLM 5.3 Flash,LongBench v2,83,0,0
+GLM 5.3 Flash,LongBench v2,84,0,0
+GLM 5.3 Flash,LongBench v2,85,0,0
+GLM 5.3 Flash,LongBench v2,86,1,1
+GLM 5.3 Flash,LongBench v2,89,0,0
+GLM 5.3 Flash,LongBench v2,90,1,0
+GLM 5.3 Flash,LongBench v2,91,0,0
+GLM 5.3 Flash,LongBench v2,93,1,1
+GLM 5.3 Flash,LongBench v2,94,0,0
+GLM 5.3 Flash,LongBench v2,98,1,1
+GLM 5.3 Flash,LongBench v2,99,0,0
+GLM 5.3 Flash,LongBench v2,100,0,0
+GLM 5.3 Flash,QuALITY,1,1,1
+GLM 5.3 Flash,QuALITY,2,1,1
+GLM 5.3 Flash,QuALITY,3,1,1
+GLM 5.3 Flash,QuALITY,4,1,1
+GLM 5.3 Flash,QuALITY,5,1,1
+GLM 5.3 Flash,QuALITY,6,1,1
+GLM 5.3 Flash,QuALITY,7,0,0
+GLM 5.3 Flash,QuALITY,8,1,1
+GLM 5.3 Flash,QuALITY,9,1,1
+GLM 5.3 Flash,QuALITY,10,0,0
+GLM 5.3 Flash,QuALITY,11,1,1
+GLM 5.3 Flash,QuALITY,12,1,1
+GLM 5.3 Flash,QuALITY,14,1,1
+GLM 5.3 Flash,QuALITY,15,0,1
+GLM 5.3 Flash,QuALITY,16,1,1
+GLM 5.3 Flash,QuALITY,17,1,1
+GLM 5.3 Flash,QuALITY,18,1,0
+GLM 5.3 Flash,QuALITY,19,1,0
+GLM 5.3 Flash,QuALITY,20,1,0
+GLM 5.3 Flash,QuALITY,21,0,0
+GLM 5.3 Flash,QuALITY,22,1,1
+GLM 5.3 Flash,QuALITY,23,1,0
+GLM 5.3 Flash,QuALITY,24,1,0
+GLM 5.3 Flash,QuALITY,25,1,1
+GLM 5.3 Flash,QuALITY,26,1,1
+GLM 5.3 Flash,QuALITY,27,1,0
+GLM 5.3 Flash,QuALITY,28,1,1
+GLM 5.3 Flash,QuALITY,29,1,1
+GLM 5.3 Flash,QuALITY,30,1,1
+GLM 5.3 Flash,QuALITY,31,1,1
+GLM 5.3 Flash,QuALITY,32,1,1
+GLM 5.3 Flash,QuALITY,33,1,1
+GLM 5.3 Flash,QuALITY,34,1,0
+GLM 5.3 Flash,QuALITY,35,1,1
+GLM 5.3 Flash,QuALITY,36,1,1
+GLM 5.3 Flash,QuALITY,37,1,1
+GLM 5.3 Flash,QuALITY,38,1,0
+GLM 5.3 Flash,QuALITY,39,0,1
+GLM 5.3 Flash,QuALITY,40,1,1
+GLM 5.3 Flash,QuALITY,41,1,1
+GLM 5.3 Flash,QuALITY,42,1,1
+GLM 5.3 Flash,QuALITY,43,1,1
+GLM 5.3 Flash,QuALITY,44,1,1
+GLM 5.3 Flash,QuALITY,46,1,0
+GLM 5.3 Flash,QuALITY,47,1,1
+GLM 5.3 Flash,QuALITY,48,1,1
+GLM 5.3 Flash,QuALITY,49,1,1
+GLM 5.3 Flash,QuALITY,50,1,0
+GLM 5.3 Flash,QuALITY,51,1,1
+GLM 5.3 Flash,QuALITY,52,1,1
+GLM 5.3 Flash,QuALITY,53,1,0
+GLM 5.3 Flash,QuALITY,54,1,1
+GLM 5.3 Flash,QuALITY,55,1,1
+GLM 5.3 Flash,QuALITY,56,1,0
+GLM 5.3 Flash,QuALITY,57,0,1
+GLM 5.3 Flash,QuALITY,58,1,1
+GLM 5.3 Flash,QuALITY,59,1,1
+GLM 5.3 Flash,QuALITY,60,1,1
+GLM 5.3 Flash,QuALITY,61,1,1
+GLM 5.3 Flash,QuALITY,62,1,1
+GLM 5.3 Flash,QuALITY,63,1,1
+GLM 5.3 Flash,QuALITY,64,1,0
+GLM 5.3 Flash,QuALITY,65,1,1
+GLM 5.3 Flash,QuALITY,66,1,1
+GLM 5.3 Flash,QuALITY,67,1,1
+GLM 5.3 Flash,QuALITY,68,1,1
+GLM 5.3 Flash,QuALITY,69,1,1
+GLM 5.3 Flash,QuALITY,70,1,1
+GLM 5.3 Flash,QuALITY,71,1,1
+GLM 5.3 Flash,QuALITY,72,1,1
+GLM 5.3 Flash,QuALITY,73,1,1
+GLM 5.3 Flash,QuALITY,74,1,1
+GLM 5.3 Flash,QuALITY,75,1,1
+GLM 5.3 Flash,QuALITY,76,1,1
+GLM 5.3 Flash,QuALITY,77,1,1
+GLM 5.3 Flash,QuALITY,78,0,0
+GLM 5.3 Flash,QuALITY,79,1,1
+GLM 5.3 Flash,QuALITY,80,1,1
+GLM 5.3 Flash,QuALITY,81,1,1
+GLM 5.3 Flash,QuALITY,82,1,1
+GLM 5.3 Flash,QuALITY,83,1,1
+GLM 5.3 Flash,QuALITY,84,1,0
+GLM 5.3 Flash,QuALITY,85,1,0
+GLM 5.3 Flash,QuALITY,86,1,1
+GLM 5.3 Flash,QuALITY,87,1,1
+GLM 5.3 Flash,QuALITY,88,1,1
+GLM 5.3 Flash,QuALITY,89,1,1
+GLM 5.3 Flash,QuALITY,90,1,1
+GLM 5.3 Flash,QuALITY,91,1,1
+GLM 5.3 Flash,QuALITY,92,1,1
+GLM 5.3 Flash,QuALITY,93,1,0
+GLM 5.3 Flash,QuALITY,94,1,1
+GLM 5.3 Flash,QuALITY,95,0,0
+GLM 5.3 Flash,QuALITY,96,1,0
+GLM 5.3 Flash,QuALITY,97,1,1
+GLM 5.3 Flash,QuALITY,98,1,1
+GLM 5.3 Flash,QuALITY,99,1,1
+GLM 5.3 Flash,QuALITY,100,1,1
+GLM 5.3 Flash,QuALITY,101,1,1
+GLM 5.3 Flash,QuALITY,102,1,1
+GLM 5.3 Flash,QuALITY,103,1,1
+GLM 5.3 Flash,QuALITY,104,1,1
+GLM 5.3 Flash,QuALITY,105,1,1
+GLM 5.3 Flash,QuALITY,106,1,1
+GLM 5.3 Flash,QuALITY,107,1,1
+GLM 5.3 Flash,QuALITY,108,1,1
+GLM 5.3 Flash,QuALITY,109,1,1
+GLM 5.3 Flash,QuALITY,110,0,0
+GLM 5.3 Flash,QuALITY,111,1,1
+GLM 5.3 Flash,QuALITY,112,1,1
+GLM 5.3 Flash,QuALITY,113,1,0
+GLM 5.3 Flash,QuALITY,114,1,1
+GLM 5.3 Flash,QuALITY,115,1,0
+GLM 5.3 Flash,QuALITY,116,1,1
+GLM 5.3 Flash,QuALITY,117,1,0
+GLM 5.3 Flash,QuALITY,118,1,1
+GLM 5.3 Flash,QuALITY,119,1,0
+GLM 5.3 Flash,QuALITY,120,1,1
+GLM 5.3 Flash,QuALITY,121,1,1
+GLM 5.3 Flash,QuALITY,122,1,1
+GLM 5.3 Flash,QuALITY,123,1,1
+GLM 5.3 Flash,QuALITY,124,1,1
+GLM 5.3 Flash,QuALITY,125,1,1
+GLM 5.3 Flash,QuALITY,126,0,0
+GLM 5.3 Flash,QuALITY,127,1,1
+GLM 5.3 Flash,QuALITY,128,1,1
+GLM 5.3 Flash,QuALITY,129,1,1
+GLM 5.3 Flash,QuALITY,130,1,1
+GLM 5.3 Flash,QuALITY,131,1,1
+GLM 5.3 Flash,QuALITY,132,1,1
+GLM 5.3 Flash,QuALITY,133,1,1
+GLM 5.3 Flash,QuALITY,134,1,1
+GLM 5.3 Flash,QuALITY,135,1,0
+GLM 5.3 Flash,QuALITY,136,1,1
+GLM 5.3 Flash,QuALITY,137,1,0
+GLM 5.3 Flash,QuALITY,138,1,1
+GLM 5.3 Flash,QuALITY,139,1,1
+GLM 5.3 Flash,QuALITY,140,0,0
+GLM 5.3 Flash,QuALITY,141,1,1
+GLM 5.3 Flash,QuALITY,142,1,1
+GLM 5.3 Flash,QuALITY,143,1,1
+GLM 5.3 Flash,QuALITY,144,1,1
+GLM 5.3 Flash,QuALITY,145,1,0
+GLM 5.3 Flash,QuALITY,146,1,1
+GLM 5.3 Flash,QuALITY,147,1,1
+GLM 5.3 Flash,QuALITY,148,1,1
+GLM 5.3 Flash,QuALITY,149,1,1
+GLM 5.3 Flash,QuALITY,150,0,0
+GLM 5.3 Flash,QuALITY,151,1,1
+GLM 5.3 Flash,QuALITY,152,1,1
+GLM 5.3 Flash,QuALITY,153,1,1
+GLM 5.3 Flash,QuALITY,154,0,1
+GLM 5.3 Flash,QuALITY,155,1,1
+GLM 5.3 Flash,QuALITY,156,1,1
+GLM 5.3 Flash,QuALITY,157,1,1
+GLM 5.3 Flash,QuALITY,158,1,1
+GLM 5.3 Flash,QuALITY,159,1,1
+GLM 5.3 Flash,QuALITY,160,0,1
+GLM 5.3 Flash,QuALITY,161,1,1
+GLM 5.3 Flash,QuALITY,162,1,1
+GLM 5.3 Flash,QuALITY,163,1,1
+GLM 5.3 Flash,QuALITY,164,1,1
+GLM 5.3 Flash,QuALITY,165,1,1
+GLM 5.3 Flash,QuALITY,166,1,1
+GLM 5.3 Flash,QuALITY,167,0,0
+GLM 5.3 Flash,QuALITY,168,1,1
+GLM 5.3 Flash,QuALITY,169,0,1
+GLM 5.3 Flash,QuALITY,170,1,1
+GLM 5.3 Flash,QuALITY,171,1,1
+GLM 5.3 Flash,QuALITY,172,1,1
+GLM 5.3 Flash,QuALITY,173,1,1
+GLM 5.3 Flash,QuALITY,174,1,1
+GLM 5.3 Flash,QuALITY,175,1,1
+GLM 5.3 Flash,QuALITY,176,1,0
+GLM 5.3 Flash,QuALITY,177,1,1
+GLM 5.3 Flash,QuALITY,178,0,1
+GLM 5.3 Flash,QuALITY,179,1,1
+GLM 5.3 Flash,QuALITY,180,1,0
+GLM 5.3 Flash,QuALITY,181,1,1
+GLM 5.3 Flash,QuALITY,182,1,1
+GLM 5.3 Flash,QuALITY,183,1,1
+GLM 5.3 Flash,QuALITY,184,1,1
+GLM 5.3 Flash,QuALITY,185,1,1
+GLM 5.3 Flash,QuALITY,186,1,1
+GLM 5.3 Flash,QuALITY,187,1,1
+GLM 5.3 Flash,QuALITY,188,1,1
+GLM 5.3 Flash,QuALITY,189,1,1
+GLM 5.3 Flash,QuALITY,190,1,1
+GLM 5.3 Flash,QuALITY,191,1,1
+GLM 5.3 Flash,QuALITY,192,1,0
+GLM 5.3 Flash,QuALITY,193,1,1
+GLM 5.3 Flash,QuALITY,194,1,1
+GLM 5.3 Flash,QuALITY,195,1,1
+GLM 5.3 Flash,QuALITY,196,1,1
+GLM 5.3 Flash,QuALITY,197,1,1
+GLM 5.3 Flash,QuALITY,198,1,1
+GLM 5.3 Flash,QuALITY,199,0,1
+GLM 5.3 Flash,QuALITY,200,1,1
+GLM 5.3 Flash,QuALITY,201,1,1
+GLM 5.3 Flash,QuALITY,202,1,1
+GLM 5.3 Flash,QuALITY,203,1,1
+GLM 5.3 Flash,QuALITY,204,1,1
+GLM 5.3 Flash,QuALITY,205,1,1
+GLM 5.3 Flash,QuALITY,206,0,0
+GLM 5.3 Flash,QuALITY,207,1,0
+GLM 5.3 Flash,QuALITY,208,1,1
+GLM 5.3 Flash,QuALITY,209,1,1
+GLM 5.3 Flash,QuALITY,210,1,1
+GLM 5.3 Flash,QuALITY,211,1,1
+GLM 5.3 Flash,QuALITY,212,0,0
+GLM 5.3 Flash,QuALITY,213,1,1
+GLM 5.3 Flash,QuALITY,214,1,1
+GLM 5.3 Flash,QuALITY,215,1,1
+GLM 5.3 Flash,QuALITY,216,1,0
+GLM 5.3 Flash,QuALITY,217,1,1
+GLM 5.3 Flash,QuALITY,218,0,0
+GLM 5.3 Flash,QuALITY,219,1,1
+GLM 5.3 Flash,QuALITY,220,1,1
+GLM 5.3 Flash,QuALITY,221,1,1
+GLM 5.3 Flash,QuALITY,222,1,0
+GLM 5.3 Flash,QuALITY,223,1,1
+GLM 5.3 Flash,QuALITY,224,1,1
+GLM 5.3 Flash,QuALITY,225,1,1
+GLM 5.3 Flash,QuALITY,226,1,1
+GLM 5.3 Flash,QuALITY,227,1,0
+GLM 5.3 Flash,QuALITY,228,1,1
+GLM 5.3 Flash,QuALITY,229,1,1
+GLM 5.3 Flash,QuALITY,230,1,1
+GLM 5.3 Flash,QuALITY,231,1,1
+GLM 5.3 Flash,QuALITY,232,1,1
+GLM 5.3 Flash,QuALITY,233,1,1
+GLM 5.3 Flash,QuALITY,234,1,1
+GLM 5.3 Flash,QuALITY,235,1,0
+GLM 5.3 Flash,QuALITY,236,1,1
+GLM 5.3 Flash,QuALITY,237,1,1
+GLM 5.3 Flash,QuALITY,238,1,0
+GLM 5.3 Flash,QuALITY,239,1,0
+GLM 5.3 Flash,QuALITY,240,1,0
+GLM 5.3 Flash,QuALITY,241,1,1
+GLM 5.3 Flash,QuALITY,242,0,0
+GLM 5.3 Flash,QuALITY,243,1,1
+GLM 5.3 Flash,QuALITY,244,0,1
+GLM 5.3 Flash,QuALITY,245,1,1
+GLM 5.3 Flash,QuALITY,246,1,1
+GLM 5.3 Flash,QuALITY,247,1,1
+GLM 5.3 Flash,QuALITY,248,0,0
+GLM 5.3 Flash,QuALITY,250,1,1
+GLM 5.3 Flash,QuALITY,251,1,1
+GLM 5.3 Flash,QuALITY,252,1,1
+GLM 5.3 Flash,QuALITY,253,1,1
+GLM 5.3 Flash,QuALITY,254,1,1
+GLM 5.3 Flash,QuALITY,255,1,1
+GLM 5.3 Flash,QuALITY,256,1,1
+GLM 5.3 Flash,QuALITY,257,1,1
+GLM 5.3 Flash,QuALITY,258,1,1
+GLM 5.3 Flash,QuALITY,259,1,1
+GLM 5.3 Flash,QuALITY,260,1,1
+GLM 5.3 Flash,QuALITY,261,1,1
+GLM 5.3 Flash,QuALITY,262,1,1
+GLM 5.3 Flash,QuALITY,263,1,0
+GLM 5.3 Flash,QuALITY,264,1,1
+GLM 5.3 Flash,QuALITY,265,1,1
+GLM 5.3 Flash,QuALITY,266,1,1
+GLM 5.3 Flash,QuALITY,267,1,1
+GLM 5.3 Flash,QuALITY,268,1,1
+GLM 5.3 Flash,QuALITY,269,1,0
+GLM 5.3 Flash,QuALITY,270,1,1
+GLM 5.3 Flash,QuALITY,271,1,1
+GLM 5.3 Flash,QuALITY,272,1,1
+GLM 5.3 Flash,QuALITY,273,1,0
+GLM 5.3 Flash,QuALITY,274,1,1
+GLM 5.3 Flash,QuALITY,275,1,1
+GLM 5.3 Flash,QuALITY,276,1,0
+GLM 5.3 Flash,QuALITY,277,1,0
+GLM 5.3 Flash,QuALITY,279,1,0
+GLM 5.3 Flash,QuALITY,280,1,0
+GLM 5.3 Flash,QuALITY,281,1,1
+GLM 5.3 Flash,QuALITY,282,1,1
+GLM 5.3 Flash,QuALITY,283,1,1
+GLM 5.3 Flash,QuALITY,284,1,1
+GLM 5.3 Flash,QuALITY,285,1,1
+GLM 5.3 Flash,QuALITY,286,0,0
+GLM 5.3 Flash,QuALITY,287,1,1
+GLM 5.3 Flash,QuALITY,288,1,1
+GLM 5.3 Flash,QuALITY,289,1,1
+GLM 5.3 Flash,QuALITY,290,0,1
+GLM 5.3 Flash,QuALITY,291,1,1
+GLM 5.3 Flash,QuALITY,292,1,1
+GLM 5.3 Flash,QuALITY,293,1,1
+GLM 5.3 Flash,QuALITY,294,1,1
+GLM 5.3 Flash,QuALITY,295,1,1
+GLM 5.3 Flash,QuALITY,296,0,0
+GLM 5.3 Flash,QuALITY,297,1,1
+GLM 5.3 Flash,QuALITY,298,0,0
+GLM 5.3 Flash,QuALITY,299,1,0
+GLM 5.3 Flash,QuALITY,300,1,1
+GLM 5.3 Flash,QuALITY,301,1,0
+GLM 5.3 Flash,QuALITY,302,1,1
+GLM 5.3 Flash,QuALITY,303,1,0
+GLM 5.3 Flash,QuALITY,304,1,1
+GLM 5.3 Flash,QuALITY,305,1,1
+GLM 5.3 Flash,QuALITY,306,1,1
+GLM 5.3 Flash,QuALITY,307,1,1
+GLM 5.3 Flash,QuALITY,308,1,1
+GLM 5.3 Flash,QuALITY,309,1,1
+GLM 5.3 Flash,QuALITY,311,0,0
+GLM 5.3 Flash,QuALITY,312,0,0
+GLM 5.3 Flash,QuALITY,313,1,1
+GLM 5.3 Flash,QuALITY,314,1,0
+GLM 5.3 Flash,QuALITY,315,0,1
+GLM 5.3 Flash,QuALITY,316,1,1
+GLM 5.3 Flash,QuALITY,317,1,1
+GLM 5.3 Flash,QuALITY,318,1,1
+GLM 5.3 Flash,QuALITY,319,0,1
+GLM 5.3 Flash,QuALITY,320,1,1
+GLM 5.3 Flash,QuALITY,321,1,1
+GLM 5.3 Flash,QuALITY,322,1,1
+GLM 5.3 Flash,QuALITY,323,1,1
+GLM 5.3 Flash,QuALITY,324,1,1
+GLM 5.3 Flash,QuALITY,325,1,1
+GLM 5.3 Flash,QuALITY,326,1,1
+GLM 5.3 Flash,QuALITY,327,1,1
+GLM 5.3 Flash,QuALITY,328,0,0
+GLM 5.3 Flash,QuALITY,329,1,1
+GLM 5.3 Flash,QuALITY,330,1,1
+GLM 5.3 Flash,QuALITY,331,1,1
+GLM 5.3 Flash,QuALITY,332,1,1
+GLM 5.3 Flash,QuALITY,333,1,0
+GLM 5.3 Flash,QuALITY,334,0,0
+GLM 5.3 Flash,QuALITY,335,1,0
+GLM 5.3 Flash,QuALITY,336,1,1
+GLM 5.3 Flash,QuALITY,337,0,0
+GLM 5.3 Flash,QuALITY,338,1,1
+GLM 5.3 Flash,QuALITY,339,1,1
+GLM 5.3 Flash,QuALITY,340,1,1
+GLM 5.3 Flash,QuALITY,341,1,1
+GLM 5.3 Flash,QuALITY,342,1,1
+GLM 5.3 Flash,QuALITY,343,1,1
+GLM 5.3 Flash,QuALITY,344,0,0
+GLM 5.3 Flash,QuALITY,345,1,0
+GLM 5.3 Flash,QuALITY,346,1,0
+GLM 5.3 Flash,QuALITY,347,1,1
+GLM 5.3 Flash,QuALITY,348,1,1
+GLM 5.3 Flash,QuALITY,349,1,1
+GLM 5.3 Flash,QuALITY,350,1,1
+GLM 5.3 Flash,QuALITY,351,1,1
+GLM 5.3 Flash,QuALITY,352,1,1
+GLM 5.3 Flash,QuALITY,353,1,1
+GLM 5.3 Flash,QuALITY,354,1,1
+GLM 5.3 Flash,QuALITY,355,1,1
+GLM 5.3 Flash,QuALITY,356,1,1
+GLM 5.3 Flash,QuALITY,357,1,1
+GLM 5.3 Flash,QuALITY,358,1,1
+GLM 5.3 Flash,QuALITY,359,1,1
+GLM 5.3 Flash,QuALITY,360,1,1
+GLM 5.3 Flash,QuALITY,361,1,1
+GLM 5.3 Flash,QuALITY,362,1,0
+GLM 5.3 Flash,QuALITY,363,1,1
+GLM 5.3 Flash,QuALITY,364,0,1
+GLM 5.3 Flash,QuALITY,365,1,0
+GLM 5.3 Flash,QuALITY,366,1,0
+GLM 5.3 Flash,QuALITY,367,1,0
+GLM 5.3 Flash,QuALITY,368,1,1
+GLM 5.3 Flash,QuALITY,369,1,1
+GLM 5.3 Flash,QuALITY,370,1,0
+GLM 5.3 Flash,QuALITY,371,1,1
+GLM 5.3 Flash,QuALITY,372,1,1
+GLM 5.3 Flash,QuALITY,373,1,1
+GLM 5.3 Flash,QuALITY,374,1,1
+GLM 5.3 Flash,QuALITY,375,0,1
+GLM 5.3 Flash,QuALITY,376,1,0
+GLM 5.3 Flash,QuALITY,377,1,1
+GLM 5.3 Flash,QuALITY,378,1,1
+GLM 5.3 Flash,QuALITY,379,1,0
+GLM 5.3 Flash,QuALITY,380,0,0
+GLM 5.3 Flash,QuALITY,381,1,0
+GLM 5.3 Flash,QuALITY,382,1,1
+GLM 5.3 Flash,QuALITY,383,0,0
+GLM 5.3 Flash,QuALITY,384,1,1
+GLM 5.3 Flash,QuALITY,385,0,1
+GLM 5.3 Flash,QuALITY,386,1,1
+GLM 5.3 Flash,QuALITY,387,1,1
+GLM 5.3 Flash,QuALITY,388,1,1
+GLM 5.3 Flash,QuALITY,389,1,1
+GLM 5.3 Flash,QuALITY,390,1,1
+GLM 5.3 Flash,QuALITY,391,1,1
+GLM 5.3 Flash,QuALITY,392,1,0
+GLM 5.3 Flash,QuALITY,393,1,1
+GLM 5.3 Flash,QuALITY,394,0,1
+GLM 5.3 Flash,QuALITY,395,1,1
+GLM 5.3 Flash,QuALITY,396,1,1
+GLM 5.3 Flash,QuALITY,397,1,1
+GLM 5.3 Flash,QuALITY,398,1,1
+GLM 5.3 Flash,QuALITY,399,1,0
+GLM 5.3 Flash,QuALITY,400,1,1
+GLM 5.3 Flash,QuALITY,401,1,1
+GLM 5.3 Flash,QuALITY,402,1,1
+GLM 5.3 Flash,QuALITY,403,1,0
+GLM 5.3 Flash,QuALITY,404,1,0
+GLM 5.3 Flash,QuALITY,405,1,1
+GLM 5.3 Flash,QuALITY,406,1,1
+GLM 5.3 Flash,QuALITY,407,1,1
+GLM 5.3 Flash,QuALITY,408,1,1
+GLM 5.3 Flash,QuALITY,409,1,0
+GLM 5.3 Flash,QuALITY,410,1,1
+GLM 5.3 Flash,QuALITY,411,1,1
+GLM 5.3 Flash,QuALITY,412,0,1
+GLM 5.3 Flash,QuALITY,413,1,1
+GLM 5.3 Flash,QuALITY,414,1,1
+GLM 5.3 Flash,QuALITY,415,1,1
+GLM 5.3 Flash,QuALITY,416,1,1
+GLM 5.3 Flash,QuALITY,417,1,1
+GLM 5.3 Flash,QuALITY,418,1,1
+GLM 5.3 Flash,QuALITY,419,1,1
+GLM 5.3 Flash,QuALITY,420,1,1
+GLM 5.3 Flash,QuALITY,421,1,1
+GLM 5.3 Flash,QuALITY,422,1,1
+GLM 5.3 Flash,QuALITY,423,1,1
+GLM 5.3 Flash,QuALITY,424,1,0
+GLM 5.3 Flash,QuALITY,425,1,1
+GLM 5.3 Flash,QuALITY,426,1,1
+GLM 5.3 Flash,QuALITY,427,1,1
+GLM 5.3 Flash,QuALITY,428,1,1
+GLM 5.3 Flash,QuALITY,429,1,1
+GLM 5.3 Flash,QuALITY,430,1,1
+GLM 5.3 Flash,QuALITY,431,1,1
+GLM 5.3 Flash,QuALITY,432,1,1
+GLM 5.3 Flash,QuALITY,433,1,1
+GLM 5.3 Flash,QuALITY,434,1,1
+GLM 5.3 Flash,QuALITY,435,1,1
+GLM 5.3 Flash,QuALITY,436,1,0
+GLM 5.3 Flash,QuALITY,437,1,1
+GLM 5.3 Flash,QuALITY,438,1,1
+GLM 5.3 Flash,QuALITY,439,1,1
+GLM 5.3 Flash,QuALITY,440,1,1
+GLM 5.3 Flash,QuALITY,441,0,1
+GLM 5.3 Flash,QuALITY,442,1,1
+GLM 5.3 Flash,QuALITY,443,1,1
+GLM 5.3 Flash,QuALITY,444,1,1
+GLM 5.3 Flash,QuALITY,445,1,1
+GLM 5.3 Flash,QuALITY,446,1,0
+GLM 5.3 Flash,QuALITY,447,1,1
+GLM 5.3 Flash,QuALITY,448,0,1
+GLM 5.3 Flash,QuALITY,449,1,1
+GLM 5.3 Flash,QuALITY,450,1,1
+GLM 5.3 Flash,QuALITY,451,0,1
+GLM 5.3 Flash,QuALITY,452,1,0
+GLM 5.3 Flash,QuALITY,453,1,1
+GLM 5.3 Flash,QuALITY,454,1,1
+GLM 5.3 Flash,QuALITY,455,1,1
+GLM 5.3 Flash,QuALITY,456,1,1
+GLM 5.3 Flash,QuALITY,457,1,1
+GLM 5.3 Flash,QuALITY,458,1,1
+GLM 5.3 Flash,QuALITY,459,1,1
+GLM 5.3 Flash,QuALITY,460,1,1
+GLM 5.3 Flash,QuALITY,461,1,1
+GLM 5.3 Flash,QuALITY,462,1,1
+GLM 5.3 Flash,QuALITY,463,1,1
+GLM 5.3 Flash,QuALITY,464,1,1
+GLM 5.3 Flash,QuALITY,465,0,0
+GLM 5.3 Flash,QuALITY,466,1,1
+GLM 5.3 Flash,QuALITY,467,0,0
+GLM 5.3 Flash,QuALITY,468,1,1
+GLM 5.3 Flash,QuALITY,469,1,1
+GLM 5.3 Flash,QuALITY,470,1,1
+GLM 5.3 Flash,QuALITY,471,1,1
+GLM 5.3 Flash,QuALITY,472,1,0
+GLM 5.3 Flash,QuALITY,473,1,1
+GLM 5.3 Flash,QuALITY,474,1,1
+GLM 5.3 Flash,QuALITY,475,1,1
+GLM 5.3 Flash,QuALITY,476,0,1
+GLM 5.3 Flash,QuALITY,477,0,0
+GLM 5.3 Flash,QuALITY,478,1,1
+GLM 5.3 Flash,QuALITY,479,1,1
+GLM 5.3 Flash,QuALITY,480,1,0
+GLM 5.3 Flash,QuALITY,481,1,1
+GLM 5.3 Flash,QuALITY,482,1,1
+GLM 5.3 Flash,QuALITY,483,0,0
+GLM 5.3 Flash,QuALITY,484,1,1
+GLM 5.3 Flash,QuALITY,485,1,1
+GLM 5.3 Flash,QuALITY,486,1,1
+GLM 5.3 Flash,QuALITY,487,1,1
+GLM 5.3 Flash,QuALITY,488,1,1
+GLM 5.3 Flash,QuALITY,489,1,1
+GLM 5.3 Flash,QuALITY,490,1,1
+GLM 5.3 Flash,QuALITY,491,1,1
+GLM 5.3 Flash,QuALITY,492,1,1
+GLM 5.3 Flash,QuALITY,493,1,1
+GLM 5.3 Flash,QuALITY,494,1,1
+GLM 5.3 Flash,QuALITY,495,1,1
+GLM 5.3 Flash,QuALITY,496,1,0
+GLM 5.3 Flash,QuALITY,497,1,1
+GLM 5.3 Flash,QuALITY,498,1,1
+GLM 5.3 Flash,QuALITY,499,1,1
+GLM 5.3 Flash,QuALITY,500,1,1
+GLM 5.3 Flash,QuALITY,501,1,1
+GLM 5.3 Flash,QuALITY,502,1,1
+GLM 5.3 Flash,QuALITY,503,1,0
+GLM 5.3 Flash,QuALITY,504,1,1
+GLM 5.3 Flash,QuALITY,505,1,1
+GLM 5.3 Flash,QuALITY,506,0,1
+GLM 5.3 Flash,QuALITY,507,1,1
+GLM 5.3 Flash,QuALITY,508,1,1
+GLM 5.3 Flash,QuALITY,509,0,0
+GLM 5.3 Flash,QuALITY,510,1,1
+GLM 5.3 Flash,QuALITY,511,1,1
+GLM 5.3 Flash,QuALITY,512,1,1
+GLM 5.3 Flash,QuALITY,513,1,1
+GLM 5.3 Flash,QuALITY,515,1,1
+GLM 5.3 Flash,QuALITY,516,1,1
+GLM 5.3 Flash,QuALITY,517,1,0
+GLM 5.3 Flash,QuALITY,518,1,1
+GLM 5.3 Flash,QuALITY,519,1,1
+GLM 5.3 Flash,QuALITY,520,0,0
+GLM 5.3 Flash,QuALITY,521,1,1
+GLM 5.3 Flash,QuALITY,522,0,0
+GLM 5.3 Flash,QuALITY,523,1,1
+GLM 5.3 Flash,QuALITY,524,0,0
+GLM 5.3 Flash,QuALITY,525,1,0
+GLM 5.3 Flash,QuALITY,526,1,1
+GLM 5.3 Flash,QuALITY,527,1,1
+GLM 5.3 Flash,QuALITY,528,0,0
+GLM 5.3 Flash,QuALITY,529,1,1
+GLM 5.3 Flash,QuALITY,530,1,1
+GLM 5.3 Flash,QuALITY,531,1,1
+GLM 5.3 Flash,QuALITY,532,1,1
+GLM 5.3 Flash,QuALITY,533,1,1
+GLM 5.3 Flash,QuALITY,534,0,1
+GLM 5.3 Flash,QuALITY,535,1,1
+GLM 5.3 Flash,QuALITY,536,1,1
+GLM 5.3 Flash,QuALITY,537,1,1
+GLM 5.3 Flash,QuALITY,538,1,1
+GLM 5.3 Flash,QuALITY,539,1,1
+GLM 5.3 Flash,QuALITY,540,0,0
+GLM 5.3 Flash,QuALITY,541,1,1
+GLM 5.3 Flash,QuALITY,542,1,1
+GLM 5.3 Flash,QuALITY,544,1,1
+GLM 5.3 Flash,QuALITY,545,1,1
+GLM 5.3 Flash,QuALITY,546,1,1
+GLM 5.3 Flash,QuALITY,547,1,1
+GLM 5.3 Flash,QuALITY,548,1,1
+GLM 5.3 Flash,QuALITY,549,1,1
+GLM 5.3 Flash,QuALITY,550,1,1
+GLM 5.3 Flash,QuALITY,551,1,0
+GLM 5.3 Flash,QuALITY,552,1,1
+GLM 5.3 Flash,QuALITY,553,1,1
+GLM 5.3 Flash,QuALITY,554,1,1
+GLM 5.3 Flash,QuALITY,555,0,0
+GLM 5.3 Flash,QuALITY,556,0,1
+GLM 5.3 Flash,QuALITY,557,1,1
+GLM 5.3 Flash,QuALITY,558,1,1
+GLM 5.3 Flash,QuALITY,559,1,1
+GLM 5.3 Flash,QuALITY,560,1,1
+GLM 5.3 Flash,QuALITY,561,1,1
+GLM 5.3 Flash,QuALITY,562,1,1
+GLM 5.3 Flash,QuALITY,563,1,1
+GLM 5.3 Flash,QuALITY,564,1,1
+GLM 5.3 Flash,QuALITY,565,1,1
+GLM 5.3 Flash,QuALITY,566,1,1
+GLM 5.3 Flash,QuALITY,567,1,1
+GLM 5.3 Flash,QuALITY,568,1,1
+GLM 5.3 Flash,QuALITY,569,1,1
+GLM 5.3 Flash,QuALITY,570,1,1
+GLM 5.3 Flash,QuALITY,571,1,1
+GLM 5.3 Flash,QuALITY,572,1,1
+GLM 5.3 Flash,QuALITY,573,1,1
+GLM 5.3 Flash,QuALITY,574,1,0
+GLM 5.3 Flash,QuALITY,575,1,1
+GLM 5.3 Flash,QuALITY,576,1,1
+GLM 5.3 Flash,QuALITY,577,1,1
+GLM 5.3 Flash,QuALITY,578,1,1
+GLM 5.3 Flash,QuALITY,579,1,1
+GLM 5.3 Flash,QuALITY,580,1,0
+GLM 5.3 Flash,QuALITY,581,1,1
+GLM 5.3 Flash,QuALITY,582,1,0
+GLM 5.3 Flash,QuALITY,583,1,1
+GLM 5.3 Flash,QuALITY,584,1,1
+GLM 5.3 Flash,QuALITY,585,1,1
+GLM 5.3 Flash,QuALITY,586,0,1
+GLM 5.3 Flash,QuALITY,587,1,1
+GLM 5.3 Flash,QuALITY,588,1,1
+GLM 5.3 Flash,QuALITY,589,1,1
+GLM 5.3 Flash,QuALITY,590,1,1
+GLM 5.3 Flash,QuALITY,591,1,1
+GLM 5.3 Flash,QuALITY,592,1,0
+GLM 5.3 Flash,QuALITY,593,1,0
+GLM 5.3 Flash,QuALITY,594,1,1
+GLM 5.3 Flash,QuALITY,595,1,1
+GLM 5.3 Flash,QuALITY,596,1,1
+GLM 5.3 Flash,QuALITY,597,1,1
+GLM 5.3 Flash,QuALITY,598,1,1
+GLM 5.3 Flash,QuALITY,599,1,1
+GLM 5.3 Flash,QuALITY,600,1,1
+GLM 5.3 Flash,QuALITY,601,1,1
+GLM 5.3 Flash,QuALITY,602,1,1
+GLM 5.3 Flash,QuALITY,603,1,1
+GLM 5.3 Flash,QuALITY,604,1,1
+GLM 5.3 Flash,QuALITY,605,1,0
+GLM 5.3 Flash,QuALITY,606,0,0
+GLM 5.3 Flash,QuALITY,607,1,0
+GLM 5.3 Flash,QuALITY,608,1,1
+GLM 5.3 Flash,QuALITY,609,0,1
+GLM 5.3 Flash,QuALITY,610,1,0
+GLM 5.3 Flash,QuALITY,611,1,0
+GLM 5.3 Flash,QuALITY,612,1,1
+GLM 5.3 Flash,QuALITY,613,1,1
+GLM 5.3 Flash,QuALITY,614,1,1
+GLM 5.3 Flash,QuALITY,615,1,1
+GLM 5.3 Flash,QuALITY,616,1,1
+GLM 5.3 Flash,QuALITY,617,1,0
+GLM 5.3 Flash,QuALITY,618,1,1
+GLM 5.3 Flash,QuALITY,619,0,1
+GLM 5.3 Flash,QuALITY,620,1,1
+GLM 5.3 Flash,QuALITY,621,0,0
+GLM 5.3 Flash,QuALITY,622,0,0
+GLM 5.3 Flash,QuALITY,623,1,1
+GLM 5.3 Flash,QuALITY,624,1,1
+GLM 5.3 Flash,QuALITY,625,1,1
+GLM 5.3 Flash,QuALITY,626,1,1
+GLM 5.3 Flash,QuALITY,627,1,1
+GLM 5.3 Flash,QuALITY,628,1,1
+GLM 5.3 Flash,QuALITY,629,1,1
+GLM 5.3 Flash,QuALITY,630,1,1
+GLM 5.3 Flash,QuALITY,631,1,1
+GLM 5.3 Flash,QuALITY,632,1,0
+GLM 5.3 Flash,QuALITY,633,1,1
+GLM 5.3 Flash,QuALITY,634,1,0
+GLM 5.3 Flash,QuALITY,635,1,1
+GLM 5.3 Flash,QuALITY,636,0,0
+GLM 5.3 Flash,QuALITY,637,1,1
+GLM 5.3 Flash,QuALITY,638,1,1
+GLM 5.3 Flash,QuALITY,639,1,1
+GLM 5.3 Flash,QuALITY,640,1,1
+GLM 5.3 Flash,QuALITY,641,1,1
+GLM 5.3 Flash,QuALITY,642,1,1
+GLM 5.3 Flash,QuALITY,643,1,1
+GLM 5.3 Flash,QuALITY,644,1,1
+GLM 5.3 Flash,QuALITY,645,1,1
+GLM 5.3 Flash,QuALITY,646,1,1
+GLM 5.3 Flash,QuALITY,647,1,1
+GLM 5.3 Flash,QuALITY,648,1,1
+GLM 5.3 Flash,QuALITY,649,1,0
+GLM 5.3 Flash,QuALITY,650,1,1
+GLM 5.3 Flash,QuALITY,651,1,1
+GLM 5.3 Flash,QuALITY,652,1,1
+GLM 5.3 Flash,QuALITY,653,1,0
+GLM 5.3 Flash,QuALITY,654,1,0
+GLM 5.3 Flash,QuALITY,655,1,1
+GLM 5.3 Flash,QuALITY,656,1,1
+GLM 5.3 Flash,QuALITY,657,0,0
+GLM 5.3 Flash,QuALITY,658,0,0
+GLM 5.3 Flash,QuALITY,659,1,1
+GLM 5.3 Flash,QuALITY,660,1,1
+GLM 5.3 Flash,QuALITY,661,0,0
+GLM 5.3 Flash,QuALITY,662,1,1
+GLM 5.3 Flash,QuALITY,663,1,1
+GLM 5.3 Flash,QuALITY,664,1,1
+GLM 5.3 Flash,QuALITY,665,1,0
+GLM 5.3 Flash,QuALITY,666,1,1
+GLM 5.3 Flash,QuALITY,667,1,1
+GLM 5.3 Flash,QuALITY,668,0,0
+GLM 5.3 Flash,QuALITY,669,1,1
+GLM 5.3 Flash,QuALITY,670,1,1
+GLM 5.3 Flash,QuALITY,671,1,1
+GLM 5.3 Flash,QuALITY,672,1,1
+GLM 5.3 Flash,QuALITY,673,1,1
+GLM 5.3 Flash,QuALITY,674,1,1
+GLM 5.3 Flash,QuALITY,675,1,1
+GLM 5.3 Flash,QuALITY,676,1,1
+GLM 5.3 Flash,QuALITY,677,1,1
+GLM 5.3 Flash,QuALITY,678,1,1
+GLM 5.3 Flash,QuALITY,679,1,1
+GLM 5.3 Flash,QuALITY,680,1,0
+GLM 5.3 Flash,QuALITY,681,1,1
+GLM 5.3 Flash,QuALITY,682,1,1
+GLM 5.3 Flash,QuALITY,683,1,1
+GLM 5.3 Flash,QuALITY,684,1,1
+GLM 5.3 Flash,QuALITY,685,1,1
+GLM 5.3 Flash,QuALITY,686,0,0
+GLM 5.3 Flash,QuALITY,687,1,1
+GLM 5.3 Flash,QuALITY,688,1,0
+GLM 5.3 Flash,QuALITY,689,1,1
+GLM 5.3 Flash,QuALITY,690,0,0
+GLM 5.3 Flash,QuALITY,691,1,1
+GLM 5.3 Flash,QuALITY,692,1,1
+GLM 5.3 Flash,QuALITY,693,1,1
+GLM 5.3 Flash,QuALITY,694,1,1
+GLM 5.3 Flash,QuALITY,695,0,1
+GLM 5.3 Flash,QuALITY,696,1,1
+GLM 5.3 Flash,QuALITY,697,1,1
+GLM 5.3 Flash,QuALITY,698,1,1
+GLM 5.3 Flash,QuALITY,699,1,1
+GLM 5.3 Flash,QuALITY,700,1,1
+GLM 5.3 Flash,QuALITY,701,1,1
+GLM 5.3 Flash,QuALITY,702,1,1
+GLM 5.3 Flash,QuALITY,703,1,1
+GLM 5.3 Flash,QuALITY,704,1,1
+GLM 5.3 Flash,QuALITY,705,1,0
+GLM 5.3 Flash,QuALITY,706,0,0
+GLM 5.3 Flash,QuALITY,707,1,1
+GLM 5.3 Flash,QuALITY,708,1,1
+GLM 5.3 Flash,QuALITY,709,1,1
+GLM 5.3 Flash,QuALITY,710,0,0
+GLM 5.3 Flash,QuALITY,711,1,1
+GLM 5.3 Flash,QuALITY,712,1,1
+GLM 5.3 Flash,QuALITY,713,0,0
+GLM 5.3 Flash,QuALITY,714,1,1
+GLM 5.3 Flash,QuALITY,715,1,1
+GLM 5.3 Flash,QuALITY,716,1,1
+GLM 5.3 Flash,QuALITY,717,1,1
+GLM 5.3 Flash,QuALITY,718,1,1
+GLM 5.3 Flash,QuALITY,719,1,1
+GLM 5.3 Flash,QuALITY,720,0,0
+GLM 5.3 Flash,QuALITY,721,1,1
+GLM 5.3 Flash,QuALITY,722,1,1
+GLM 5.3 Flash,QuALITY,723,1,1
+GLM 5.3 Flash,QuALITY,724,0,1
+GLM 5.3 Flash,QuALITY,725,1,1
+GLM 5.3 Flash,QuALITY,726,1,1
+GLM 5.3 Flash,QuALITY,727,1,1
+GLM 5.3 Flash,QuALITY,728,1,1
+GLM 5.3 Flash,QuALITY,729,1,1
+GLM 5.3 Flash,QuALITY,730,1,1
+GLM 5.3 Flash,QuALITY,731,1,1
+GLM 5.3 Flash,QuALITY,732,0,1
+GLM 5.3 Flash,QuALITY,733,1,1
+GLM 5.3 Flash,QuALITY,734,1,1
+GLM 5.3 Flash,QuALITY,735,1,1
+GLM 5.3 Flash,QuALITY,736,1,1
+GLM 5.3 Flash,QuALITY,737,0,1
+GLM 5.3 Flash,QuALITY,738,1,1
+GLM 5.3 Flash,QuALITY,739,1,1
+GLM 5.3 Flash,QuALITY,740,1,1
+GLM 5.3 Flash,QuALITY,741,1,1
+GLM 5.3 Flash,QuALITY,742,1,1
+GLM 5.3 Flash,QuALITY,743,1,1
+GLM 5.3 Flash,QuALITY,744,1,1
+GLM 5.3 Flash,QuALITY,745,1,1
+GLM 5.3 Flash,QuALITY,746,1,1
+GLM 5.3 Flash,QuALITY,747,0,0
+GLM 5.3 Flash,QuALITY,748,1,0
+GLM 5.3 Flash,QuALITY,749,1,1
+GLM 5.3 Flash,QuALITY,750,1,1
+GLM 5.3 Flash,QuALITY,751,1,1
+GLM 5.3 Flash,QuALITY,752,1,1
+GLM 5.3 Flash,QuALITY,753,1,0
+GLM 5.3 Flash,QuALITY,754,1,1
+GLM 5.3 Flash,QuALITY,755,1,1
+GLM 5.3 Flash,QuALITY,756,1,1
+GLM 5.3 Flash,QuALITY,757,1,1
+GLM 5.3 Flash,QuALITY,758,1,1
+GLM 5.3 Flash,QuALITY,759,1,1
+GLM 5.3 Flash,QuALITY,760,1,0
+GLM 5.3 Flash,QuALITY,761,1,1
+GLM 5.3 Flash,QuALITY,762,0,0
+GLM 5.3 Flash,QuALITY,763,1,1
+GLM 5.3 Flash,QuALITY,764,1,0
+GLM 5.3 Flash,QuALITY,765,1,1
+GLM 5.3 Flash,QuALITY,766,1,1
+GLM 5.3 Flash,QuALITY,767,1,1
+GLM 5.3 Flash,QuALITY,768,1,1
+GLM 5.3 Flash,QuALITY,769,1,1
+GLM 5.3 Flash,QuALITY,770,1,1
+GLM 5.3 Flash,QuALITY,771,1,1
+GLM 5.3 Flash,QuALITY,772,1,1
+GLM 5.3 Flash,QuALITY,773,0,0
+GLM 5.3 Flash,QuALITY,774,1,1
+GLM 5.3 Flash,QuALITY,775,1,1
+GLM 5.3 Flash,QuALITY,776,1,0
+GLM 5.3 Flash,QuALITY,777,0,1
+GLM 5.3 Flash,QuALITY,778,1,1
+GLM 5.3 Flash,QuALITY,780,1,1
+GLM 5.3 Flash,QuALITY,781,1,1
+GLM 5.3 Flash,QuALITY,782,1,1
+GLM 5.3 Flash,QuALITY,783,1,1
+GLM 5.3 Flash,QuALITY,784,0,0
+GLM 5.3 Flash,QuALITY,785,1,0
+GLM 5.3 Flash,QuALITY,786,1,1
+GLM 5.3 Flash,QuALITY,787,1,1
+GLM 5.3 Flash,QuALITY,788,1,0
+GLM 5.3 Flash,QuALITY,789,1,1
+GLM 5.3 Flash,QuALITY,790,1,1
+GLM 5.3 Flash,QuALITY,791,1,1
+GLM 5.3 Flash,QuALITY,792,1,1
+GLM 5.3 Flash,QuALITY,793,0,0
+GLM 5.3 Flash,QuALITY,794,1,1
+GLM 5.3 Flash,QuALITY,795,1,1
+GLM 5.3 Flash,QuALITY,796,1,1
+GLM 5.3 Flash,QuALITY,797,1,1
+GLM 5.3 Flash,QuALITY,798,1,1
+GLM 5.3 Flash,QuALITY,799,1,0
+GLM 5.3 Flash,QuALITY,800,1,1
+GLM 5.3 Flash,QuALITY,801,1,1
+GLM 5.3 Flash,QuALITY,802,0,0
+GLM 5.3 Flash,QuALITY,803,1,1
+GLM 5.3 Flash,QuALITY,804,1,1
+GLM 5.3 Flash,QuALITY,805,1,1
+GLM 5.3 Flash,QuALITY,806,1,1
+GLM 5.3 Flash,QuALITY,807,1,1
+GLM 5.3 Flash,QuALITY,809,1,1
+GLM 5.3 Flash,QuALITY,810,0,0
+GLM 5.3 Flash,QuALITY,811,1,1
+GLM 5.3 Flash,QuALITY,812,1,1
+GLM 5.3 Flash,QuALITY,813,1,1
+GLM 5.3 Flash,QuALITY,814,1,1
+GLM 5.3 Flash,QuALITY,815,1,1
+GLM 5.3 Flash,QuALITY,816,1,1
+GLM 5.3 Flash,QuALITY,817,1,1
+GLM 5.3 Flash,QuALITY,818,0,0
+GLM 5.3 Flash,QuALITY,819,1,1
+GLM 5.3 Flash,QuALITY,820,1,1
+GLM 5.3 Flash,QuALITY,821,0,0
+GLM 5.3 Flash,QuALITY,822,0,0
+GLM 5.3 Flash,QuALITY,823,1,1
+GLM 5.3 Flash,QuALITY,824,1,1
+GLM 5.3 Flash,QuALITY,825,0,0
+GLM 5.3 Flash,QuALITY,826,0,0
+GLM 5.3 Flash,QuALITY,827,1,1
+GLM 5.3 Flash,QuALITY,828,1,1
+GLM 5.3 Flash,QuALITY,829,1,1
+GLM 5.3 Flash,QuALITY,830,1,1
+GLM 5.3 Flash,QuALITY,831,0,1
+GLM 5.3 Flash,QuALITY,832,1,1
+GLM 5.3 Flash,QuALITY,833,1,1
+GLM 5.3 Flash,QuALITY,834,1,1
+GLM 5.3 Flash,QuALITY,835,1,1
+GLM 5.3 Flash,QuALITY,836,1,0
+GLM 5.3 Flash,QuALITY,837,1,1
+GLM 5.3 Flash,QuALITY,838,1,1
+GLM 5.3 Flash,QuALITY,839,0,0
+GLM 5.3 Flash,QuALITY,841,0,0
+GLM 5.3 Flash,QuALITY,842,1,1
+GLM 5.3 Flash,QuALITY,843,1,1
+GLM 5.3 Flash,QuALITY,844,1,1
+GLM 5.3 Flash,QuALITY,845,1,0
+GLM 5.3 Flash,QuALITY,846,1,1
+GLM 5.3 Flash,QuALITY,847,1,1
+GLM 5.3 Flash,QuALITY,848,1,1
+GLM 5.3 Flash,QuALITY,849,1,1
+GLM 5.3 Flash,QuALITY,850,1,1
+GLM 5.3 Flash,QuALITY,851,0,1
+GLM 5.3 Flash,QuALITY,852,1,1
+GLM 5.3 Flash,QuALITY,853,1,1
+GLM 5.3 Flash,QuALITY,854,1,1
+GLM 5.3 Flash,QuALITY,855,1,1
+GLM 5.3 Flash,QuALITY,856,0,1
+GLM 5.3 Flash,QuALITY,857,1,1
+GLM 5.3 Flash,QuALITY,858,1,1
+GLM 5.3 Flash,QuALITY,859,1,1
+GLM 5.3 Flash,QuALITY,860,1,1
+GLM 5.3 Flash,QuALITY,861,1,1
+GLM 5.3 Flash,QuALITY,862,0,1
+GLM 5.3 Flash,QuALITY,863,0,0
+GLM 5.3 Flash,QuALITY,864,1,1
+GLM 5.3 Flash,QuALITY,865,1,1
+GLM 5.3 Flash,QuALITY,866,1,1
+GLM 5.3 Flash,QuALITY,867,1,1
+GLM 5.3 Flash,QuALITY,868,1,1
+GLM 5.3 Flash,QuALITY,869,1,1
+GLM 5.3 Flash,QuALITY,870,1,1
+GLM 5.3 Flash,QuALITY,871,1,0
+GLM 5.3 Flash,QuALITY,872,1,1
+GLM 5.3 Flash,QuALITY,873,1,1
+GLM 5.3 Flash,QuALITY,874,1,1
+GLM 5.3 Flash,QuALITY,875,1,1
+GLM 5.3 Flash,QuALITY,876,0,0
+GLM 5.3 Flash,QuALITY,877,0,1
+GLM 5.3 Flash,QuALITY,878,1,1
+GLM 5.3 Flash,QuALITY,879,0,1
+GLM 5.3 Flash,QuALITY,880,0,1
+GLM 5.3 Flash,QuALITY,881,0,0
+GLM 5.3 Flash,QuALITY,882,1,1
+GLM 5.3 Flash,QuALITY,883,1,1
+GLM 5.3 Flash,QuALITY,884,1,0
+GLM 5.3 Flash,QuALITY,885,1,1
+GLM 5.3 Flash,QuALITY,886,1,1
+GLM 5.3 Flash,QuALITY,887,1,1
+GLM 5.3 Flash,QuALITY,888,1,1
+GLM 5.3 Flash,QuALITY,889,1,1
+GLM 5.3 Flash,QuALITY,890,1,1
+GLM 5.3 Flash,QuALITY,891,1,1
+GLM 5.3 Flash,QuALITY,892,1,1
+GLM 5.3 Flash,QuALITY,893,1,1
+GLM 5.3 Flash,QuALITY,894,1,1
+GLM 5.3 Flash,QuALITY,895,1,0
+GLM 5.3 Flash,QuALITY,896,1,0
+GLM 5.3 Flash,QuALITY,897,1,1
+GLM 5.3 Flash,QuALITY,898,1,1
+GLM 5.3 Flash,QuALITY,899,1,0
+GLM 5.3 Flash,QuALITY,900,1,1
+GLM 5.3 Flash,QuALITY,901,1,1
+GLM 5.3 Flash,QuALITY,902,1,0
+GLM 5.3 Flash,QuALITY,903,1,1
+GLM 5.3 Flash,QuALITY,904,1,1
+GLM 5.3 Flash,QuALITY,905,1,1
+GLM 5.3 Flash,QuALITY,906,1,1
+GLM 5.3 Flash,QuALITY,907,1,1
+GLM 5.3 Flash,QuALITY,908,1,1
+GLM 5.3 Flash,QuALITY,909,1,1
+GLM 5.3 Flash,QuALITY,910,1,1
+GLM 5.3 Flash,QuALITY,911,1,1
+GLM 5.3 Flash,QuALITY,912,1,1
+GLM 5.3 Flash,QuALITY,913,1,1
+GLM 5.3 Flash,QuALITY,914,1,1
+GLM 5.3 Flash,QuALITY,915,1,1
+GLM 5.3 Flash,QuALITY,916,1,1
+GLM 5.3 Flash,QuALITY,917,1,1
+GLM 5.3 Flash,QuALITY,918,1,1
+GLM 5.3 Flash,QuALITY,919,1,1
+GLM 5.3 Flash,QuALITY,920,1,1
+GLM 5.3 Flash,QuALITY,921,0,0
+GLM 5.3 Flash,QuALITY,922,1,1
+GLM 5.3 Flash,QuALITY,923,1,0
+GLM 5.3 Flash,QuALITY,924,0,0
+GLM 5.3 Flash,QuALITY,925,1,1
+GLM 5.3 Flash,QuALITY,926,1,1
+GLM 5.3 Flash,QuALITY,927,1,0
+GLM 5.3 Flash,QuALITY,928,0,1
+GLM 5.3 Flash,QuALITY,929,1,1
+GLM 5.3 Flash,QuALITY,930,1,1
+GLM 5.3 Flash,QuALITY,931,1,1
+GLM 5.3 Flash,QuALITY,932,1,1
+GLM 5.3 Flash,QuALITY,933,1,1
+GLM 5.3 Flash,QuALITY,934,1,1
+GLM 5.3 Flash,QuALITY,935,1,1
+GLM 5.3 Flash,QuALITY,936,1,0
+GLM 5.3 Flash,QuALITY,937,0,0
+GLM 5.3 Flash,QuALITY,938,1,1
+GLM 5.3 Flash,QuALITY,939,1,1
+GLM 5.3 Flash,QuALITY,940,1,1
+GLM 5.3 Flash,QuALITY,941,0,0
+GLM 5.3 Flash,QuALITY,942,1,1
+GLM 5.3 Flash,QuALITY,943,1,1
+GLM 5.3 Flash,QuALITY,944,1,1
+GLM 5.3 Flash,QuALITY,945,1,0
+GLM 5.3 Flash,QuALITY,946,1,1
+GLM 5.3 Flash,QuALITY,947,1,1
+GLM 5.3 Flash,QuALITY,948,0,1
+GLM 5.3 Flash,QuALITY,949,1,1
+GLM 5.3 Flash,QuALITY,950,0,0
+GLM 5.3 Flash,QuALITY,951,1,1
+GLM 5.3 Flash,QuALITY,952,1,1
+GLM 5.3 Flash,QuALITY,953,1,1
+GLM 5.3 Flash,QuALITY,954,1,1
+GLM 5.3 Flash,QuALITY,955,1,1
+GLM 5.3 Flash,QuALITY,956,1,1
+GLM 5.3 Flash,QuALITY,957,1,1
+GLM 5.3 Flash,QuALITY,958,1,1
+GLM 5.3 Flash,QuALITY,959,1,1
+GLM 5.3 Flash,QuALITY,960,1,1
+GLM 5.3 Flash,QuALITY,961,1,1
+GLM 5.3 Flash,QuALITY,962,0,0
+GLM 5.3 Flash,QuALITY,963,1,1
+GLM 5.3 Flash,QuALITY,964,1,1
+GLM 5.3 Flash,QuALITY,965,1,1
+GLM 5.3 Flash,QuALITY,966,1,1
+GLM 5.3 Flash,QuALITY,967,1,1
+GLM 5.3 Flash,QuALITY,968,1,1
+GLM 5.3 Flash,QuALITY,969,1,1
+GLM 5.3 Flash,QuALITY,970,1,1
+GLM 5.3 Flash,QuALITY,971,0,1
+GLM 5.3 Flash,QuALITY,972,1,1
+GLM 5.3 Flash,QuALITY,973,1,1
+GLM 5.3 Flash,QuALITY,974,1,0
+GLM 5.3 Flash,QuALITY,975,1,1
+GLM 5.3 Flash,QuALITY,976,1,0
+GLM 5.3 Flash,QuALITY,977,1,1
+GLM 5.3 Flash,QuALITY,978,0,1
+GLM 5.3 Flash,QuALITY,979,1,1
+GLM 5.3 Flash,QuALITY,980,1,1
+GLM 5.3 Flash,QuALITY,981,1,0
+GLM 5.3 Flash,QuALITY,982,1,1
+GLM 5.3 Flash,QuALITY,983,1,0
+GLM 5.3 Flash,QuALITY,984,1,1
+GLM 5.3 Flash,QuALITY,985,1,1
+GLM 5.3 Flash,QuALITY,986,1,1
+GLM 5.3 Flash,QuALITY,987,1,1
+GLM 5.3 Flash,QuALITY,988,0,1
+GLM 5.3 Flash,QuALITY,989,0,1
+GLM 5.3 Flash,QuALITY,990,1,0
+GLM 5.3 Flash,QuALITY,991,1,1
+GLM 5.3 Flash,QuALITY,992,0,0
+GLM 5.3 Flash,QuALITY,993,1,1
+GLM 5.3 Flash,QuALITY,994,1,1
+GLM 5.3 Flash,QuALITY,995,1,1
+GLM 5.3 Flash,QuALITY,996,1,1
+GLM 5.3 Flash,QuALITY,997,1,1
+GLM 5.3 Flash,QuALITY,998,1,1
+GLM 5.3 Flash,QuALITY,999,1,1
+GLM 5.3 Flash,QuALITY,1000,1,1
+GLM 5.3 Flash,SynContextQA,1,1,1
+GLM 5.3 Flash,SynContextQA,2,1,1
+GLM 5.3 Flash,SynContextQA,3,1,1
+GLM 5.3 Flash,SynContextQA,4,1,1
+GLM 5.3 Flash,SynContextQA,5,1,1
+GLM 5.3 Flash,SynContextQA,6,1,1
+GLM 5.3 Flash,SynContextQA,7,1,1
+GLM 5.3 Flash,SynContextQA,8,1,0
+GLM 5.3 Flash,SynContextQA,9,1,1
+GLM 5.3 Flash,SynContextQA,10,1,1
+GLM 5.3 Flash,SynContextQA,11,1,1
+GLM 5.3 Flash,SynContextQA,12,1,1
+GLM 5.3 Flash,SynContextQA,13,1,1
+GLM 5.3 Flash,SynContextQA,14,1,1
+GLM 5.3 Flash,SynContextQA,15,1,1
+GLM 5.3 Flash,SynContextQA,16,1,1
+GLM 5.3 Flash,SynContextQA,17,1,1
+GLM 5.3 Flash,SynContextQA,18,1,0
+GLM 5.3 Flash,SynContextQA,19,1,1
+GLM 5.3 Flash,SynContextQA,20,1,1
+GLM 5.3 Flash,SynContextQA,21,1,1
+GLM 5.3 Flash,SynContextQA,22,1,1
+GLM 5.3 Flash,SynContextQA,23,1,0
+GLM 5.3 Flash,SynContextQA,24,1,1
+GLM 5.3 Flash,SynContextQA,25,1,1
+GLM 5.3 Flash,SynContextQA,26,1,1
+GLM 5.3 Flash,SynContextQA,27,1,1
+GLM 5.3 Flash,SynContextQA,28,1,1
+GLM 5.3 Flash,SynContextQA,29,1,1
+GLM 5.3 Flash,SynContextQA,30,1,1
+GLM 5.3 Flash,SynContextQA,31,1,1
+GLM 5.3 Flash,SynContextQA,32,1,1
+GLM 5.3 Flash,SynContextQA,33,1,1
+GLM 5.3 Flash,SynContextQA,34,1,1
+GLM 5.3 Flash,SynContextQA,35,1,1
+GLM 5.3 Flash,SynContextQA,36,1,0
+GLM 5.3 Flash,SynContextQA,37,1,1
+GLM 5.3 Flash,SynContextQA,38,1,1
+GLM 5.3 Flash,SynContextQA,39,1,1
+GLM 5.3 Flash,SynContextQA,40,1,0
+GLM 5.3 Flash,SynContextQA,41,1,1
+GLM 5.3 Flash,SynContextQA,42,1,1
+GLM 5.3 Flash,SynContextQA,43,1,1
+GLM 5.3 Flash,SynContextQA,44,1,1
+GLM 5.3 Flash,SynContextQA,45,1,1
+GLM 5.3 Flash,SynContextQA,46,1,1
+GLM 5.3 Flash,SynContextQA,47,1,1
+GLM 5.3 Flash,SynContextQA,48,1,1
+GLM 5.3 Flash,SynContextQA,49,1,1
+GLM 5.3 Flash,SynContextQA,50,1,1
+GLM 5.3 Flash,SynContextQA,51,1,1
+GLM 5.3 Flash,SynContextQA,52,1,1
+GLM 5.3 Flash,SynContextQA,53,1,0
+GLM 5.3 Flash,SynContextQA,54,0,0
+GLM 5.3 Flash,SynContextQA,55,1,1
+GLM 5.3 Flash,SynContextQA,56,1,1
+GLM 5.3 Flash,SynContextQA,57,1,1
+GLM 5.3 Flash,SynContextQA,58,1,1
+GLM 5.3 Flash,SynContextQA,59,1,1
+GLM 5.3 Flash,SynContextQA,60,1,1
+GLM 5.3 Flash,SynContextQA,61,1,1
+GLM 5.3 Flash,SynContextQA,62,1,1
+GLM 5.3 Flash,SynContextQA,63,1,1
+GLM 5.3 Flash,SynContextQA,64,1,1
+GLM 5.3 Flash,SynContextQA,65,1,1
+GLM 5.3 Flash,SynContextQA,66,1,1
+GLM 5.3 Flash,SynContextQA,67,1,1
+GLM 5.3 Flash,SynContextQA,68,1,1
+GLM 5.3 Flash,SynContextQA,69,1,1
+GLM 5.3 Flash,SynContextQA,70,1,1
+GLM 5.3 Flash,SynContextQA,71,1,1
+GLM 5.3 Flash,SynContextQA,72,1,0
+GLM 5.3 Flash,SynContextQA,73,1,1
+GLM 5.3 Flash,SynContextQA,74,1,1
+GLM 5.3 Flash,SynContextQA,75,1,1
+GLM 5.3 Flash,SynContextQA,76,1,1
+GLM 5.3 Flash,SynContextQA,77,1,1
+GLM 5.3 Flash,SynContextQA,78,1,1
+GLM 5.3 Flash,SynContextQA,79,1,1
+GLM 5.3 Flash,SynContextQA,80,1,0
+GLM 5.3 Flash,SynContextQA,81,1,1
+GLM 5.3 Flash,SynContextQA,82,1,1
+GLM 5.3 Flash,SynContextQA,83,1,0
+GLM 5.3 Flash,SynContextQA,84,1,1
+GLM 5.3 Flash,SynContextQA,85,1,1
+GLM 5.3 Flash,SynContextQA,86,1,1
+GLM 5.3 Flash,SynContextQA,87,1,1
+GLM 5.3 Flash,SynContextQA,88,1,1
+GLM 5.3 Flash,SynContextQA,89,0,0
+GLM 5.3 Flash,SynContextQA,90,1,1
+GLM 5.3 Flash,SynContextQA,91,1,1
+GLM 5.3 Flash,SynContextQA,92,1,0
+GLM 5.3 Flash,SynContextQA,93,1,1
+GLM 5.3 Flash,SynContextQA,94,1,1
+GLM 5.3 Flash,SynContextQA,95,1,1
+GLM 5.3 Flash,SynContextQA,96,1,1
+GLM 5.3 Flash,SynContextQA,97,1,1
+GLM 5.3 Flash,SynContextQA,98,1,1
+GLM 5.3 Flash,SynContextQA,99,1,0
+GLM 5.3 Flash,SynContextQA,100,1,1
+GLM 5.3 Flash,SynContextQA,101,1,1
+GLM 5.3 Flash,SynContextQA,102,1,1
+GLM 5.3 Flash,SynContextQA,103,1,1
+GLM 5.3 Flash,SynContextQA,104,1,1
+GLM 5.3 Flash,SynContextQA,105,1,1
+GLM 5.3 Flash,SynContextQA,106,1,1
+GLM 5.3 Flash,SynContextQA,107,1,1
+GLM 5.3 Flash,SynContextQA,108,1,1
+GLM 5.3 Flash,SynContextQA,109,1,1
+GLM 5.3 Flash,SynContextQA,110,1,1
+GLM 5.3 Flash,SynContextQA,111,1,1
+GLM 5.3 Flash,SynContextQA,112,1,1
+GLM 5.3 Flash,SynContextQA,113,1,1
+GLM 5.3 Flash,SynContextQA,114,1,1
+GLM 5.3 Flash,SynContextQA,115,1,1
+GLM 5.3 Flash,SynContextQA,116,1,1
+GLM 5.3 Flash,SynContextQA,117,1,1
+GLM 5.3 Flash,SynContextQA,118,1,1
+GLM 5.3 Flash,SynContextQA,119,1,1
+GLM 5.3 Flash,SynContextQA,120,1,1
+GLM 5.3 Flash,SynContextQA,121,1,1
+GLM 5.3 Flash,SynContextQA,122,1,1
+GLM 5.3 Flash,SynContextQA,123,1,0
+GLM 5.3 Flash,SynContextQA,124,1,1
+GLM 5.3 Flash,SynContextQA,125,1,1
+GLM 5.3 Flash,SynContextQA,126,1,1
+GLM 5.3 Flash,SynContextQA,127,1,1
+GLM 5.3 Flash,SynContextQA,128,1,1
+GLM 5.3 Flash,SynContextQA,129,1,1
+GLM 5.3 Flash,SynContextQA,130,1,1
+GLM 5.3 Flash,SynContextQA,131,1,1
+GLM 5.3 Flash,SynContextQA,132,1,1
+GLM 5.3 Flash,SynContextQA,133,1,1
+GLM 5.3 Flash,SynContextQA,134,1,1
+GLM 5.3 Flash,SynContextQA,135,1,1
+GLM 5.3 Flash,SynContextQA,136,1,1
+GLM 5.3 Flash,SynContextQA,137,1,1
+GLM 5.3 Flash,SynContextQA,138,1,1
+GLM 5.3 Flash,SynContextQA,139,1,1
+GLM 5.3 Flash,SynContextQA,140,1,1
+GLM 5.3 Flash,SynContextQA,141,1,1
+GLM 5.3 Flash,SynContextQA,142,1,1
+GLM 5.3 Flash,SynContextQA,143,1,1
+GLM 5.3 Flash,SynContextQA,144,1,1
+GLM 5.3 Flash,SynContextQA,145,1,1
+GLM 5.3 Flash,SynContextQA,146,1,0
+GLM 5.3 Flash,SynContextQA,147,1,1
+GLM 5.3 Flash,SynContextQA,148,1,1
+GLM 5.3 Flash,SynContextQA,149,1,1
+GLM 5.3 Flash,SynContextQA,150,1,1
+GLM 5.3 Flash,SynContextQA,151,1,1
+GLM 5.3 Flash,SynContextQA,152,1,1
+GLM 5.3 Flash,SynContextQA,153,1,1
+GLM 5.3 Flash,SynContextQA,154,1,1
+GLM 5.3 Flash,SynContextQA,155,1,1
+GLM 5.3 Flash,SynContextQA,156,1,1
+GLM 5.3 Flash,SynContextQA,157,1,1
+GLM 5.3 Flash,SynContextQA,158,1,1
+GLM 5.3 Flash,SynContextQA,159,1,1
+GLM 5.3 Flash,SynContextQA,160,1,1
+GLM 5.3 Flash,SynContextQA,161,1,1
+GLM 5.3 Flash,SynContextQA,162,1,1
+GLM 5.3 Flash,SynContextQA,163,1,1
+GLM 5.3 Flash,SynContextQA,164,1,1
+GLM 5.3 Flash,SynContextQA,165,1,0
+GLM 5.3 Flash,SynContextQA,166,1,1
+GLM 5.3 Flash,SynContextQA,167,1,1
+GLM 5.3 Flash,SynContextQA,168,1,1
+GLM 5.3 Flash,SynContextQA,169,1,1
+GLM 5.3 Flash,SynContextQA,170,1,1
+GLM 5.3 Flash,SynContextQA,171,1,1
+GLM 5.3 Flash,SynContextQA,172,1,1
+GLM 5.3 Flash,SynContextQA,173,1,1
+GLM 5.3 Flash,SynContextQA,174,1,1
+GLM 5.3 Flash,SynContextQA,175,1,1
+GLM 5.3 Flash,SynContextQA,176,1,1
+GLM 5.3 Flash,SynContextQA,177,1,1
+GLM 5.3 Flash,SynContextQA,178,1,1
+GLM 5.3 Flash,SynContextQA,179,1,0
+GLM 5.3 Flash,SynContextQA,180,1,1
+GLM 5.3 Flash,SynContextQA,181,1,1
+GLM 5.3 Flash,SynContextQA,182,1,1
+GLM 5.3 Flash,SynContextQA,183,1,1
+GLM 5.3 Flash,SynContextQA,184,1,1
+GLM 5.3 Flash,SynContextQA,185,1,1
+GLM 5.3 Flash,SynContextQA,186,1,1
+GLM 5.3 Flash,SynContextQA,187,1,1
+GLM 5.3 Flash,SynContextQA,188,1,1
+GLM 5.3 Flash,SynContextQA,189,0,0
+GLM 5.3 Flash,SynContextQA,190,1,1
+GLM 5.3 Flash,SynContextQA,191,1,1
+GLM 5.3 Flash,SynContextQA,192,1,1
+GLM 5.3 Flash,SynContextQA,193,1,1
+GLM 5.3 Flash,SynContextQA,194,1,1
+GLM 5.3 Flash,SynContextQA,195,1,1
+GLM 5.3 Flash,SynContextQA,196,1,1
+GLM 5.3 Flash,SynContextQA,197,1,1
+GLM 5.3 Flash,SynContextQA,198,1,1
+GLM 5.3 Flash,SynContextQA,199,1,1
+GLM 5.3 Flash,SynContextQA,200,1,1
+MiniMax M3,LongBench v2,1,0,0
+MiniMax M3,LongBench v2,2,1,1
+MiniMax M3,LongBench v2,5,1,1
+MiniMax M3,LongBench v2,6,0,1
+MiniMax M3,LongBench v2,9,0,0
+MiniMax M3,LongBench v2,10,1,1
+MiniMax M3,LongBench v2,11,0,0
+MiniMax M3,LongBench v2,12,1,0
+MiniMax M3,LongBench v2,13,0,0
+MiniMax M3,LongBench v2,14,1,1
+MiniMax M3,LongBench v2,15,1,1
+MiniMax M3,LongBench v2,17,0,0
+MiniMax M3,LongBench v2,18,1,1
+MiniMax M3,LongBench v2,19,1,0
+MiniMax M3,LongBench v2,21,1,1
+MiniMax M3,LongBench v2,22,1,1
+MiniMax M3,LongBench v2,23,1,0
+MiniMax M3,LongBench v2,25,1,1
+MiniMax M3,LongBench v2,26,0,1
+MiniMax M3,LongBench v2,27,1,1
+MiniMax M3,LongBench v2,29,0,1
+MiniMax M3,LongBench v2,30,1,1
+MiniMax M3,LongBench v2,32,0,1
+MiniMax M3,LongBench v2,33,0,1
+MiniMax M3,LongBench v2,35,0,1
+MiniMax M3,LongBench v2,36,0,0
+MiniMax M3,LongBench v2,37,0,0
+MiniMax M3,LongBench v2,38,0,1
+MiniMax M3,LongBench v2,39,0,0
+MiniMax M3,LongBench v2,40,1,0
+MiniMax M3,LongBench v2,41,1,1
+MiniMax M3,LongBench v2,42,1,1
+MiniMax M3,LongBench v2,43,1,1
+MiniMax M3,LongBench v2,45,0,0
+MiniMax M3,LongBench v2,46,1,1
+MiniMax M3,LongBench v2,49,1,1
+MiniMax M3,LongBench v2,50,0,0
+MiniMax M3,LongBench v2,51,0,1
+MiniMax M3,LongBench v2,52,1,0
+MiniMax M3,LongBench v2,53,1,1
+MiniMax M3,LongBench v2,54,0,0
+MiniMax M3,LongBench v2,57,0,0
+MiniMax M3,LongBench v2,58,0,1
+MiniMax M3,LongBench v2,59,0,0
+MiniMax M3,LongBench v2,61,1,1
+MiniMax M3,LongBench v2,62,0,0
+MiniMax M3,LongBench v2,65,0,0
+MiniMax M3,LongBench v2,66,1,1
+MiniMax M3,LongBench v2,67,1,1
+MiniMax M3,LongBench v2,68,1,0
+MiniMax M3,LongBench v2,69,0,0
+MiniMax M3,LongBench v2,70,0,1
+MiniMax M3,LongBench v2,73,0,0
+MiniMax M3,LongBench v2,74,0,0
+MiniMax M3,LongBench v2,75,0,1
+MiniMax M3,LongBench v2,76,1,0
+MiniMax M3,LongBench v2,77,0,0
+MiniMax M3,LongBench v2,78,0,0
+MiniMax M3,LongBench v2,79,0,0
+MiniMax M3,LongBench v2,80,0,1
+MiniMax M3,LongBench v2,81,0,0
+MiniMax M3,LongBench v2,82,0,0
+MiniMax M3,LongBench v2,84,0,0
+MiniMax M3,LongBench v2,85,0,0
+MiniMax M3,LongBench v2,86,1,1
+MiniMax M3,LongBench v2,88,1,0
+MiniMax M3,LongBench v2,89,0,0
+MiniMax M3,LongBench v2,90,0,0
+MiniMax M3,LongBench v2,93,1,0
+MiniMax M3,LongBench v2,94,0,0
+MiniMax M3,LongBench v2,95,0,0
+MiniMax M3,LongBench v2,96,0,0
+MiniMax M3,LongBench v2,97,0,0
+MiniMax M3,LongBench v2,98,0,1
+MiniMax M3,QuALITY,1,1,1
+MiniMax M3,QuALITY,2,1,1
+MiniMax M3,QuALITY,3,1,1
+MiniMax M3,QuALITY,4,1,1
+MiniMax M3,QuALITY,5,1,1
+MiniMax M3,QuALITY,6,1,0
+MiniMax M3,QuALITY,7,0,0
+MiniMax M3,QuALITY,8,1,1
+MiniMax M3,QuALITY,9,1,0
+MiniMax M3,QuALITY,10,0,0
+MiniMax M3,QuALITY,11,1,1
+MiniMax M3,QuALITY,12,1,1
+MiniMax M3,QuALITY,13,1,1
+MiniMax M3,QuALITY,14,1,1
+MiniMax M3,QuALITY,15,1,1
+MiniMax M3,QuALITY,16,1,1
+MiniMax M3,QuALITY,17,1,1
+MiniMax M3,QuALITY,18,1,1
+MiniMax M3,QuALITY,19,1,1
+MiniMax M3,QuALITY,20,0,0
+MiniMax M3,QuALITY,21,0,0
+MiniMax M3,QuALITY,22,1,0
+MiniMax M3,QuALITY,23,1,0
+MiniMax M3,QuALITY,24,0,1
+MiniMax M3,QuALITY,25,1,1
+MiniMax M3,QuALITY,26,1,1
+MiniMax M3,QuALITY,27,0,0
+MiniMax M3,QuALITY,28,1,1
+MiniMax M3,QuALITY,29,1,1
+MiniMax M3,QuALITY,30,1,1
+MiniMax M3,QuALITY,31,1,1
+MiniMax M3,QuALITY,32,1,1
+MiniMax M3,QuALITY,33,1,1
+MiniMax M3,QuALITY,34,0,0
+MiniMax M3,QuALITY,35,1,1
+MiniMax M3,QuALITY,36,1,1
+MiniMax M3,QuALITY,37,1,1
+MiniMax M3,QuALITY,38,1,0
+MiniMax M3,QuALITY,39,0,0
+MiniMax M3,QuALITY,40,1,1
+MiniMax M3,QuALITY,41,1,1
+MiniMax M3,QuALITY,42,1,1
+MiniMax M3,QuALITY,43,1,1
+MiniMax M3,QuALITY,44,1,1
+MiniMax M3,QuALITY,45,0,1
+MiniMax M3,QuALITY,46,0,1
+MiniMax M3,QuALITY,47,1,1
+MiniMax M3,QuALITY,48,1,0
+MiniMax M3,QuALITY,49,0,0
+MiniMax M3,QuALITY,50,0,1
+MiniMax M3,QuALITY,51,1,1
+MiniMax M3,QuALITY,52,1,1
+MiniMax M3,QuALITY,53,1,1
+MiniMax M3,QuALITY,54,1,1
+MiniMax M3,QuALITY,55,1,1
+MiniMax M3,QuALITY,56,0,1
+MiniMax M3,QuALITY,57,1,1
+MiniMax M3,QuALITY,58,1,1
+MiniMax M3,QuALITY,59,1,1
+MiniMax M3,QuALITY,60,1,1
+MiniMax M3,QuALITY,61,1,0
+MiniMax M3,QuALITY,62,1,1
+MiniMax M3,QuALITY,63,1,1
+MiniMax M3,QuALITY,64,1,1
+MiniMax M3,QuALITY,65,1,1
+MiniMax M3,QuALITY,66,1,1
+MiniMax M3,QuALITY,67,0,1
+MiniMax M3,QuALITY,68,0,0
+MiniMax M3,QuALITY,69,1,1
+MiniMax M3,QuALITY,70,1,1
+MiniMax M3,QuALITY,71,1,1
+MiniMax M3,QuALITY,72,1,1
+MiniMax M3,QuALITY,73,0,1
+MiniMax M3,QuALITY,74,1,1
+MiniMax M3,QuALITY,75,1,0
+MiniMax M3,QuALITY,76,1,1
+MiniMax M3,QuALITY,77,1,1
+MiniMax M3,QuALITY,78,0,0
+MiniMax M3,QuALITY,79,1,1
+MiniMax M3,QuALITY,80,1,1
+MiniMax M3,QuALITY,81,1,1
+MiniMax M3,QuALITY,82,1,1
+MiniMax M3,QuALITY,83,1,1
+MiniMax M3,QuALITY,84,1,1
+MiniMax M3,QuALITY,85,1,1
+MiniMax M3,QuALITY,86,1,1
+MiniMax M3,QuALITY,87,1,1
+MiniMax M3,QuALITY,88,1,1
+MiniMax M3,QuALITY,89,1,1
+MiniMax M3,QuALITY,90,1,1
+MiniMax M3,QuALITY,91,1,1
+MiniMax M3,QuALITY,92,1,1
+MiniMax M3,QuALITY,93,1,1
+MiniMax M3,QuALITY,94,1,1
+MiniMax M3,QuALITY,95,0,0
+MiniMax M3,QuALITY,96,1,1
+MiniMax M3,QuALITY,97,1,1
+MiniMax M3,QuALITY,98,1,0
+MiniMax M3,QuALITY,99,1,1
+MiniMax M3,QuALITY,100,1,1
+MiniMax M3,QuALITY,101,1,1
+MiniMax M3,QuALITY,102,1,1
+MiniMax M3,QuALITY,103,1,1
+MiniMax M3,QuALITY,104,1,1
+MiniMax M3,QuALITY,105,1,1
+MiniMax M3,QuALITY,106,1,1
+MiniMax M3,QuALITY,107,1,1
+MiniMax M3,QuALITY,108,1,0
+MiniMax M3,QuALITY,109,1,1
+MiniMax M3,QuALITY,110,0,0
+MiniMax M3,QuALITY,111,1,1
+MiniMax M3,QuALITY,112,0,1
+MiniMax M3,QuALITY,113,1,1
+MiniMax M3,QuALITY,114,1,1
+MiniMax M3,QuALITY,115,1,0
+MiniMax M3,QuALITY,116,1,1
+MiniMax M3,QuALITY,117,1,1
+MiniMax M3,QuALITY,118,1,1
+MiniMax M3,QuALITY,119,1,0
+MiniMax M3,QuALITY,120,1,1
+MiniMax M3,QuALITY,121,1,1
+MiniMax M3,QuALITY,122,1,1
+MiniMax M3,QuALITY,123,1,0
+MiniMax M3,QuALITY,124,1,1
+MiniMax M3,QuALITY,125,1,1
+MiniMax M3,QuALITY,126,0,1
+MiniMax M3,QuALITY,127,1,1
+MiniMax M3,QuALITY,128,1,1
+MiniMax M3,QuALITY,129,1,1
+MiniMax M3,QuALITY,130,1,1
+MiniMax M3,QuALITY,131,1,1
+MiniMax M3,QuALITY,132,1,1
+MiniMax M3,QuALITY,133,1,1
+MiniMax M3,QuALITY,134,1,1
+MiniMax M3,QuALITY,135,1,0
+MiniMax M3,QuALITY,136,1,1
+MiniMax M3,QuALITY,137,1,1
+MiniMax M3,QuALITY,138,1,1
+MiniMax M3,QuALITY,139,1,1
+MiniMax M3,QuALITY,140,0,0
+MiniMax M3,QuALITY,141,1,1
+MiniMax M3,QuALITY,142,0,0
+MiniMax M3,QuALITY,143,1,1
+MiniMax M3,QuALITY,144,1,1
+MiniMax M3,QuALITY,145,0,0
+MiniMax M3,QuALITY,146,1,1
+MiniMax M3,QuALITY,147,1,1
+MiniMax M3,QuALITY,148,1,1
+MiniMax M3,QuALITY,149,1,1
+MiniMax M3,QuALITY,150,1,1
+MiniMax M3,QuALITY,151,1,1
+MiniMax M3,QuALITY,152,1,1
+MiniMax M3,QuALITY,153,1,1
+MiniMax M3,QuALITY,154,1,1
+MiniMax M3,QuALITY,155,1,1
+MiniMax M3,QuALITY,156,1,1
+MiniMax M3,QuALITY,157,1,1
+MiniMax M3,QuALITY,158,1,1
+MiniMax M3,QuALITY,159,1,1
+MiniMax M3,QuALITY,160,1,1
+MiniMax M3,QuALITY,161,1,1
+MiniMax M3,QuALITY,162,1,1
+MiniMax M3,QuALITY,163,1,1
+MiniMax M3,QuALITY,164,1,1
+MiniMax M3,QuALITY,165,1,1
+MiniMax M3,QuALITY,166,1,1
+MiniMax M3,QuALITY,167,0,0
+MiniMax M3,QuALITY,168,1,1
+MiniMax M3,QuALITY,169,1,1
+MiniMax M3,QuALITY,170,1,0
+MiniMax M3,QuALITY,171,1,1
+MiniMax M3,QuALITY,172,1,1
+MiniMax M3,QuALITY,173,1,1
+MiniMax M3,QuALITY,174,1,0
+MiniMax M3,QuALITY,175,1,1
+MiniMax M3,QuALITY,176,1,0
+MiniMax M3,QuALITY,177,0,1
+MiniMax M3,QuALITY,178,1,0
+MiniMax M3,QuALITY,179,1,1
+MiniMax M3,QuALITY,180,0,1
+MiniMax M3,QuALITY,181,1,1
+MiniMax M3,QuALITY,182,1,1
+MiniMax M3,QuALITY,183,1,1
+MiniMax M3,QuALITY,184,1,1
+MiniMax M3,QuALITY,185,1,0
+MiniMax M3,QuALITY,186,1,1
+MiniMax M3,QuALITY,187,0,1
+MiniMax M3,QuALITY,188,1,0
+MiniMax M3,QuALITY,189,1,1
+MiniMax M3,QuALITY,190,1,1
+MiniMax M3,QuALITY,191,1,1
+MiniMax M3,QuALITY,192,1,1
+MiniMax M3,QuALITY,193,1,1
+MiniMax M3,QuALITY,194,1,1
+MiniMax M3,QuALITY,195,1,1
+MiniMax M3,QuALITY,196,1,1
+MiniMax M3,QuALITY,197,0,1
+MiniMax M3,QuALITY,198,1,1
+MiniMax M3,QuALITY,199,1,0
+MiniMax M3,QuALITY,200,1,1
+MiniMax M3,QuALITY,201,1,1
+MiniMax M3,QuALITY,202,1,1
+MiniMax M3,QuALITY,203,1,1
+MiniMax M3,QuALITY,204,1,1
+MiniMax M3,QuALITY,205,1,1
+MiniMax M3,QuALITY,206,0,0
+MiniMax M3,QuALITY,207,1,0
+MiniMax M3,QuALITY,208,1,0
+MiniMax M3,QuALITY,209,1,1
+MiniMax M3,QuALITY,210,1,1
+MiniMax M3,QuALITY,211,1,1
+MiniMax M3,QuALITY,212,0,0
+MiniMax M3,QuALITY,213,1,1
+MiniMax M3,QuALITY,214,1,0
+MiniMax M3,QuALITY,215,1,1
+MiniMax M3,QuALITY,216,1,0
+MiniMax M3,QuALITY,217,1,1
+MiniMax M3,QuALITY,218,0,1
+MiniMax M3,QuALITY,219,1,0
+MiniMax M3,QuALITY,220,1,1
+MiniMax M3,QuALITY,221,1,1
+MiniMax M3,QuALITY,222,1,1
+MiniMax M3,QuALITY,223,1,1
+MiniMax M3,QuALITY,224,1,1
+MiniMax M3,QuALITY,225,1,1
+MiniMax M3,QuALITY,226,1,0
+MiniMax M3,QuALITY,227,1,1
+MiniMax M3,QuALITY,228,1,1
+MiniMax M3,QuALITY,229,1,1
+MiniMax M3,QuALITY,230,1,1
+MiniMax M3,QuALITY,231,1,1
+MiniMax M3,QuALITY,232,1,0
+MiniMax M3,QuALITY,233,1,1
+MiniMax M3,QuALITY,234,1,1
+MiniMax M3,QuALITY,235,1,1
+MiniMax M3,QuALITY,236,1,1
+MiniMax M3,QuALITY,237,1,1
+MiniMax M3,QuALITY,238,1,1
+MiniMax M3,QuALITY,239,1,1
+MiniMax M3,QuALITY,240,0,1
+MiniMax M3,QuALITY,241,1,1
+MiniMax M3,QuALITY,242,0,0
+MiniMax M3,QuALITY,243,1,0
+MiniMax M3,QuALITY,244,0,1
+MiniMax M3,QuALITY,245,0,0
+MiniMax M3,QuALITY,246,1,1
+MiniMax M3,QuALITY,247,1,1
+MiniMax M3,QuALITY,248,0,0
+MiniMax M3,QuALITY,249,1,1
+MiniMax M3,QuALITY,250,1,1
+MiniMax M3,QuALITY,251,1,1
+MiniMax M3,QuALITY,252,1,0
+MiniMax M3,QuALITY,253,1,1
+MiniMax M3,QuALITY,254,1,1
+MiniMax M3,QuALITY,255,1,1
+MiniMax M3,QuALITY,256,1,1
+MiniMax M3,QuALITY,257,1,1
+MiniMax M3,QuALITY,258,1,1
+MiniMax M3,QuALITY,259,1,1
+MiniMax M3,QuALITY,260,1,1
+MiniMax M3,QuALITY,261,1,1
+MiniMax M3,QuALITY,262,1,0
+MiniMax M3,QuALITY,263,0,0
+MiniMax M3,QuALITY,264,1,1
+MiniMax M3,QuALITY,265,1,1
+MiniMax M3,QuALITY,266,1,1
+MiniMax M3,QuALITY,267,1,1
+MiniMax M3,QuALITY,268,0,0
+MiniMax M3,QuALITY,269,0,0
+MiniMax M3,QuALITY,270,1,1
+MiniMax M3,QuALITY,271,1,0
+MiniMax M3,QuALITY,272,1,1
+MiniMax M3,QuALITY,273,1,1
+MiniMax M3,QuALITY,274,1,1
+MiniMax M3,QuALITY,275,1,1
+MiniMax M3,QuALITY,276,1,1
+MiniMax M3,QuALITY,277,1,0
+MiniMax M3,QuALITY,278,1,1
+MiniMax M3,QuALITY,279,0,0
+MiniMax M3,QuALITY,280,1,0
+MiniMax M3,QuALITY,281,1,1
+MiniMax M3,QuALITY,282,1,1
+MiniMax M3,QuALITY,283,1,1
+MiniMax M3,QuALITY,284,0,0
+MiniMax M3,QuALITY,285,1,0
+MiniMax M3,QuALITY,286,0,0
+MiniMax M3,QuALITY,287,0,1
+MiniMax M3,QuALITY,288,1,0
+MiniMax M3,QuALITY,289,1,1
+MiniMax M3,QuALITY,290,0,0
+MiniMax M3,QuALITY,291,1,1
+MiniMax M3,QuALITY,292,1,1
+MiniMax M3,QuALITY,293,0,1
+MiniMax M3,QuALITY,294,1,1
+MiniMax M3,QuALITY,295,1,1
+MiniMax M3,QuALITY,296,0,0
+MiniMax M3,QuALITY,297,1,0
+MiniMax M3,QuALITY,298,1,0
+MiniMax M3,QuALITY,299,1,0
+MiniMax M3,QuALITY,300,1,1
+MiniMax M3,QuALITY,301,0,1
+MiniMax M3,QuALITY,302,1,1
+MiniMax M3,QuALITY,303,1,0
+MiniMax M3,QuALITY,304,0,0
+MiniMax M3,QuALITY,305,1,0
+MiniMax M3,QuALITY,306,1,1
+MiniMax M3,QuALITY,307,0,0
+MiniMax M3,QuALITY,308,1,1
+MiniMax M3,QuALITY,309,1,0
+MiniMax M3,QuALITY,310,1,1
+MiniMax M3,QuALITY,311,0,1
+MiniMax M3,QuALITY,312,0,0
+MiniMax M3,QuALITY,313,0,1
+MiniMax M3,QuALITY,314,1,0
+MiniMax M3,QuALITY,315,0,1
+MiniMax M3,QuALITY,316,0,1
+MiniMax M3,QuALITY,317,1,1
+MiniMax M3,QuALITY,318,0,0
+MiniMax M3,QuALITY,319,1,0
+MiniMax M3,QuALITY,320,1,1
+MiniMax M3,QuALITY,321,1,0
+MiniMax M3,QuALITY,322,1,1
+MiniMax M3,QuALITY,323,1,1
+MiniMax M3,QuALITY,324,0,0
+MiniMax M3,QuALITY,325,0,1
+MiniMax M3,QuALITY,326,1,0
+MiniMax M3,QuALITY,327,1,1
+MiniMax M3,QuALITY,328,1,1
+MiniMax M3,QuALITY,329,1,1
+MiniMax M3,QuALITY,330,1,1
+MiniMax M3,QuALITY,331,1,1
+MiniMax M3,QuALITY,332,1,1
+MiniMax M3,QuALITY,333,0,0
+MiniMax M3,QuALITY,334,1,0
+MiniMax M3,QuALITY,335,1,0
+MiniMax M3,QuALITY,336,1,1
+MiniMax M3,QuALITY,337,1,1
+MiniMax M3,QuALITY,338,1,1
+MiniMax M3,QuALITY,339,1,1
+MiniMax M3,QuALITY,340,1,1
+MiniMax M3,QuALITY,341,1,1
+MiniMax M3,QuALITY,342,1,0
+MiniMax M3,QuALITY,343,1,1
+MiniMax M3,QuALITY,344,1,0
+MiniMax M3,QuALITY,345,0,1
+MiniMax M3,QuALITY,346,1,0
+MiniMax M3,QuALITY,347,1,0
+MiniMax M3,QuALITY,348,1,1
+MiniMax M3,QuALITY,349,1,1
+MiniMax M3,QuALITY,350,1,0
+MiniMax M3,QuALITY,351,1,1
+MiniMax M3,QuALITY,352,1,0
+MiniMax M3,QuALITY,353,1,1
+MiniMax M3,QuALITY,354,1,1
+MiniMax M3,QuALITY,355,1,1
+MiniMax M3,QuALITY,356,1,1
+MiniMax M3,QuALITY,357,1,1
+MiniMax M3,QuALITY,358,1,0
+MiniMax M3,QuALITY,359,1,0
+MiniMax M3,QuALITY,360,1,0
+MiniMax M3,QuALITY,361,0,1
+MiniMax M3,QuALITY,362,0,0
+MiniMax M3,QuALITY,363,1,1
+MiniMax M3,QuALITY,364,0,0
+MiniMax M3,QuALITY,365,1,0
+MiniMax M3,QuALITY,366,1,1
+MiniMax M3,QuALITY,367,1,0
+MiniMax M3,QuALITY,368,0,1
+MiniMax M3,QuALITY,369,0,0
+MiniMax M3,QuALITY,370,1,1
+MiniMax M3,QuALITY,371,0,1
+MiniMax M3,QuALITY,372,1,1
+MiniMax M3,QuALITY,373,1,0
+MiniMax M3,QuALITY,374,0,1
+MiniMax M3,QuALITY,375,0,0
+MiniMax M3,QuALITY,376,0,0
+MiniMax M3,QuALITY,377,1,1
+MiniMax M3,QuALITY,378,1,1
+MiniMax M3,QuALITY,379,1,0
+MiniMax M3,QuALITY,380,0,0
+MiniMax M3,QuALITY,381,1,0
+MiniMax M3,QuALITY,382,1,1
+MiniMax M3,QuALITY,383,0,0
+MiniMax M3,QuALITY,384,1,1
+MiniMax M3,QuALITY,385,1,1
+MiniMax M3,QuALITY,386,1,1
+MiniMax M3,QuALITY,387,1,1
+MiniMax M3,QuALITY,388,1,1
+MiniMax M3,QuALITY,389,1,1
+MiniMax M3,QuALITY,390,1,1
+MiniMax M3,QuALITY,391,1,1
+MiniMax M3,QuALITY,392,1,0
+MiniMax M3,QuALITY,393,1,1
+MiniMax M3,QuALITY,394,1,1
+MiniMax M3,QuALITY,395,1,1
+MiniMax M3,QuALITY,396,1,1
+MiniMax M3,QuALITY,397,1,1
+MiniMax M3,QuALITY,398,1,1
+MiniMax M3,QuALITY,399,0,0
+MiniMax M3,QuALITY,400,0,0
+MiniMax M3,QuALITY,401,1,1
+MiniMax M3,QuALITY,402,1,1
+MiniMax M3,QuALITY,403,1,0
+MiniMax M3,QuALITY,404,1,1
+MiniMax M3,QuALITY,405,1,1
+MiniMax M3,QuALITY,406,1,1
+MiniMax M3,QuALITY,407,1,0
+MiniMax M3,QuALITY,408,1,1
+MiniMax M3,QuALITY,409,0,0
+MiniMax M3,QuALITY,410,1,0
+MiniMax M3,QuALITY,411,1,1
+MiniMax M3,QuALITY,412,1,0
+MiniMax M3,QuALITY,413,1,0
+MiniMax M3,QuALITY,414,1,1
+MiniMax M3,QuALITY,415,1,0
+MiniMax M3,QuALITY,416,1,1
+MiniMax M3,QuALITY,417,1,1
+MiniMax M3,QuALITY,418,1,1
+MiniMax M3,QuALITY,419,1,1
+MiniMax M3,QuALITY,420,1,1
+MiniMax M3,QuALITY,421,0,0
+MiniMax M3,QuALITY,422,1,1
+MiniMax M3,QuALITY,423,1,1
+MiniMax M3,QuALITY,424,1,1
+MiniMax M3,QuALITY,425,1,1
+MiniMax M3,QuALITY,426,1,1
+MiniMax M3,QuALITY,427,1,1
+MiniMax M3,QuALITY,428,1,1
+MiniMax M3,QuALITY,429,1,1
+MiniMax M3,QuALITY,430,1,1
+MiniMax M3,QuALITY,431,0,1
+MiniMax M3,QuALITY,432,1,0
+MiniMax M3,QuALITY,433,1,1
+MiniMax M3,QuALITY,434,0,0
+MiniMax M3,QuALITY,435,1,1
+MiniMax M3,QuALITY,436,1,0
+MiniMax M3,QuALITY,437,0,0
+MiniMax M3,QuALITY,438,1,1
+MiniMax M3,QuALITY,439,1,1
+MiniMax M3,QuALITY,440,1,0
+MiniMax M3,QuALITY,441,0,1
+MiniMax M3,QuALITY,442,1,1
+MiniMax M3,QuALITY,443,1,1
+MiniMax M3,QuALITY,444,1,1
+MiniMax M3,QuALITY,445,1,1
+MiniMax M3,QuALITY,446,1,1
+MiniMax M3,QuALITY,447,1,1
+MiniMax M3,QuALITY,448,1,1
+MiniMax M3,QuALITY,449,1,1
+MiniMax M3,QuALITY,450,1,1
+MiniMax M3,QuALITY,451,0,1
+MiniMax M3,QuALITY,452,1,0
+MiniMax M3,QuALITY,453,1,0
+MiniMax M3,QuALITY,454,0,1
+MiniMax M3,QuALITY,455,1,1
+MiniMax M3,QuALITY,456,1,0
+MiniMax M3,QuALITY,457,0,0
+MiniMax M3,QuALITY,458,1,0
+MiniMax M3,QuALITY,459,1,1
+MiniMax M3,QuALITY,460,1,1
+MiniMax M3,QuALITY,461,1,1
+MiniMax M3,QuALITY,462,1,1
+MiniMax M3,QuALITY,463,1,1
+MiniMax M3,QuALITY,464,1,1
+MiniMax M3,QuALITY,465,0,1
+MiniMax M3,QuALITY,466,1,1
+MiniMax M3,QuALITY,467,0,1
+MiniMax M3,QuALITY,468,1,0
+MiniMax M3,QuALITY,469,0,1
+MiniMax M3,QuALITY,470,1,1
+MiniMax M3,QuALITY,471,1,0
+MiniMax M3,QuALITY,472,0,0
+MiniMax M3,QuALITY,473,1,0
+MiniMax M3,QuALITY,474,0,0
+MiniMax M3,QuALITY,475,1,1
+MiniMax M3,QuALITY,476,1,0
+MiniMax M3,QuALITY,477,0,0
+MiniMax M3,QuALITY,478,1,1
+MiniMax M3,QuALITY,479,1,1
+MiniMax M3,QuALITY,480,1,1
+MiniMax M3,QuALITY,481,1,0
+MiniMax M3,QuALITY,482,1,1
+MiniMax M3,QuALITY,483,0,0
+MiniMax M3,QuALITY,484,1,1
+MiniMax M3,QuALITY,485,1,1
+MiniMax M3,QuALITY,486,1,1
+MiniMax M3,QuALITY,487,1,1
+MiniMax M3,QuALITY,488,1,1
+MiniMax M3,QuALITY,489,1,1
+MiniMax M3,QuALITY,490,1,1
+MiniMax M3,QuALITY,491,1,1
+MiniMax M3,QuALITY,492,1,1
+MiniMax M3,QuALITY,493,1,0
+MiniMax M3,QuALITY,494,1,1
+MiniMax M3,QuALITY,495,1,1
+MiniMax M3,QuALITY,496,1,1
+MiniMax M3,QuALITY,497,1,1
+MiniMax M3,QuALITY,498,0,0
+MiniMax M3,QuALITY,499,1,1
+MiniMax M3,QuALITY,500,1,0
+MiniMax M3,QuALITY,501,1,1
+MiniMax M3,QuALITY,502,1,0
+MiniMax M3,QuALITY,503,1,1
+MiniMax M3,QuALITY,504,1,1
+MiniMax M3,QuALITY,505,1,1
+MiniMax M3,QuALITY,506,1,1
+MiniMax M3,QuALITY,507,1,1
+MiniMax M3,QuALITY,508,1,1
+MiniMax M3,QuALITY,509,1,1
+MiniMax M3,QuALITY,510,1,1
+MiniMax M3,QuALITY,511,1,1
+MiniMax M3,QuALITY,512,1,1
+MiniMax M3,QuALITY,513,1,1
+MiniMax M3,QuALITY,514,1,1
+MiniMax M3,QuALITY,515,1,1
+MiniMax M3,QuALITY,516,1,0
+MiniMax M3,QuALITY,517,1,0
+MiniMax M3,QuALITY,518,1,1
+MiniMax M3,QuALITY,519,1,0
+MiniMax M3,QuALITY,520,0,0
+MiniMax M3,QuALITY,521,0,1
+MiniMax M3,QuALITY,522,1,1
+MiniMax M3,QuALITY,523,1,1
+MiniMax M3,QuALITY,524,0,1
+MiniMax M3,QuALITY,525,1,0
+MiniMax M3,QuALITY,526,0,0
+MiniMax M3,QuALITY,527,1,0
+MiniMax M3,QuALITY,528,1,1
+MiniMax M3,QuALITY,529,1,1
+MiniMax M3,QuALITY,530,0,1
+MiniMax M3,QuALITY,531,1,1
+MiniMax M3,QuALITY,532,1,0
+MiniMax M3,QuALITY,533,0,0
+MiniMax M3,QuALITY,534,1,0
+MiniMax M3,QuALITY,535,1,0
+MiniMax M3,QuALITY,536,1,1
+MiniMax M3,QuALITY,537,1,1
+MiniMax M3,QuALITY,538,1,1
+MiniMax M3,QuALITY,539,1,1
+MiniMax M3,QuALITY,540,0,0
+MiniMax M3,QuALITY,541,1,1
+MiniMax M3,QuALITY,542,1,1
+MiniMax M3,QuALITY,543,1,0
+MiniMax M3,QuALITY,544,0,1
+MiniMax M3,QuALITY,545,1,1
+MiniMax M3,QuALITY,546,1,1
+MiniMax M3,QuALITY,547,1,1
+MiniMax M3,QuALITY,548,1,1
+MiniMax M3,QuALITY,549,1,1
+MiniMax M3,QuALITY,550,1,1
+MiniMax M3,QuALITY,551,0,0
+MiniMax M3,QuALITY,552,1,1
+MiniMax M3,QuALITY,553,1,1
+MiniMax M3,QuALITY,554,1,1
+MiniMax M3,QuALITY,555,1,1
+MiniMax M3,QuALITY,556,0,0
+MiniMax M3,QuALITY,557,1,1
+MiniMax M3,QuALITY,558,1,1
+MiniMax M3,QuALITY,559,1,0
+MiniMax M3,QuALITY,560,1,1
+MiniMax M3,QuALITY,561,1,1
+MiniMax M3,QuALITY,562,1,1
+MiniMax M3,QuALITY,563,1,1
+MiniMax M3,QuALITY,564,0,0
+MiniMax M3,QuALITY,565,1,1
+MiniMax M3,QuALITY,566,1,1
+MiniMax M3,QuALITY,567,1,1
+MiniMax M3,QuALITY,568,1,1
+MiniMax M3,QuALITY,569,1,0
+MiniMax M3,QuALITY,570,1,1
+MiniMax M3,QuALITY,571,1,1
+MiniMax M3,QuALITY,572,1,1
+MiniMax M3,QuALITY,573,0,0
+MiniMax M3,QuALITY,574,1,0
+MiniMax M3,QuALITY,575,1,1
+MiniMax M3,QuALITY,576,1,1
+MiniMax M3,QuALITY,577,1,0
+MiniMax M3,QuALITY,578,1,0
+MiniMax M3,QuALITY,579,1,1
+MiniMax M3,QuALITY,580,1,0
+MiniMax M3,QuALITY,581,1,1
+MiniMax M3,QuALITY,582,1,0
+MiniMax M3,QuALITY,583,1,0
+MiniMax M3,QuALITY,584,1,1
+MiniMax M3,QuALITY,585,1,1
+MiniMax M3,QuALITY,586,0,0
+MiniMax M3,QuALITY,587,1,0
+MiniMax M3,QuALITY,588,1,0
+MiniMax M3,QuALITY,589,1,0
+MiniMax M3,QuALITY,590,1,0
+MiniMax M3,QuALITY,591,1,0
+MiniMax M3,QuALITY,592,1,1
+MiniMax M3,QuALITY,593,1,1
+MiniMax M3,QuALITY,594,0,1
+MiniMax M3,QuALITY,595,1,1
+MiniMax M3,QuALITY,596,1,0
+MiniMax M3,QuALITY,597,0,1
+MiniMax M3,QuALITY,598,1,1
+MiniMax M3,QuALITY,599,1,1
+MiniMax M3,QuALITY,600,1,1
+MiniMax M3,QuALITY,601,1,1
+MiniMax M3,QuALITY,602,1,1
+MiniMax M3,QuALITY,603,1,1
+MiniMax M3,QuALITY,604,1,1
+MiniMax M3,QuALITY,605,1,0
+MiniMax M3,QuALITY,606,0,0
+MiniMax M3,QuALITY,607,0,0
+MiniMax M3,QuALITY,608,0,0
+MiniMax M3,QuALITY,609,0,0
+MiniMax M3,QuALITY,610,1,0
+MiniMax M3,QuALITY,611,0,0
+MiniMax M3,QuALITY,612,1,1
+MiniMax M3,QuALITY,613,1,1
+MiniMax M3,QuALITY,614,1,1
+MiniMax M3,QuALITY,615,1,0
+MiniMax M3,QuALITY,616,1,1
+MiniMax M3,QuALITY,617,1,1
+MiniMax M3,QuALITY,618,1,1
+MiniMax M3,QuALITY,619,0,0
+MiniMax M3,QuALITY,620,0,1
+MiniMax M3,QuALITY,621,0,0
+MiniMax M3,QuALITY,622,0,1
+MiniMax M3,QuALITY,623,1,1
+MiniMax M3,QuALITY,624,1,0
+MiniMax M3,QuALITY,625,1,1
+MiniMax M3,QuALITY,626,1,1
+MiniMax M3,QuALITY,627,1,1
+MiniMax M3,QuALITY,628,1,1
+MiniMax M3,QuALITY,629,0,1
+MiniMax M3,QuALITY,630,1,0
+MiniMax M3,QuALITY,631,1,1
+MiniMax M3,QuALITY,632,1,0
+MiniMax M3,QuALITY,633,1,1
+MiniMax M3,QuALITY,634,0,0
+MiniMax M3,QuALITY,635,1,1
+MiniMax M3,QuALITY,636,0,0
+MiniMax M3,QuALITY,637,1,1
+MiniMax M3,QuALITY,638,1,1
+MiniMax M3,QuALITY,639,1,1
+MiniMax M3,QuALITY,640,1,1
+MiniMax M3,QuALITY,641,1,0
+MiniMax M3,QuALITY,642,1,1
+MiniMax M3,QuALITY,643,1,1
+MiniMax M3,QuALITY,644,1,1
+MiniMax M3,QuALITY,645,1,1
+MiniMax M3,QuALITY,646,0,0
+MiniMax M3,QuALITY,647,1,1
+MiniMax M3,QuALITY,648,1,0
+MiniMax M3,QuALITY,649,1,0
+MiniMax M3,QuALITY,650,1,0
+MiniMax M3,QuALITY,651,1,1
+MiniMax M3,QuALITY,652,1,1
+MiniMax M3,QuALITY,653,0,1
+MiniMax M3,QuALITY,654,0,1
+MiniMax M3,QuALITY,655,1,1
+MiniMax M3,QuALITY,656,0,1
+MiniMax M3,QuALITY,657,0,0
+MiniMax M3,QuALITY,658,0,1
+MiniMax M3,QuALITY,659,1,1
+MiniMax M3,QuALITY,660,1,0
+MiniMax M3,QuALITY,661,0,0
+MiniMax M3,QuALITY,662,1,1
+MiniMax M3,QuALITY,663,1,1
+MiniMax M3,QuALITY,664,1,0
+MiniMax M3,QuALITY,665,1,1
+MiniMax M3,QuALITY,666,1,1
+MiniMax M3,QuALITY,667,1,0
+MiniMax M3,QuALITY,668,0,0
+MiniMax M3,QuALITY,669,0,0
+MiniMax M3,QuALITY,670,1,1
+MiniMax M3,QuALITY,671,1,1
+MiniMax M3,QuALITY,672,1,1
+MiniMax M3,QuALITY,673,1,1
+MiniMax M3,QuALITY,674,1,1
+MiniMax M3,QuALITY,675,1,0
+MiniMax M3,QuALITY,676,1,1
+MiniMax M3,QuALITY,677,1,1
+MiniMax M3,QuALITY,678,1,1
+MiniMax M3,QuALITY,679,1,1
+MiniMax M3,QuALITY,680,0,1
+MiniMax M3,QuALITY,681,1,1
+MiniMax M3,QuALITY,682,1,1
+MiniMax M3,QuALITY,683,1,1
+MiniMax M3,QuALITY,684,1,1
+MiniMax M3,QuALITY,685,1,0
+MiniMax M3,QuALITY,686,0,0
+MiniMax M3,QuALITY,687,1,1
+MiniMax M3,QuALITY,688,0,0
+MiniMax M3,QuALITY,689,1,1
+MiniMax M3,QuALITY,690,1,0
+MiniMax M3,QuALITY,691,1,1
+MiniMax M3,QuALITY,692,1,1
+MiniMax M3,QuALITY,693,1,0
+MiniMax M3,QuALITY,694,1,1
+MiniMax M3,QuALITY,695,0,1
+MiniMax M3,QuALITY,696,1,1
+MiniMax M3,QuALITY,697,0,1
+MiniMax M3,QuALITY,698,1,1
+MiniMax M3,QuALITY,699,1,1
+MiniMax M3,QuALITY,700,1,1
+MiniMax M3,QuALITY,701,1,1
+MiniMax M3,QuALITY,702,1,1
+MiniMax M3,QuALITY,703,1,1
+MiniMax M3,QuALITY,704,1,1
+MiniMax M3,QuALITY,705,1,0
+MiniMax M3,QuALITY,706,0,0
+MiniMax M3,QuALITY,707,1,1
+MiniMax M3,QuALITY,708,1,1
+MiniMax M3,QuALITY,709,1,1
+MiniMax M3,QuALITY,710,0,0
+MiniMax M3,QuALITY,711,1,1
+MiniMax M3,QuALITY,712,0,1
+MiniMax M3,QuALITY,713,0,1
+MiniMax M3,QuALITY,714,1,1
+MiniMax M3,QuALITY,715,1,1
+MiniMax M3,QuALITY,716,1,1
+MiniMax M3,QuALITY,717,1,1
+MiniMax M3,QuALITY,718,1,1
+MiniMax M3,QuALITY,719,1,1
+MiniMax M3,QuALITY,720,0,0
+MiniMax M3,QuALITY,721,1,1
+MiniMax M3,QuALITY,722,1,0
+MiniMax M3,QuALITY,723,0,0
+MiniMax M3,QuALITY,724,0,1
+MiniMax M3,QuALITY,725,1,1
+MiniMax M3,QuALITY,726,1,1
+MiniMax M3,QuALITY,727,1,1
+MiniMax M3,QuALITY,728,1,1
+MiniMax M3,QuALITY,729,1,1
+MiniMax M3,QuALITY,730,1,0
+MiniMax M3,QuALITY,731,1,1
+MiniMax M3,QuALITY,732,0,0
+MiniMax M3,QuALITY,733,1,1
+MiniMax M3,QuALITY,734,1,1
+MiniMax M3,QuALITY,735,1,1
+MiniMax M3,QuALITY,736,1,1
+MiniMax M3,QuALITY,737,1,1
+MiniMax M3,QuALITY,738,1,1
+MiniMax M3,QuALITY,739,1,1
+MiniMax M3,QuALITY,740,1,1
+MiniMax M3,QuALITY,741,1,1
+MiniMax M3,QuALITY,742,1,1
+MiniMax M3,QuALITY,743,1,0
+MiniMax M3,QuALITY,744,1,0
+MiniMax M3,QuALITY,745,1,1
+MiniMax M3,QuALITY,746,1,1
+MiniMax M3,QuALITY,747,1,1
+MiniMax M3,QuALITY,748,1,0
+MiniMax M3,QuALITY,749,1,1
+MiniMax M3,QuALITY,750,1,1
+MiniMax M3,QuALITY,751,1,1
+MiniMax M3,QuALITY,752,1,0
+MiniMax M3,QuALITY,753,1,1
+MiniMax M3,QuALITY,754,1,1
+MiniMax M3,QuALITY,755,1,1
+MiniMax M3,QuALITY,756,1,0
+MiniMax M3,QuALITY,757,1,0
+MiniMax M3,QuALITY,758,1,0
+MiniMax M3,QuALITY,759,1,1
+MiniMax M3,QuALITY,760,1,0
+MiniMax M3,QuALITY,761,1,1
+MiniMax M3,QuALITY,762,0,1
+MiniMax M3,QuALITY,763,1,1
+MiniMax M3,QuALITY,764,0,0
+MiniMax M3,QuALITY,765,1,1
+MiniMax M3,QuALITY,766,1,1
+MiniMax M3,QuALITY,767,1,1
+MiniMax M3,QuALITY,768,1,1
+MiniMax M3,QuALITY,769,1,1
+MiniMax M3,QuALITY,770,1,1
+MiniMax M3,QuALITY,771,1,1
+MiniMax M3,QuALITY,772,1,1
+MiniMax M3,QuALITY,773,0,0
+MiniMax M3,QuALITY,774,1,0
+MiniMax M3,QuALITY,775,0,0
+MiniMax M3,QuALITY,776,0,1
+MiniMax M3,QuALITY,777,1,1
+MiniMax M3,QuALITY,778,1,1
+MiniMax M3,QuALITY,779,1,1
+MiniMax M3,QuALITY,780,1,1
+MiniMax M3,QuALITY,781,1,1
+MiniMax M3,QuALITY,782,1,1
+MiniMax M3,QuALITY,783,0,0
+MiniMax M3,QuALITY,784,0,1
+MiniMax M3,QuALITY,785,0,1
+MiniMax M3,QuALITY,786,1,1
+MiniMax M3,QuALITY,787,1,1
+MiniMax M3,QuALITY,788,1,1
+MiniMax M3,QuALITY,789,1,1
+MiniMax M3,QuALITY,790,1,1
+MiniMax M3,QuALITY,791,0,0
+MiniMax M3,QuALITY,792,1,0
+MiniMax M3,QuALITY,793,0,0
+MiniMax M3,QuALITY,794,1,1
+MiniMax M3,QuALITY,795,1,1
+MiniMax M3,QuALITY,796,1,1
+MiniMax M3,QuALITY,797,1,1
+MiniMax M3,QuALITY,798,1,0
+MiniMax M3,QuALITY,799,1,1
+MiniMax M3,QuALITY,800,1,1
+MiniMax M3,QuALITY,801,1,1
+MiniMax M3,QuALITY,802,0,0
+MiniMax M3,QuALITY,803,1,1
+MiniMax M3,QuALITY,804,0,0
+MiniMax M3,QuALITY,805,1,1
+MiniMax M3,QuALITY,806,1,1
+MiniMax M3,QuALITY,807,1,1
+MiniMax M3,QuALITY,808,1,1
+MiniMax M3,QuALITY,809,1,1
+MiniMax M3,QuALITY,810,1,0
+MiniMax M3,QuALITY,811,1,1
+MiniMax M3,QuALITY,812,1,1
+MiniMax M3,QuALITY,813,1,1
+MiniMax M3,QuALITY,814,1,0
+MiniMax M3,QuALITY,815,1,0
+MiniMax M3,QuALITY,816,0,0
+MiniMax M3,QuALITY,817,1,0
+MiniMax M3,QuALITY,818,0,0
+MiniMax M3,QuALITY,819,1,1
+MiniMax M3,QuALITY,820,1,1
+MiniMax M3,QuALITY,821,1,1
+MiniMax M3,QuALITY,822,0,0
+MiniMax M3,QuALITY,823,1,0
+MiniMax M3,QuALITY,824,1,1
+MiniMax M3,QuALITY,825,0,0
+MiniMax M3,QuALITY,826,1,0
+MiniMax M3,QuALITY,827,0,0
+MiniMax M3,QuALITY,828,1,1
+MiniMax M3,QuALITY,829,1,1
+MiniMax M3,QuALITY,830,1,1
+MiniMax M3,QuALITY,831,1,0
+MiniMax M3,QuALITY,832,1,1
+MiniMax M3,QuALITY,833,1,1
+MiniMax M3,QuALITY,834,1,1
+MiniMax M3,QuALITY,835,1,1
+MiniMax M3,QuALITY,836,1,1
+MiniMax M3,QuALITY,837,1,1
+MiniMax M3,QuALITY,838,1,1
+MiniMax M3,QuALITY,839,1,0
+MiniMax M3,QuALITY,840,1,1
+MiniMax M3,QuALITY,841,0,0
+MiniMax M3,QuALITY,842,1,1
+MiniMax M3,QuALITY,843,1,1
+MiniMax M3,QuALITY,844,1,1
+MiniMax M3,QuALITY,845,1,1
+MiniMax M3,QuALITY,846,1,0
+MiniMax M3,QuALITY,847,1,1
+MiniMax M3,QuALITY,848,0,1
+MiniMax M3,QuALITY,849,1,0
+MiniMax M3,QuALITY,850,1,0
+MiniMax M3,QuALITY,851,1,0
+MiniMax M3,QuALITY,852,1,1
+MiniMax M3,QuALITY,853,1,1
+MiniMax M3,QuALITY,854,1,1
+MiniMax M3,QuALITY,855,1,1
+MiniMax M3,QuALITY,856,0,1
+MiniMax M3,QuALITY,857,0,0
+MiniMax M3,QuALITY,858,1,1
+MiniMax M3,QuALITY,859,1,1
+MiniMax M3,QuALITY,860,1,1
+MiniMax M3,QuALITY,861,1,1
+MiniMax M3,QuALITY,862,0,0
+MiniMax M3,QuALITY,863,0,0
+MiniMax M3,QuALITY,864,1,1
+MiniMax M3,QuALITY,865,1,1
+MiniMax M3,QuALITY,866,1,0
+MiniMax M3,QuALITY,867,1,1
+MiniMax M3,QuALITY,868,1,1
+MiniMax M3,QuALITY,869,1,1
+MiniMax M3,QuALITY,870,0,1
+MiniMax M3,QuALITY,871,1,0
+MiniMax M3,QuALITY,872,1,1
+MiniMax M3,QuALITY,873,1,1
+MiniMax M3,QuALITY,874,1,0
+MiniMax M3,QuALITY,875,1,1
+MiniMax M3,QuALITY,876,0,0
+MiniMax M3,QuALITY,877,1,1
+MiniMax M3,QuALITY,878,1,0
+MiniMax M3,QuALITY,879,1,1
+MiniMax M3,QuALITY,880,0,0
+MiniMax M3,QuALITY,881,0,0
+MiniMax M3,QuALITY,882,1,1
+MiniMax M3,QuALITY,883,0,0
+MiniMax M3,QuALITY,884,0,0
+MiniMax M3,QuALITY,885,1,1
+MiniMax M3,QuALITY,886,1,1
+MiniMax M3,QuALITY,887,1,1
+MiniMax M3,QuALITY,888,1,1
+MiniMax M3,QuALITY,889,1,1
+MiniMax M3,QuALITY,890,1,0
+MiniMax M3,QuALITY,891,0,0
+MiniMax M3,QuALITY,892,1,1
+MiniMax M3,QuALITY,893,1,1
+MiniMax M3,QuALITY,894,1,1
+MiniMax M3,QuALITY,895,1,1
+MiniMax M3,QuALITY,896,0,0
+MiniMax M3,QuALITY,897,1,1
+MiniMax M3,QuALITY,898,1,0
+MiniMax M3,QuALITY,899,1,1
+MiniMax M3,QuALITY,900,1,1
+MiniMax M3,QuALITY,901,1,1
+MiniMax M3,QuALITY,902,1,0
+MiniMax M3,QuALITY,903,0,0
+MiniMax M3,QuALITY,904,1,1
+MiniMax M3,QuALITY,905,1,0
+MiniMax M3,QuALITY,906,1,1
+MiniMax M3,QuALITY,907,1,1
+MiniMax M3,QuALITY,908,1,1
+MiniMax M3,QuALITY,909,1,1
+MiniMax M3,QuALITY,910,1,1
+MiniMax M3,QuALITY,911,1,1
+MiniMax M3,QuALITY,912,1,0
+MiniMax M3,QuALITY,913,1,1
+MiniMax M3,QuALITY,914,1,1
+MiniMax M3,QuALITY,915,1,1
+MiniMax M3,QuALITY,916,1,0
+MiniMax M3,QuALITY,917,1,1
+MiniMax M3,QuALITY,918,1,1
+MiniMax M3,QuALITY,919,0,1
+MiniMax M3,QuALITY,920,1,1
+MiniMax M3,QuALITY,921,0,0
+MiniMax M3,QuALITY,922,1,1
+MiniMax M3,QuALITY,923,1,0
+MiniMax M3,QuALITY,924,0,0
+MiniMax M3,QuALITY,925,1,0
+MiniMax M3,QuALITY,926,1,1
+MiniMax M3,QuALITY,927,1,0
+MiniMax M3,QuALITY,928,1,0
+MiniMax M3,QuALITY,929,1,1
+MiniMax M3,QuALITY,930,1,1
+MiniMax M3,QuALITY,931,1,0
+MiniMax M3,QuALITY,932,1,1
+MiniMax M3,QuALITY,933,1,1
+MiniMax M3,QuALITY,934,1,1
+MiniMax M3,QuALITY,935,1,1
+MiniMax M3,QuALITY,936,1,0
+MiniMax M3,QuALITY,937,1,1
+MiniMax M3,QuALITY,938,1,1
+MiniMax M3,QuALITY,939,1,1
+MiniMax M3,QuALITY,940,1,1
+MiniMax M3,QuALITY,941,0,0
+MiniMax M3,QuALITY,942,1,1
+MiniMax M3,QuALITY,943,1,0
+MiniMax M3,QuALITY,944,1,1
+MiniMax M3,QuALITY,945,1,0
+MiniMax M3,QuALITY,946,1,1
+MiniMax M3,QuALITY,947,1,1
+MiniMax M3,QuALITY,948,0,0
+MiniMax M3,QuALITY,949,0,0
+MiniMax M3,QuALITY,950,0,0
+MiniMax M3,QuALITY,951,1,1
+MiniMax M3,QuALITY,952,1,1
+MiniMax M3,QuALITY,953,1,1
+MiniMax M3,QuALITY,954,0,1
+MiniMax M3,QuALITY,955,1,1
+MiniMax M3,QuALITY,956,1,1
+MiniMax M3,QuALITY,957,1,1
+MiniMax M3,QuALITY,958,1,0
+MiniMax M3,QuALITY,959,1,1
+MiniMax M3,QuALITY,960,1,1
+MiniMax M3,QuALITY,961,1,1
+MiniMax M3,QuALITY,962,0,0
+MiniMax M3,QuALITY,963,1,1
+MiniMax M3,QuALITY,964,1,1
+MiniMax M3,QuALITY,965,1,1
+MiniMax M3,QuALITY,966,1,1
+MiniMax M3,QuALITY,967,1,1
+MiniMax M3,QuALITY,968,1,0
+MiniMax M3,QuALITY,969,1,0
+MiniMax M3,QuALITY,970,1,0
+MiniMax M3,QuALITY,971,1,1
+MiniMax M3,QuALITY,972,1,1
+MiniMax M3,QuALITY,973,0,1
+MiniMax M3,QuALITY,974,1,1
+MiniMax M3,QuALITY,975,0,1
+MiniMax M3,QuALITY,976,1,1
+MiniMax M3,QuALITY,977,1,1
+MiniMax M3,QuALITY,978,0,1
+MiniMax M3,QuALITY,979,1,1
+MiniMax M3,QuALITY,980,1,1
+MiniMax M3,QuALITY,981,1,1
+MiniMax M3,QuALITY,982,1,1
+MiniMax M3,QuALITY,983,0,1
+MiniMax M3,QuALITY,984,1,1
+MiniMax M3,QuALITY,985,1,0
+MiniMax M3,QuALITY,986,1,1
+MiniMax M3,QuALITY,987,1,1
+MiniMax M3,QuALITY,988,1,0
+MiniMax M3,QuALITY,989,0,0
+MiniMax M3,QuALITY,990,1,1
+MiniMax M3,QuALITY,991,1,1
+MiniMax M3,QuALITY,992,0,0
+MiniMax M3,QuALITY,993,1,1
+MiniMax M3,QuALITY,994,1,1
+MiniMax M3,QuALITY,995,1,1
+MiniMax M3,QuALITY,996,1,0
+MiniMax M3,QuALITY,997,1,1
+MiniMax M3,QuALITY,998,1,1
+MiniMax M3,QuALITY,999,1,1
+MiniMax M3,QuALITY,1000,1,1
+MiniMax M3,SynContextQA,1,1,1
+MiniMax M3,SynContextQA,2,1,1
+MiniMax M3,SynContextQA,3,1,1
+MiniMax M3,SynContextQA,4,1,1
+MiniMax M3,SynContextQA,5,1,1
+MiniMax M3,SynContextQA,6,1,1
+MiniMax M3,SynContextQA,7,1,1
+MiniMax M3,SynContextQA,8,1,0
+MiniMax M3,SynContextQA,9,1,1
+MiniMax M3,SynContextQA,10,1,1
+MiniMax M3,SynContextQA,11,1,1
+MiniMax M3,SynContextQA,12,1,1
+MiniMax M3,SynContextQA,13,1,1
+MiniMax M3,SynContextQA,14,1,1
+MiniMax M3,SynContextQA,15,1,1
+MiniMax M3,SynContextQA,16,1,1
+MiniMax M3,SynContextQA,17,1,1
+MiniMax M3,SynContextQA,18,1,0
+MiniMax M3,SynContextQA,19,1,1
+MiniMax M3,SynContextQA,20,1,1
+MiniMax M3,SynContextQA,21,1,1
+MiniMax M3,SynContextQA,22,1,1
+MiniMax M3,SynContextQA,23,1,1
+MiniMax M3,SynContextQA,24,1,1
+MiniMax M3,SynContextQA,25,1,1
+MiniMax M3,SynContextQA,26,1,1
+MiniMax M3,SynContextQA,27,1,1
+MiniMax M3,SynContextQA,28,1,1
+MiniMax M3,SynContextQA,29,1,1
+MiniMax M3,SynContextQA,30,1,1
+MiniMax M3,SynContextQA,31,1,1
+MiniMax M3,SynContextQA,32,1,1
+MiniMax M3,SynContextQA,33,1,1
+MiniMax M3,SynContextQA,34,1,1
+MiniMax M3,SynContextQA,35,1,0
+MiniMax M3,SynContextQA,36,1,0
+MiniMax M3,SynContextQA,37,1,1
+MiniMax M3,SynContextQA,38,1,1
+MiniMax M3,SynContextQA,39,1,1
+MiniMax M3,SynContextQA,40,1,1
+MiniMax M3,SynContextQA,41,1,1
+MiniMax M3,SynContextQA,42,1,1
+MiniMax M3,SynContextQA,43,1,1
+MiniMax M3,SynContextQA,44,1,1
+MiniMax M3,SynContextQA,45,1,1
+MiniMax M3,SynContextQA,46,1,1
+MiniMax M3,SynContextQA,47,1,1
+MiniMax M3,SynContextQA,48,1,1
+MiniMax M3,SynContextQA,49,1,1
+MiniMax M3,SynContextQA,50,1,1
+MiniMax M3,SynContextQA,51,1,1
+MiniMax M3,SynContextQA,52,1,1
+MiniMax M3,SynContextQA,53,1,1
+MiniMax M3,SynContextQA,54,0,0
+MiniMax M3,SynContextQA,55,1,1
+MiniMax M3,SynContextQA,56,1,1
+MiniMax M3,SynContextQA,57,1,1
+MiniMax M3,SynContextQA,58,1,1
+MiniMax M3,SynContextQA,59,1,1
+MiniMax M3,SynContextQA,60,1,1
+MiniMax M3,SynContextQA,61,1,1
+MiniMax M3,SynContextQA,62,1,1
+MiniMax M3,SynContextQA,63,1,1
+MiniMax M3,SynContextQA,64,1,1
+MiniMax M3,SynContextQA,65,1,1
+MiniMax M3,SynContextQA,66,1,1
+MiniMax M3,SynContextQA,67,1,1
+MiniMax M3,SynContextQA,68,1,1
+MiniMax M3,SynContextQA,69,1,1
+MiniMax M3,SynContextQA,70,1,1
+MiniMax M3,SynContextQA,71,1,1
+MiniMax M3,SynContextQA,72,1,1
+MiniMax M3,SynContextQA,73,1,1
+MiniMax M3,SynContextQA,74,1,1
+MiniMax M3,SynContextQA,75,1,1
+MiniMax M3,SynContextQA,76,1,1
+MiniMax M3,SynContextQA,77,1,1
+MiniMax M3,SynContextQA,78,1,1
+MiniMax M3,SynContextQA,79,1,1
+MiniMax M3,SynContextQA,80,1,0
+MiniMax M3,SynContextQA,81,1,1
+MiniMax M3,SynContextQA,82,1,1
+MiniMax M3,SynContextQA,83,1,0
+MiniMax M3,SynContextQA,84,1,1
+MiniMax M3,SynContextQA,85,1,1
+MiniMax M3,SynContextQA,86,0,1
+MiniMax M3,SynContextQA,87,1,1
+MiniMax M3,SynContextQA,88,1,1
+MiniMax M3,SynContextQA,89,0,0
+MiniMax M3,SynContextQA,90,1,1
+MiniMax M3,SynContextQA,91,1,1
+MiniMax M3,SynContextQA,92,1,1
+MiniMax M3,SynContextQA,93,1,1
+MiniMax M3,SynContextQA,94,1,1
+MiniMax M3,SynContextQA,95,1,1
+MiniMax M3,SynContextQA,96,1,1
+MiniMax M3,SynContextQA,97,1,1
+MiniMax M3,SynContextQA,98,1,1
+MiniMax M3,SynContextQA,99,1,0
+MiniMax M3,SynContextQA,100,1,1
+MiniMax M3,SynContextQA,101,1,1
+MiniMax M3,SynContextQA,102,1,1
+MiniMax M3,SynContextQA,103,1,1
+MiniMax M3,SynContextQA,104,1,1
+MiniMax M3,SynContextQA,105,1,1
+MiniMax M3,SynContextQA,106,1,1
+MiniMax M3,SynContextQA,107,1,1
+MiniMax M3,SynContextQA,108,1,1
+MiniMax M3,SynContextQA,109,1,1
+MiniMax M3,SynContextQA,110,1,1
+MiniMax M3,SynContextQA,111,1,1
+MiniMax M3,SynContextQA,112,1,1
+MiniMax M3,SynContextQA,113,1,1
+MiniMax M3,SynContextQA,114,1,1
+MiniMax M3,SynContextQA,115,1,1
+MiniMax M3,SynContextQA,116,1,1
+MiniMax M3,SynContextQA,117,1,1
+MiniMax M3,SynContextQA,118,1,1
+MiniMax M3,SynContextQA,119,1,1
+MiniMax M3,SynContextQA,120,1,1
+MiniMax M3,SynContextQA,121,1,1
+MiniMax M3,SynContextQA,122,1,1
+MiniMax M3,SynContextQA,123,1,1
+MiniMax M3,SynContextQA,124,1,1
+MiniMax M3,SynContextQA,125,1,1
+MiniMax M3,SynContextQA,126,1,1
+MiniMax M3,SynContextQA,127,1,0
+MiniMax M3,SynContextQA,128,1,1
+MiniMax M3,SynContextQA,129,1,0
+MiniMax M3,SynContextQA,130,1,1
+MiniMax M3,SynContextQA,131,1,1
+MiniMax M3,SynContextQA,132,1,0
+MiniMax M3,SynContextQA,133,1,1
+MiniMax M3,SynContextQA,134,1,1
+MiniMax M3,SynContextQA,135,1,1
+MiniMax M3,SynContextQA,136,1,1
+MiniMax M3,SynContextQA,137,1,1
+MiniMax M3,SynContextQA,138,1,1
+MiniMax M3,SynContextQA,139,1,1
+MiniMax M3,SynContextQA,140,1,1
+MiniMax M3,SynContextQA,141,1,1
+MiniMax M3,SynContextQA,142,1,1
+MiniMax M3,SynContextQA,143,1,1
+MiniMax M3,SynContextQA,144,1,1
+MiniMax M3,SynContextQA,145,1,1
+MiniMax M3,SynContextQA,146,1,1
+MiniMax M3,SynContextQA,147,1,1
+MiniMax M3,SynContextQA,148,1,1
+MiniMax M3,SynContextQA,149,1,1
+MiniMax M3,SynContextQA,150,1,1
+MiniMax M3,SynContextQA,151,1,1
+MiniMax M3,SynContextQA,152,1,1
+MiniMax M3,SynContextQA,153,1,1
+MiniMax M3,SynContextQA,154,1,1
+MiniMax M3,SynContextQA,155,1,1
+MiniMax M3,SynContextQA,156,1,1
+MiniMax M3,SynContextQA,157,1,1
+MiniMax M3,SynContextQA,158,1,1
+MiniMax M3,SynContextQA,159,1,1
+MiniMax M3,SynContextQA,160,1,1
+MiniMax M3,SynContextQA,161,1,1
+MiniMax M3,SynContextQA,162,1,1
+MiniMax M3,SynContextQA,163,1,1
+MiniMax M3,SynContextQA,164,1,1
+MiniMax M3,SynContextQA,165,1,1
+MiniMax M3,SynContextQA,166,1,1
+MiniMax M3,SynContextQA,167,1,1
+MiniMax M3,SynContextQA,168,1,1
+MiniMax M3,SynContextQA,169,1,1
+MiniMax M3,SynContextQA,170,1,1
+MiniMax M3,SynContextQA,171,1,1
+MiniMax M3,SynContextQA,172,1,1
+MiniMax M3,SynContextQA,173,1,1
+MiniMax M3,SynContextQA,174,1,1
+MiniMax M3,SynContextQA,175,1,1
+MiniMax M3,SynContextQA,176,1,1
+MiniMax M3,SynContextQA,177,1,1
+MiniMax M3,SynContextQA,178,1,1
+MiniMax M3,SynContextQA,179,1,1
+MiniMax M3,SynContextQA,180,1,1
+MiniMax M3,SynContextQA,181,1,1
+MiniMax M3,SynContextQA,182,1,1
+MiniMax M3,SynContextQA,183,1,1
+MiniMax M3,SynContextQA,184,1,1
+MiniMax M3,SynContextQA,185,1,1
+MiniMax M3,SynContextQA,186,1,1
+MiniMax M3,SynContextQA,187,1,1
+MiniMax M3,SynContextQA,188,1,1
+MiniMax M3,SynContextQA,189,0,0
+MiniMax M3,SynContextQA,190,1,1
+MiniMax M3,SynContextQA,191,1,1
+MiniMax M3,SynContextQA,192,1,1
+MiniMax M3,SynContextQA,193,1,1
+MiniMax M3,SynContextQA,194,1,1
+MiniMax M3,SynContextQA,195,1,1
+MiniMax M3,SynContextQA,196,1,1
+MiniMax M3,SynContextQA,197,1,1
+MiniMax M3,SynContextQA,198,1,1
+MiniMax M3,SynContextQA,199,1,1
+MiniMax M3,SynContextQA,200,1,1
+Qwen3.8-Flash,LongBench v2,1,0,0
+Qwen3.8-Flash,LongBench v2,3,0,0
+Qwen3.8-Flash,LongBench v2,4,0,1
+Qwen3.8-Flash,LongBench v2,5,1,1
+Qwen3.8-Flash,LongBench v2,8,0,0
+Qwen3.8-Flash,LongBench v2,9,1,1
+Qwen3.8-Flash,LongBench v2,16,1,0
+Qwen3.8-Flash,LongBench v2,18,1,1
+Qwen3.8-Flash,LongBench v2,21,1,1
+Qwen3.8-Flash,LongBench v2,22,1,1
+Qwen3.8-Flash,LongBench v2,25,0,0
+Qwen3.8-Flash,LongBench v2,26,1,1
+Qwen3.8-Flash,LongBench v2,31,1,0
+Qwen3.8-Flash,LongBench v2,32,0,0
+Qwen3.8-Flash,LongBench v2,34,1,1
+Qwen3.8-Flash,LongBench v2,35,0,1
+Qwen3.8-Flash,LongBench v2,37,1,0
+Qwen3.8-Flash,LongBench v2,39,0,0
+Qwen3.8-Flash,LongBench v2,40,1,0
+Qwen3.8-Flash,LongBench v2,41,1,0
+Qwen3.8-Flash,LongBench v2,43,1,0
+Qwen3.8-Flash,LongBench v2,46,1,1
+Qwen3.8-Flash,LongBench v2,47,1,1
+Qwen3.8-Flash,LongBench v2,56,1,1
+Qwen3.8-Flash,LongBench v2,58,0,1
+Qwen3.8-Flash,LongBench v2,60,1,0
+Qwen3.8-Flash,LongBench v2,61,1,1
+Qwen3.8-Flash,LongBench v2,62,0,0
+Qwen3.8-Flash,LongBench v2,63,1,1
+Qwen3.8-Flash,LongBench v2,65,0,0
+Qwen3.8-Flash,LongBench v2,67,1,1
+Qwen3.8-Flash,LongBench v2,68,0,0
+Qwen3.8-Flash,LongBench v2,71,0,0
+Qwen3.8-Flash,LongBench v2,74,1,0
+Qwen3.8-Flash,LongBench v2,76,0,0
+Qwen3.8-Flash,LongBench v2,78,0,0
+Qwen3.8-Flash,LongBench v2,79,0,0
+Qwen3.8-Flash,LongBench v2,80,0,0
+Qwen3.8-Flash,LongBench v2,84,0,1
+Qwen3.8-Flash,LongBench v2,86,1,1
+Qwen3.8-Flash,LongBench v2,89,0,0
+Qwen3.8-Flash,LongBench v2,93,1,1
+Qwen3.8-Flash,LongBench v2,94,0,0
+Qwen3.8-Flash,LongBench v2,96,0,0
+Qwen3.8-Flash,LongBench v2,97,1,0
+Qwen3.8-Flash,LongBench v2,98,1,1
+Qwen3.8-Flash,LongBench v2,99,0,0
+Qwen3.8-Flash,QuALITY,1,1,1
+Qwen3.8-Flash,QuALITY,2,1,0
+Qwen3.8-Flash,QuALITY,3,1,1
+Qwen3.8-Flash,QuALITY,4,1,1
+Qwen3.8-Flash,QuALITY,5,1,1
+Qwen3.8-Flash,QuALITY,6,1,1
+Qwen3.8-Flash,QuALITY,7,1,0
+Qwen3.8-Flash,QuALITY,8,1,1
+Qwen3.8-Flash,QuALITY,9,1,1
+Qwen3.8-Flash,QuALITY,10,0,0
+Qwen3.8-Flash,QuALITY,11,1,1
+Qwen3.8-Flash,QuALITY,12,1,1
+Qwen3.8-Flash,QuALITY,13,1,1
+Qwen3.8-Flash,QuALITY,14,1,1
+Qwen3.8-Flash,QuALITY,15,1,1
+Qwen3.8-Flash,QuALITY,16,1,1
+Qwen3.8-Flash,QuALITY,17,1,1
+Qwen3.8-Flash,QuALITY,18,1,1
+Qwen3.8-Flash,QuALITY,19,1,0
+Qwen3.8-Flash,QuALITY,20,1,0
+Qwen3.8-Flash,QuALITY,21,0,0
+Qwen3.8-Flash,QuALITY,22,1,1
+Qwen3.8-Flash,QuALITY,23,1,0
+Qwen3.8-Flash,QuALITY,24,1,0
+Qwen3.8-Flash,QuALITY,25,1,1
+Qwen3.8-Flash,QuALITY,26,1,1
+Qwen3.8-Flash,QuALITY,27,0,0
+Qwen3.8-Flash,QuALITY,28,1,1
+Qwen3.8-Flash,QuALITY,29,0,1
+Qwen3.8-Flash,QuALITY,30,1,1
+Qwen3.8-Flash,QuALITY,31,1,0
+Qwen3.8-Flash,QuALITY,32,1,1
+Qwen3.8-Flash,QuALITY,33,1,1
+Qwen3.8-Flash,QuALITY,34,1,0
+Qwen3.8-Flash,QuALITY,35,1,1
+Qwen3.8-Flash,QuALITY,36,1,1
+Qwen3.8-Flash,QuALITY,37,1,1
+Qwen3.8-Flash,QuALITY,38,1,1
+Qwen3.8-Flash,QuALITY,39,0,0
+Qwen3.8-Flash,QuALITY,40,1,1
+Qwen3.8-Flash,QuALITY,41,1,1
+Qwen3.8-Flash,QuALITY,42,1,1
+Qwen3.8-Flash,QuALITY,43,1,0
+Qwen3.8-Flash,QuALITY,44,1,1
+Qwen3.8-Flash,QuALITY,45,1,1
+Qwen3.8-Flash,QuALITY,46,1,1
+Qwen3.8-Flash,QuALITY,47,1,1
+Qwen3.8-Flash,QuALITY,48,1,1
+Qwen3.8-Flash,QuALITY,49,1,1
+Qwen3.8-Flash,QuALITY,50,1,0
+Qwen3.8-Flash,QuALITY,51,1,1
+Qwen3.8-Flash,QuALITY,52,1,1
+Qwen3.8-Flash,QuALITY,53,1,1
+Qwen3.8-Flash,QuALITY,54,1,1
+Qwen3.8-Flash,QuALITY,55,1,1
+Qwen3.8-Flash,QuALITY,56,0,1
+Qwen3.8-Flash,QuALITY,57,1,1
+Qwen3.8-Flash,QuALITY,58,1,1
+Qwen3.8-Flash,QuALITY,59,0,0
+Qwen3.8-Flash,QuALITY,60,1,1
+Qwen3.8-Flash,QuALITY,61,1,0
+Qwen3.8-Flash,QuALITY,62,1,0
+Qwen3.8-Flash,QuALITY,63,1,1
+Qwen3.8-Flash,QuALITY,65,1,1
+Qwen3.8-Flash,QuALITY,66,1,1
+Qwen3.8-Flash,QuALITY,67,1,1
+Qwen3.8-Flash,QuALITY,68,1,1
+Qwen3.8-Flash,QuALITY,69,1,1
+Qwen3.8-Flash,QuALITY,70,1,1
+Qwen3.8-Flash,QuALITY,71,1,1
+Qwen3.8-Flash,QuALITY,72,1,1
+Qwen3.8-Flash,QuALITY,73,1,0
+Qwen3.8-Flash,QuALITY,74,1,1
+Qwen3.8-Flash,QuALITY,75,1,1
+Qwen3.8-Flash,QuALITY,76,1,1
+Qwen3.8-Flash,QuALITY,77,1,1
+Qwen3.8-Flash,QuALITY,78,0,0
+Qwen3.8-Flash,QuALITY,79,1,1
+Qwen3.8-Flash,QuALITY,80,1,0
+Qwen3.8-Flash,QuALITY,81,1,1
+Qwen3.8-Flash,QuALITY,82,1,1
+Qwen3.8-Flash,QuALITY,83,1,1
+Qwen3.8-Flash,QuALITY,84,1,1
+Qwen3.8-Flash,QuALITY,85,1,1
+Qwen3.8-Flash,QuALITY,86,1,0
+Qwen3.8-Flash,QuALITY,87,1,1
+Qwen3.8-Flash,QuALITY,88,1,1
+Qwen3.8-Flash,QuALITY,89,1,1
+Qwen3.8-Flash,QuALITY,90,1,1
+Qwen3.8-Flash,QuALITY,91,1,1
+Qwen3.8-Flash,QuALITY,92,1,1
+Qwen3.8-Flash,QuALITY,93,0,1
+Qwen3.8-Flash,QuALITY,94,1,0
+Qwen3.8-Flash,QuALITY,95,0,0
+Qwen3.8-Flash,QuALITY,96,1,1
+Qwen3.8-Flash,QuALITY,97,1,1
+Qwen3.8-Flash,QuALITY,98,1,1
+Qwen3.8-Flash,QuALITY,99,1,1
+Qwen3.8-Flash,QuALITY,100,1,1
+Qwen3.8-Flash,QuALITY,101,1,1
+Qwen3.8-Flash,QuALITY,102,1,1
+Qwen3.8-Flash,QuALITY,103,1,1
+Qwen3.8-Flash,QuALITY,104,1,1
+Qwen3.8-Flash,QuALITY,105,1,1
+Qwen3.8-Flash,QuALITY,106,1,0
+Qwen3.8-Flash,QuALITY,107,1,1
+Qwen3.8-Flash,QuALITY,108,1,1
+Qwen3.8-Flash,QuALITY,109,1,1
+Qwen3.8-Flash,QuALITY,110,0,0
+Qwen3.8-Flash,QuALITY,111,1,1
+Qwen3.8-Flash,QuALITY,112,1,0
+Qwen3.8-Flash,QuALITY,113,1,1
+Qwen3.8-Flash,QuALITY,114,1,1
+Qwen3.8-Flash,QuALITY,115,1,1
+Qwen3.8-Flash,QuALITY,116,1,1
+Qwen3.8-Flash,QuALITY,117,1,0
+Qwen3.8-Flash,QuALITY,118,1,0
+Qwen3.8-Flash,QuALITY,120,1,1
+Qwen3.8-Flash,QuALITY,121,1,1
+Qwen3.8-Flash,QuALITY,122,1,1
+Qwen3.8-Flash,QuALITY,123,1,1
+Qwen3.8-Flash,QuALITY,124,1,1
+Qwen3.8-Flash,QuALITY,125,1,1
+Qwen3.8-Flash,QuALITY,126,1,0
+Qwen3.8-Flash,QuALITY,127,1,1
+Qwen3.8-Flash,QuALITY,128,1,1
+Qwen3.8-Flash,QuALITY,129,1,1
+Qwen3.8-Flash,QuALITY,130,1,1
+Qwen3.8-Flash,QuALITY,131,1,1
+Qwen3.8-Flash,QuALITY,132,1,0
+Qwen3.8-Flash,QuALITY,133,1,0
+Qwen3.8-Flash,QuALITY,134,1,1
+Qwen3.8-Flash,QuALITY,136,1,1
+Qwen3.8-Flash,QuALITY,137,1,1
+Qwen3.8-Flash,QuALITY,138,1,1
+Qwen3.8-Flash,QuALITY,139,1,1
+Qwen3.8-Flash,QuALITY,140,0,0
+Qwen3.8-Flash,QuALITY,141,1,1
+Qwen3.8-Flash,QuALITY,142,1,1
+Qwen3.8-Flash,QuALITY,143,1,1
+Qwen3.8-Flash,QuALITY,144,1,1
+Qwen3.8-Flash,QuALITY,145,1,0
+Qwen3.8-Flash,QuALITY,146,1,1
+Qwen3.8-Flash,QuALITY,147,1,1
+Qwen3.8-Flash,QuALITY,148,1,0
+Qwen3.8-Flash,QuALITY,149,1,1
+Qwen3.8-Flash,QuALITY,150,1,0
+Qwen3.8-Flash,QuALITY,151,1,1
+Qwen3.8-Flash,QuALITY,152,1,0
+Qwen3.8-Flash,QuALITY,153,1,1
+Qwen3.8-Flash,QuALITY,154,0,1
+Qwen3.8-Flash,QuALITY,155,1,1
+Qwen3.8-Flash,QuALITY,156,1,0
+Qwen3.8-Flash,QuALITY,157,1,1
+Qwen3.8-Flash,QuALITY,158,1,1
+Qwen3.8-Flash,QuALITY,159,1,1
+Qwen3.8-Flash,QuALITY,160,1,1
+Qwen3.8-Flash,QuALITY,161,1,1
+Qwen3.8-Flash,QuALITY,162,1,1
+Qwen3.8-Flash,QuALITY,163,1,1
+Qwen3.8-Flash,QuALITY,164,1,1
+Qwen3.8-Flash,QuALITY,165,1,1
+Qwen3.8-Flash,QuALITY,166,1,1
+Qwen3.8-Flash,QuALITY,167,0,0
+Qwen3.8-Flash,QuALITY,168,1,1
+Qwen3.8-Flash,QuALITY,169,0,1
+Qwen3.8-Flash,QuALITY,170,1,1
+Qwen3.8-Flash,QuALITY,171,1,1
+Qwen3.8-Flash,QuALITY,172,1,1
+Qwen3.8-Flash,QuALITY,173,1,1
+Qwen3.8-Flash,QuALITY,174,1,1
+Qwen3.8-Flash,QuALITY,175,1,1
+Qwen3.8-Flash,QuALITY,176,1,1
+Qwen3.8-Flash,QuALITY,177,1,0
+Qwen3.8-Flash,QuALITY,178,0,0
+Qwen3.8-Flash,QuALITY,179,1,1
+Qwen3.8-Flash,QuALITY,180,1,1
+Qwen3.8-Flash,QuALITY,181,1,1
+Qwen3.8-Flash,QuALITY,182,1,1
+Qwen3.8-Flash,QuALITY,183,1,1
+Qwen3.8-Flash,QuALITY,184,1,1
+Qwen3.8-Flash,QuALITY,185,1,1
+Qwen3.8-Flash,QuALITY,186,1,1
+Qwen3.8-Flash,QuALITY,187,1,1
+Qwen3.8-Flash,QuALITY,188,1,1
+Qwen3.8-Flash,QuALITY,189,1,1
+Qwen3.8-Flash,QuALITY,190,1,1
+Qwen3.8-Flash,QuALITY,191,1,1
+Qwen3.8-Flash,QuALITY,192,1,1
+Qwen3.8-Flash,QuALITY,193,1,1
+Qwen3.8-Flash,QuALITY,194,1,1
+Qwen3.8-Flash,QuALITY,195,1,1
+Qwen3.8-Flash,QuALITY,196,1,1
+Qwen3.8-Flash,QuALITY,198,1,1
+Qwen3.8-Flash,QuALITY,199,1,0
+Qwen3.8-Flash,QuALITY,200,1,1
+Qwen3.8-Flash,QuALITY,201,1,1
+Qwen3.8-Flash,QuALITY,202,1,1
+Qwen3.8-Flash,QuALITY,203,1,1
+Qwen3.8-Flash,QuALITY,204,1,1
+Qwen3.8-Flash,QuALITY,205,1,1
+Qwen3.8-Flash,QuALITY,206,1,0
+Qwen3.8-Flash,QuALITY,207,1,0
+Qwen3.8-Flash,QuALITY,208,1,1
+Qwen3.8-Flash,QuALITY,209,1,1
+Qwen3.8-Flash,QuALITY,210,1,1
+Qwen3.8-Flash,QuALITY,211,1,1
+Qwen3.8-Flash,QuALITY,212,0,0
+Qwen3.8-Flash,QuALITY,213,1,1
+Qwen3.8-Flash,QuALITY,214,1,1
+Qwen3.8-Flash,QuALITY,215,1,1
+Qwen3.8-Flash,QuALITY,216,1,1
+Qwen3.8-Flash,QuALITY,217,1,0
+Qwen3.8-Flash,QuALITY,218,1,1
+Qwen3.8-Flash,QuALITY,219,1,1
+Qwen3.8-Flash,QuALITY,220,1,1
+Qwen3.8-Flash,QuALITY,221,1,1
+Qwen3.8-Flash,QuALITY,222,1,1
+Qwen3.8-Flash,QuALITY,223,1,1
+Qwen3.8-Flash,QuALITY,224,1,1
+Qwen3.8-Flash,QuALITY,225,1,0
+Qwen3.8-Flash,QuALITY,226,1,1
+Qwen3.8-Flash,QuALITY,227,1,1
+Qwen3.8-Flash,QuALITY,228,1,1
+Qwen3.8-Flash,QuALITY,229,1,1
+Qwen3.8-Flash,QuALITY,230,1,1
+Qwen3.8-Flash,QuALITY,231,1,1
+Qwen3.8-Flash,QuALITY,232,1,1
+Qwen3.8-Flash,QuALITY,233,1,1
+Qwen3.8-Flash,QuALITY,234,1,1
+Qwen3.8-Flash,QuALITY,235,1,1
+Qwen3.8-Flash,QuALITY,236,1,0
+Qwen3.8-Flash,QuALITY,237,1,0
+Qwen3.8-Flash,QuALITY,238,1,1
+Qwen3.8-Flash,QuALITY,239,1,1
+Qwen3.8-Flash,QuALITY,240,1,1
+Qwen3.8-Flash,QuALITY,241,1,1
+Qwen3.8-Flash,QuALITY,242,0,1
+Qwen3.8-Flash,QuALITY,243,1,0
+Qwen3.8-Flash,QuALITY,244,0,0
+Qwen3.8-Flash,QuALITY,245,1,1
+Qwen3.8-Flash,QuALITY,246,1,1
+Qwen3.8-Flash,QuALITY,247,1,1
+Qwen3.8-Flash,QuALITY,248,0,0
+Qwen3.8-Flash,QuALITY,249,1,1
+Qwen3.8-Flash,QuALITY,250,1,1
+Qwen3.8-Flash,QuALITY,251,1,1
+Qwen3.8-Flash,QuALITY,252,1,1
+Qwen3.8-Flash,QuALITY,253,1,0
+Qwen3.8-Flash,QuALITY,254,1,1
+Qwen3.8-Flash,QuALITY,255,1,1
+Qwen3.8-Flash,QuALITY,256,1,1
+Qwen3.8-Flash,QuALITY,257,1,1
+Qwen3.8-Flash,QuALITY,258,1,1
+Qwen3.8-Flash,QuALITY,259,1,1
+Qwen3.8-Flash,QuALITY,260,1,1
+Qwen3.8-Flash,QuALITY,261,1,1
+Qwen3.8-Flash,QuALITY,262,1,1
+Qwen3.8-Flash,QuALITY,263,0,0
+Qwen3.8-Flash,QuALITY,264,1,1
+Qwen3.8-Flash,QuALITY,265,1,1
+Qwen3.8-Flash,QuALITY,266,1,1
+Qwen3.8-Flash,QuALITY,267,1,0
+Qwen3.8-Flash,QuALITY,268,1,0
+Qwen3.8-Flash,QuALITY,269,0,0
+Qwen3.8-Flash,QuALITY,270,1,1
+Qwen3.8-Flash,QuALITY,271,1,1
+Qwen3.8-Flash,QuALITY,272,1,0
+Qwen3.8-Flash,QuALITY,273,1,1
+Qwen3.8-Flash,QuALITY,274,1,1
+Qwen3.8-Flash,QuALITY,275,1,1
+Qwen3.8-Flash,QuALITY,276,1,1
+Qwen3.8-Flash,QuALITY,277,1,1
+Qwen3.8-Flash,QuALITY,278,1,1
+Qwen3.8-Flash,QuALITY,279,0,1
+Qwen3.8-Flash,QuALITY,280,1,0
+Qwen3.8-Flash,QuALITY,281,1,0
+Qwen3.8-Flash,QuALITY,282,1,1
+Qwen3.8-Flash,QuALITY,283,1,1
+Qwen3.8-Flash,QuALITY,284,1,0
+Qwen3.8-Flash,QuALITY,285,1,0
+Qwen3.8-Flash,QuALITY,286,0,0
+Qwen3.8-Flash,QuALITY,287,1,1
+Qwen3.8-Flash,QuALITY,288,1,0
+Qwen3.8-Flash,QuALITY,289,1,0
+Qwen3.8-Flash,QuALITY,290,0,1
+Qwen3.8-Flash,QuALITY,291,1,1
+Qwen3.8-Flash,QuALITY,292,1,0
+Qwen3.8-Flash,QuALITY,293,1,1
+Qwen3.8-Flash,QuALITY,294,1,1
+Qwen3.8-Flash,QuALITY,295,1,1
+Qwen3.8-Flash,QuALITY,296,0,0
+Qwen3.8-Flash,QuALITY,297,1,1
+Qwen3.8-Flash,QuALITY,298,0,0
+Qwen3.8-Flash,QuALITY,299,1,1
+Qwen3.8-Flash,QuALITY,300,1,1
+Qwen3.8-Flash,QuALITY,301,1,1
+Qwen3.8-Flash,QuALITY,302,1,1
+Qwen3.8-Flash,QuALITY,303,1,0
+Qwen3.8-Flash,QuALITY,304,0,0
+Qwen3.8-Flash,QuALITY,305,1,1
+Qwen3.8-Flash,QuALITY,306,1,1
+Qwen3.8-Flash,QuALITY,307,1,0
+Qwen3.8-Flash,QuALITY,308,1,1
+Qwen3.8-Flash,QuALITY,309,1,0
+Qwen3.8-Flash,QuALITY,310,1,1
+Qwen3.8-Flash,QuALITY,311,0,0
+Qwen3.8-Flash,QuALITY,312,0,0
+Qwen3.8-Flash,QuALITY,313,1,0
+Qwen3.8-Flash,QuALITY,314,1,0
+Qwen3.8-Flash,QuALITY,315,1,1
+Qwen3.8-Flash,QuALITY,316,1,1
+Qwen3.8-Flash,QuALITY,317,1,1
+Qwen3.8-Flash,QuALITY,318,0,1
+Qwen3.8-Flash,QuALITY,319,1,1
+Qwen3.8-Flash,QuALITY,320,1,1
+Qwen3.8-Flash,QuALITY,321,1,1
+Qwen3.8-Flash,QuALITY,322,1,1
+Qwen3.8-Flash,QuALITY,323,1,1
+Qwen3.8-Flash,QuALITY,324,1,0
+Qwen3.8-Flash,QuALITY,325,1,1
+Qwen3.8-Flash,QuALITY,326,1,1
+Qwen3.8-Flash,QuALITY,327,1,1
+Qwen3.8-Flash,QuALITY,328,1,1
+Qwen3.8-Flash,QuALITY,329,1,1
+Qwen3.8-Flash,QuALITY,330,1,1
+Qwen3.8-Flash,QuALITY,331,1,1
+Qwen3.8-Flash,QuALITY,332,1,1
+Qwen3.8-Flash,QuALITY,333,1,1
+Qwen3.8-Flash,QuALITY,334,0,0
+Qwen3.8-Flash,QuALITY,335,1,0
+Qwen3.8-Flash,QuALITY,336,1,1
+Qwen3.8-Flash,QuALITY,337,1,0
+Qwen3.8-Flash,QuALITY,338,1,1
+Qwen3.8-Flash,QuALITY,339,1,1
+Qwen3.8-Flash,QuALITY,340,1,1
+Qwen3.8-Flash,QuALITY,341,1,1
+Qwen3.8-Flash,QuALITY,342,1,1
+Qwen3.8-Flash,QuALITY,343,1,1
+Qwen3.8-Flash,QuALITY,344,1,1
+Qwen3.8-Flash,QuALITY,345,1,1
+Qwen3.8-Flash,QuALITY,346,1,1
+Qwen3.8-Flash,QuALITY,347,1,1
+Qwen3.8-Flash,QuALITY,348,1,1
+Qwen3.8-Flash,QuALITY,349,1,1
+Qwen3.8-Flash,QuALITY,350,1,1
+Qwen3.8-Flash,QuALITY,351,1,1
+Qwen3.8-Flash,QuALITY,352,1,1
+Qwen3.8-Flash,QuALITY,353,1,1
+Qwen3.8-Flash,QuALITY,354,1,1
+Qwen3.8-Flash,QuALITY,355,1,1
+Qwen3.8-Flash,QuALITY,356,1,1
+Qwen3.8-Flash,QuALITY,357,1,1
+Qwen3.8-Flash,QuALITY,358,0,1
+Qwen3.8-Flash,QuALITY,359,1,1
+Qwen3.8-Flash,QuALITY,360,1,0
+Qwen3.8-Flash,QuALITY,361,1,1
+Qwen3.8-Flash,QuALITY,362,0,0
+Qwen3.8-Flash,QuALITY,363,1,1
+Qwen3.8-Flash,QuALITY,364,0,0
+Qwen3.8-Flash,QuALITY,365,1,1
+Qwen3.8-Flash,QuALITY,366,1,1
+Qwen3.8-Flash,QuALITY,367,1,1
+Qwen3.8-Flash,QuALITY,368,1,1
+Qwen3.8-Flash,QuALITY,369,1,1
+Qwen3.8-Flash,QuALITY,370,1,0
+Qwen3.8-Flash,QuALITY,371,1,1
+Qwen3.8-Flash,QuALITY,372,1,1
+Qwen3.8-Flash,QuALITY,373,1,1
+Qwen3.8-Flash,QuALITY,374,1,1
+Qwen3.8-Flash,QuALITY,375,0,0
+Qwen3.8-Flash,QuALITY,376,0,1
+Qwen3.8-Flash,QuALITY,377,1,1
+Qwen3.8-Flash,QuALITY,378,1,1
+Qwen3.8-Flash,QuALITY,379,0,1
+Qwen3.8-Flash,QuALITY,380,0,0
+Qwen3.8-Flash,QuALITY,381,1,0
+Qwen3.8-Flash,QuALITY,382,1,1
+Qwen3.8-Flash,QuALITY,383,1,0
+Qwen3.8-Flash,QuALITY,384,1,1
+Qwen3.8-Flash,QuALITY,385,1,1
+Qwen3.8-Flash,QuALITY,386,1,1
+Qwen3.8-Flash,QuALITY,387,1,1
+Qwen3.8-Flash,QuALITY,388,1,1
+Qwen3.8-Flash,QuALITY,389,1,1
+Qwen3.8-Flash,QuALITY,390,1,1
+Qwen3.8-Flash,QuALITY,391,1,1
+Qwen3.8-Flash,QuALITY,392,1,0
+Qwen3.8-Flash,QuALITY,393,1,1
+Qwen3.8-Flash,QuALITY,394,1,1
+Qwen3.8-Flash,QuALITY,395,1,1
+Qwen3.8-Flash,QuALITY,396,1,1
+Qwen3.8-Flash,QuALITY,397,1,1
+Qwen3.8-Flash,QuALITY,398,1,1
+Qwen3.8-Flash,QuALITY,399,1,0
+Qwen3.8-Flash,QuALITY,400,1,0
+Qwen3.8-Flash,QuALITY,401,1,1
+Qwen3.8-Flash,QuALITY,402,1,1
+Qwen3.8-Flash,QuALITY,403,1,0
+Qwen3.8-Flash,QuALITY,404,1,1
+Qwen3.8-Flash,QuALITY,405,1,1
+Qwen3.8-Flash,QuALITY,406,1,1
+Qwen3.8-Flash,QuALITY,407,1,1
+Qwen3.8-Flash,QuALITY,408,1,1
+Qwen3.8-Flash,QuALITY,409,0,0
+Qwen3.8-Flash,QuALITY,410,0,1
+Qwen3.8-Flash,QuALITY,411,1,0
+Qwen3.8-Flash,QuALITY,413,1,1
+Qwen3.8-Flash,QuALITY,414,1,1
+Qwen3.8-Flash,QuALITY,415,1,1
+Qwen3.8-Flash,QuALITY,416,1,1
+Qwen3.8-Flash,QuALITY,417,1,1
+Qwen3.8-Flash,QuALITY,418,1,1
+Qwen3.8-Flash,QuALITY,419,1,1
+Qwen3.8-Flash,QuALITY,420,1,0
+Qwen3.8-Flash,QuALITY,421,0,0
+Qwen3.8-Flash,QuALITY,422,1,1
+Qwen3.8-Flash,QuALITY,423,1,1
+Qwen3.8-Flash,QuALITY,424,1,1
+Qwen3.8-Flash,QuALITY,425,1,1
+Qwen3.8-Flash,QuALITY,426,1,1
+Qwen3.8-Flash,QuALITY,427,1,1
+Qwen3.8-Flash,QuALITY,428,1,1
+Qwen3.8-Flash,QuALITY,429,1,1
+Qwen3.8-Flash,QuALITY,430,1,1
+Qwen3.8-Flash,QuALITY,431,1,1
+Qwen3.8-Flash,QuALITY,432,1,1
+Qwen3.8-Flash,QuALITY,433,1,1
+Qwen3.8-Flash,QuALITY,434,1,1
+Qwen3.8-Flash,QuALITY,435,1,1
+Qwen3.8-Flash,QuALITY,436,1,0
+Qwen3.8-Flash,QuALITY,437,1,1
+Qwen3.8-Flash,QuALITY,438,1,0
+Qwen3.8-Flash,QuALITY,439,1,1
+Qwen3.8-Flash,QuALITY,440,1,1
+Qwen3.8-Flash,QuALITY,441,1,1
+Qwen3.8-Flash,QuALITY,442,1,1
+Qwen3.8-Flash,QuALITY,443,1,1
+Qwen3.8-Flash,QuALITY,444,1,1
+Qwen3.8-Flash,QuALITY,445,1,1
+Qwen3.8-Flash,QuALITY,446,1,1
+Qwen3.8-Flash,QuALITY,447,1,0
+Qwen3.8-Flash,QuALITY,448,1,0
+Qwen3.8-Flash,QuALITY,449,1,1
+Qwen3.8-Flash,QuALITY,450,1,1
+Qwen3.8-Flash,QuALITY,451,0,1
+Qwen3.8-Flash,QuALITY,452,1,0
+Qwen3.8-Flash,QuALITY,453,1,1
+Qwen3.8-Flash,QuALITY,454,0,0
+Qwen3.8-Flash,QuALITY,455,1,1
+Qwen3.8-Flash,QuALITY,456,1,1
+Qwen3.8-Flash,QuALITY,457,1,1
+Qwen3.8-Flash,QuALITY,458,0,0
+Qwen3.8-Flash,QuALITY,459,1,1
+Qwen3.8-Flash,QuALITY,460,1,1
+Qwen3.8-Flash,QuALITY,461,1,1
+Qwen3.8-Flash,QuALITY,463,1,1
+Qwen3.8-Flash,QuALITY,464,1,1
+Qwen3.8-Flash,QuALITY,465,0,0
+Qwen3.8-Flash,QuALITY,466,1,1
+Qwen3.8-Flash,QuALITY,467,0,1
+Qwen3.8-Flash,QuALITY,468,1,0
+Qwen3.8-Flash,QuALITY,469,1,1
+Qwen3.8-Flash,QuALITY,470,1,1
+Qwen3.8-Flash,QuALITY,471,1,0
+Qwen3.8-Flash,QuALITY,472,1,0
+Qwen3.8-Flash,QuALITY,473,1,1
+Qwen3.8-Flash,QuALITY,474,1,1
+Qwen3.8-Flash,QuALITY,475,1,1
+Qwen3.8-Flash,QuALITY,476,1,0
+Qwen3.8-Flash,QuALITY,477,1,1
+Qwen3.8-Flash,QuALITY,478,1,1
+Qwen3.8-Flash,QuALITY,479,1,1
+Qwen3.8-Flash,QuALITY,480,1,1
+Qwen3.8-Flash,QuALITY,481,1,1
+Qwen3.8-Flash,QuALITY,482,1,1
+Qwen3.8-Flash,QuALITY,483,0,0
+Qwen3.8-Flash,QuALITY,484,1,1
+Qwen3.8-Flash,QuALITY,485,1,1
+Qwen3.8-Flash,QuALITY,486,1,1
+Qwen3.8-Flash,QuALITY,487,1,1
+Qwen3.8-Flash,QuALITY,488,1,1
+Qwen3.8-Flash,QuALITY,489,1,1
+Qwen3.8-Flash,QuALITY,490,1,1
+Qwen3.8-Flash,QuALITY,491,1,1
+Qwen3.8-Flash,QuALITY,492,1,1
+Qwen3.8-Flash,QuALITY,493,1,0
+Qwen3.8-Flash,QuALITY,494,1,1
+Qwen3.8-Flash,QuALITY,495,1,1
+Qwen3.8-Flash,QuALITY,496,1,0
+Qwen3.8-Flash,QuALITY,497,1,1
+Qwen3.8-Flash,QuALITY,498,1,1
+Qwen3.8-Flash,QuALITY,499,1,1
+Qwen3.8-Flash,QuALITY,500,1,1
+Qwen3.8-Flash,QuALITY,501,1,1
+Qwen3.8-Flash,QuALITY,502,1,1
+Qwen3.8-Flash,QuALITY,503,0,0
+Qwen3.8-Flash,QuALITY,504,1,1
+Qwen3.8-Flash,QuALITY,505,1,1
+Qwen3.8-Flash,QuALITY,506,1,1
+Qwen3.8-Flash,QuALITY,507,1,1
+Qwen3.8-Flash,QuALITY,508,1,1
+Qwen3.8-Flash,QuALITY,509,1,0
+Qwen3.8-Flash,QuALITY,510,1,1
+Qwen3.8-Flash,QuALITY,511,1,0
+Qwen3.8-Flash,QuALITY,512,1,1
+Qwen3.8-Flash,QuALITY,513,1,1
+Qwen3.8-Flash,QuALITY,514,1,1
+Qwen3.8-Flash,QuALITY,515,1,1
+Qwen3.8-Flash,QuALITY,516,0,0
+Qwen3.8-Flash,QuALITY,517,1,1
+Qwen3.8-Flash,QuALITY,518,1,1
+Qwen3.8-Flash,QuALITY,519,0,1
+Qwen3.8-Flash,QuALITY,521,1,0
+Qwen3.8-Flash,QuALITY,522,1,0
+Qwen3.8-Flash,QuALITY,523,1,1
+Qwen3.8-Flash,QuALITY,524,0,1
+Qwen3.8-Flash,QuALITY,525,1,1
+Qwen3.8-Flash,QuALITY,526,1,1
+Qwen3.8-Flash,QuALITY,527,1,1
+Qwen3.8-Flash,QuALITY,528,0,1
+Qwen3.8-Flash,QuALITY,529,1,1
+Qwen3.8-Flash,QuALITY,530,1,1
+Qwen3.8-Flash,QuALITY,531,1,1
+Qwen3.8-Flash,QuALITY,532,1,0
+Qwen3.8-Flash,QuALITY,533,1,1
+Qwen3.8-Flash,QuALITY,534,0,0
+Qwen3.8-Flash,QuALITY,535,1,1
+Qwen3.8-Flash,QuALITY,536,1,1
+Qwen3.8-Flash,QuALITY,537,1,0
+Qwen3.8-Flash,QuALITY,538,1,1
+Qwen3.8-Flash,QuALITY,539,1,1
+Qwen3.8-Flash,QuALITY,540,1,1
+Qwen3.8-Flash,QuALITY,541,1,1
+Qwen3.8-Flash,QuALITY,542,1,1
+Qwen3.8-Flash,QuALITY,543,1,1
+Qwen3.8-Flash,QuALITY,544,1,1
+Qwen3.8-Flash,QuALITY,545,1,1
+Qwen3.8-Flash,QuALITY,546,1,0
+Qwen3.8-Flash,QuALITY,547,1,1
+Qwen3.8-Flash,QuALITY,548,1,1
+Qwen3.8-Flash,QuALITY,549,1,1
+Qwen3.8-Flash,QuALITY,550,1,1
+Qwen3.8-Flash,QuALITY,551,0,0
+Qwen3.8-Flash,QuALITY,552,1,1
+Qwen3.8-Flash,QuALITY,553,1,1
+Qwen3.8-Flash,QuALITY,554,1,1
+Qwen3.8-Flash,QuALITY,555,0,1
+Qwen3.8-Flash,QuALITY,556,1,0
+Qwen3.8-Flash,QuALITY,557,1,0
+Qwen3.8-Flash,QuALITY,558,1,1
+Qwen3.8-Flash,QuALITY,559,1,1
+Qwen3.8-Flash,QuALITY,560,1,1
+Qwen3.8-Flash,QuALITY,561,1,0
+Qwen3.8-Flash,QuALITY,562,1,0
+Qwen3.8-Flash,QuALITY,563,1,1
+Qwen3.8-Flash,QuALITY,564,1,0
+Qwen3.8-Flash,QuALITY,565,1,1
+Qwen3.8-Flash,QuALITY,566,1,1
+Qwen3.8-Flash,QuALITY,567,1,1
+Qwen3.8-Flash,QuALITY,568,1,1
+Qwen3.8-Flash,QuALITY,569,1,0
+Qwen3.8-Flash,QuALITY,570,1,1
+Qwen3.8-Flash,QuALITY,571,1,1
+Qwen3.8-Flash,QuALITY,572,1,1
+Qwen3.8-Flash,QuALITY,573,0,0
+Qwen3.8-Flash,QuALITY,574,1,1
+Qwen3.8-Flash,QuALITY,575,1,1
+Qwen3.8-Flash,QuALITY,576,1,1
+Qwen3.8-Flash,QuALITY,577,1,1
+Qwen3.8-Flash,QuALITY,578,1,1
+Qwen3.8-Flash,QuALITY,579,1,1
+Qwen3.8-Flash,QuALITY,580,1,1
+Qwen3.8-Flash,QuALITY,581,1,1
+Qwen3.8-Flash,QuALITY,582,1,0
+Qwen3.8-Flash,QuALITY,583,1,1
+Qwen3.8-Flash,QuALITY,584,1,1
+Qwen3.8-Flash,QuALITY,585,1,1
+Qwen3.8-Flash,QuALITY,586,0,0
+Qwen3.8-Flash,QuALITY,587,1,1
+Qwen3.8-Flash,QuALITY,588,1,1
+Qwen3.8-Flash,QuALITY,589,1,1
+Qwen3.8-Flash,QuALITY,590,1,1
+Qwen3.8-Flash,QuALITY,591,1,1
+Qwen3.8-Flash,QuALITY,592,1,1
+Qwen3.8-Flash,QuALITY,593,1,1
+Qwen3.8-Flash,QuALITY,594,1,1
+Qwen3.8-Flash,QuALITY,595,1,1
+Qwen3.8-Flash,QuALITY,596,1,1
+Qwen3.8-Flash,QuALITY,597,1,1
+Qwen3.8-Flash,QuALITY,598,1,1
+Qwen3.8-Flash,QuALITY,599,1,1
+Qwen3.8-Flash,QuALITY,600,1,1
+Qwen3.8-Flash,QuALITY,601,1,1
+Qwen3.8-Flash,QuALITY,602,1,1
+Qwen3.8-Flash,QuALITY,603,1,1
+Qwen3.8-Flash,QuALITY,604,1,1
+Qwen3.8-Flash,QuALITY,605,0,0
+Qwen3.8-Flash,QuALITY,606,0,0
+Qwen3.8-Flash,QuALITY,607,1,0
+Qwen3.8-Flash,QuALITY,608,1,1
+Qwen3.8-Flash,QuALITY,609,1,1
+Qwen3.8-Flash,QuALITY,610,1,1
+Qwen3.8-Flash,QuALITY,611,0,0
+Qwen3.8-Flash,QuALITY,612,1,1
+Qwen3.8-Flash,QuALITY,613,1,1
+Qwen3.8-Flash,QuALITY,614,1,1
+Qwen3.8-Flash,QuALITY,615,1,1
+Qwen3.8-Flash,QuALITY,616,1,1
+Qwen3.8-Flash,QuALITY,617,1,0
+Qwen3.8-Flash,QuALITY,618,1,1
+Qwen3.8-Flash,QuALITY,619,0,0
+Qwen3.8-Flash,QuALITY,620,1,1
+Qwen3.8-Flash,QuALITY,621,0,1
+Qwen3.8-Flash,QuALITY,622,0,1
+Qwen3.8-Flash,QuALITY,623,1,1
+Qwen3.8-Flash,QuALITY,624,1,1
+Qwen3.8-Flash,QuALITY,625,1,1
+Qwen3.8-Flash,QuALITY,626,1,1
+Qwen3.8-Flash,QuALITY,627,1,1
+Qwen3.8-Flash,QuALITY,628,1,1
+Qwen3.8-Flash,QuALITY,629,1,1
+Qwen3.8-Flash,QuALITY,630,1,1
+Qwen3.8-Flash,QuALITY,631,1,1
+Qwen3.8-Flash,QuALITY,632,0,0
+Qwen3.8-Flash,QuALITY,633,1,1
+Qwen3.8-Flash,QuALITY,634,0,0
+Qwen3.8-Flash,QuALITY,635,1,1
+Qwen3.8-Flash,QuALITY,636,0,0
+Qwen3.8-Flash,QuALITY,637,1,1
+Qwen3.8-Flash,QuALITY,638,1,1
+Qwen3.8-Flash,QuALITY,639,1,1
+Qwen3.8-Flash,QuALITY,640,1,1
+Qwen3.8-Flash,QuALITY,641,1,0
+Qwen3.8-Flash,QuALITY,642,1,1
+Qwen3.8-Flash,QuALITY,643,1,1
+Qwen3.8-Flash,QuALITY,644,1,1
+Qwen3.8-Flash,QuALITY,645,1,1
+Qwen3.8-Flash,QuALITY,646,1,1
+Qwen3.8-Flash,QuALITY,647,1,1
+Qwen3.8-Flash,QuALITY,648,1,1
+Qwen3.8-Flash,QuALITY,649,1,0
+Qwen3.8-Flash,QuALITY,650,1,1
+Qwen3.8-Flash,QuALITY,651,1,1
+Qwen3.8-Flash,QuALITY,652,1,1
+Qwen3.8-Flash,QuALITY,653,1,1
+Qwen3.8-Flash,QuALITY,654,1,0
+Qwen3.8-Flash,QuALITY,655,1,1
+Qwen3.8-Flash,QuALITY,656,0,0
+Qwen3.8-Flash,QuALITY,657,1,1
+Qwen3.8-Flash,QuALITY,658,0,0
+Qwen3.8-Flash,QuALITY,659,1,1
+Qwen3.8-Flash,QuALITY,660,1,1
+Qwen3.8-Flash,QuALITY,661,0,0
+Qwen3.8-Flash,QuALITY,662,1,1
+Qwen3.8-Flash,QuALITY,663,1,1
+Qwen3.8-Flash,QuALITY,664,1,1
+Qwen3.8-Flash,QuALITY,665,1,1
+Qwen3.8-Flash,QuALITY,666,1,1
+Qwen3.8-Flash,QuALITY,667,1,0
+Qwen3.8-Flash,QuALITY,668,0,0
+Qwen3.8-Flash,QuALITY,669,1,0
+Qwen3.8-Flash,QuALITY,670,1,1
+Qwen3.8-Flash,QuALITY,671,1,1
+Qwen3.8-Flash,QuALITY,672,1,1
+Qwen3.8-Flash,QuALITY,673,1,1
+Qwen3.8-Flash,QuALITY,674,1,1
+Qwen3.8-Flash,QuALITY,675,1,1
+Qwen3.8-Flash,QuALITY,676,1,1
+Qwen3.8-Flash,QuALITY,677,1,1
+Qwen3.8-Flash,QuALITY,678,1,1
+Qwen3.8-Flash,QuALITY,679,1,1
+Qwen3.8-Flash,QuALITY,680,0,1
+Qwen3.8-Flash,QuALITY,681,1,1
+Qwen3.8-Flash,QuALITY,682,1,1
+Qwen3.8-Flash,QuALITY,683,1,1
+Qwen3.8-Flash,QuALITY,684,1,1
+Qwen3.8-Flash,QuALITY,685,1,1
+Qwen3.8-Flash,QuALITY,686,0,1
+Qwen3.8-Flash,QuALITY,687,1,1
+Qwen3.8-Flash,QuALITY,688,1,0
+Qwen3.8-Flash,QuALITY,689,1,1
+Qwen3.8-Flash,QuALITY,690,1,1
+Qwen3.8-Flash,QuALITY,691,1,1
+Qwen3.8-Flash,QuALITY,692,1,1
+Qwen3.8-Flash,QuALITY,693,1,1
+Qwen3.8-Flash,QuALITY,694,1,1
+Qwen3.8-Flash,QuALITY,695,1,1
+Qwen3.8-Flash,QuALITY,696,1,1
+Qwen3.8-Flash,QuALITY,697,1,0
+Qwen3.8-Flash,QuALITY,698,1,1
+Qwen3.8-Flash,QuALITY,699,1,1
+Qwen3.8-Flash,QuALITY,700,1,1
+Qwen3.8-Flash,QuALITY,701,1,1
+Qwen3.8-Flash,QuALITY,702,1,1
+Qwen3.8-Flash,QuALITY,703,1,1
+Qwen3.8-Flash,QuALITY,704,1,1
+Qwen3.8-Flash,QuALITY,705,1,0
+Qwen3.8-Flash,QuALITY,706,1,1
+Qwen3.8-Flash,QuALITY,707,1,1
+Qwen3.8-Flash,QuALITY,708,1,1
+Qwen3.8-Flash,QuALITY,709,1,1
+Qwen3.8-Flash,QuALITY,710,0,0
+Qwen3.8-Flash,QuALITY,711,1,1
+Qwen3.8-Flash,QuALITY,712,1,1
+Qwen3.8-Flash,QuALITY,713,1,0
+Qwen3.8-Flash,QuALITY,714,1,1
+Qwen3.8-Flash,QuALITY,715,1,1
+Qwen3.8-Flash,QuALITY,716,1,1
+Qwen3.8-Flash,QuALITY,717,1,1
+Qwen3.8-Flash,QuALITY,718,1,1
+Qwen3.8-Flash,QuALITY,719,1,1
+Qwen3.8-Flash,QuALITY,720,0,0
+Qwen3.8-Flash,QuALITY,721,1,1
+Qwen3.8-Flash,QuALITY,722,1,0
+Qwen3.8-Flash,QuALITY,723,1,1
+Qwen3.8-Flash,QuALITY,724,1,1
+Qwen3.8-Flash,QuALITY,725,1,1
+Qwen3.8-Flash,QuALITY,726,1,1
+Qwen3.8-Flash,QuALITY,728,1,1
+Qwen3.8-Flash,QuALITY,729,1,1
+Qwen3.8-Flash,QuALITY,730,1,0
+Qwen3.8-Flash,QuALITY,731,1,1
+Qwen3.8-Flash,QuALITY,732,0,1
+Qwen3.8-Flash,QuALITY,733,1,1
+Qwen3.8-Flash,QuALITY,734,1,1
+Qwen3.8-Flash,QuALITY,735,1,0
+Qwen3.8-Flash,QuALITY,736,1,1
+Qwen3.8-Flash,QuALITY,737,0,0
+Qwen3.8-Flash,QuALITY,738,1,1
+Qwen3.8-Flash,QuALITY,739,1,1
+Qwen3.8-Flash,QuALITY,740,1,1
+Qwen3.8-Flash,QuALITY,741,1,1
+Qwen3.8-Flash,QuALITY,742,1,1
+Qwen3.8-Flash,QuALITY,743,1,0
+Qwen3.8-Flash,QuALITY,744,1,1
+Qwen3.8-Flash,QuALITY,745,1,1
+Qwen3.8-Flash,QuALITY,746,1,1
+Qwen3.8-Flash,QuALITY,747,1,1
+Qwen3.8-Flash,QuALITY,748,0,0
+Qwen3.8-Flash,QuALITY,749,1,1
+Qwen3.8-Flash,QuALITY,750,1,1
+Qwen3.8-Flash,QuALITY,751,1,1
+Qwen3.8-Flash,QuALITY,752,1,1
+Qwen3.8-Flash,QuALITY,753,1,1
+Qwen3.8-Flash,QuALITY,754,1,1
+Qwen3.8-Flash,QuALITY,755,1,1
+Qwen3.8-Flash,QuALITY,756,1,1
+Qwen3.8-Flash,QuALITY,757,1,1
+Qwen3.8-Flash,QuALITY,758,1,1
+Qwen3.8-Flash,QuALITY,759,1,1
+Qwen3.8-Flash,QuALITY,760,1,1
+Qwen3.8-Flash,QuALITY,761,1,1
+Qwen3.8-Flash,QuALITY,762,0,1
+Qwen3.8-Flash,QuALITY,763,1,1
+Qwen3.8-Flash,QuALITY,764,1,0
+Qwen3.8-Flash,QuALITY,765,1,1
+Qwen3.8-Flash,QuALITY,766,1,1
+Qwen3.8-Flash,QuALITY,767,1,1
+Qwen3.8-Flash,QuALITY,768,1,1
+Qwen3.8-Flash,QuALITY,769,1,1
+Qwen3.8-Flash,QuALITY,770,1,1
+Qwen3.8-Flash,QuALITY,771,1,1
+Qwen3.8-Flash,QuALITY,772,1,1
+Qwen3.8-Flash,QuALITY,773,1,0
+Qwen3.8-Flash,QuALITY,774,1,1
+Qwen3.8-Flash,QuALITY,775,1,1
+Qwen3.8-Flash,QuALITY,776,1,0
+Qwen3.8-Flash,QuALITY,777,1,0
+Qwen3.8-Flash,QuALITY,778,1,1
+Qwen3.8-Flash,QuALITY,779,1,1
+Qwen3.8-Flash,QuALITY,780,1,1
+Qwen3.8-Flash,QuALITY,781,1,1
+Qwen3.8-Flash,QuALITY,782,1,1
+Qwen3.8-Flash,QuALITY,783,1,1
+Qwen3.8-Flash,QuALITY,784,0,0
+Qwen3.8-Flash,QuALITY,785,1,1
+Qwen3.8-Flash,QuALITY,786,1,1
+Qwen3.8-Flash,QuALITY,787,1,1
+Qwen3.8-Flash,QuALITY,788,1,1
+Qwen3.8-Flash,QuALITY,789,1,1
+Qwen3.8-Flash,QuALITY,791,1,1
+Qwen3.8-Flash,QuALITY,792,1,1
+Qwen3.8-Flash,QuALITY,793,0,0
+Qwen3.8-Flash,QuALITY,794,1,1
+Qwen3.8-Flash,QuALITY,795,1,1
+Qwen3.8-Flash,QuALITY,796,1,1
+Qwen3.8-Flash,QuALITY,797,1,1
+Qwen3.8-Flash,QuALITY,798,1,1
+Qwen3.8-Flash,QuALITY,799,1,1
+Qwen3.8-Flash,QuALITY,800,1,1
+Qwen3.8-Flash,QuALITY,801,1,1
+Qwen3.8-Flash,QuALITY,802,1,0
+Qwen3.8-Flash,QuALITY,803,1,1
+Qwen3.8-Flash,QuALITY,804,0,0
+Qwen3.8-Flash,QuALITY,805,1,0
+Qwen3.8-Flash,QuALITY,806,1,1
+Qwen3.8-Flash,QuALITY,807,1,1
+Qwen3.8-Flash,QuALITY,808,1,1
+Qwen3.8-Flash,QuALITY,809,1,1
+Qwen3.8-Flash,QuALITY,810,1,0
+Qwen3.8-Flash,QuALITY,811,1,1
+Qwen3.8-Flash,QuALITY,812,1,1
+Qwen3.8-Flash,QuALITY,813,1,1
+Qwen3.8-Flash,QuALITY,814,1,0
+Qwen3.8-Flash,QuALITY,815,1,1
+Qwen3.8-Flash,QuALITY,816,1,1
+Qwen3.8-Flash,QuALITY,817,1,1
+Qwen3.8-Flash,QuALITY,818,0,1
+Qwen3.8-Flash,QuALITY,819,1,1
+Qwen3.8-Flash,QuALITY,820,1,1
+Qwen3.8-Flash,QuALITY,821,0,1
+Qwen3.8-Flash,QuALITY,822,1,1
+Qwen3.8-Flash,QuALITY,823,0,0
+Qwen3.8-Flash,QuALITY,824,1,1
+Qwen3.8-Flash,QuALITY,825,0,1
+Qwen3.8-Flash,QuALITY,826,0,0
+Qwen3.8-Flash,QuALITY,827,1,1
+Qwen3.8-Flash,QuALITY,828,1,1
+Qwen3.8-Flash,QuALITY,829,1,1
+Qwen3.8-Flash,QuALITY,830,1,1
+Qwen3.8-Flash,QuALITY,831,0,1
+Qwen3.8-Flash,QuALITY,832,1,1
+Qwen3.8-Flash,QuALITY,833,1,1
+Qwen3.8-Flash,QuALITY,834,1,1
+Qwen3.8-Flash,QuALITY,835,1,1
+Qwen3.8-Flash,QuALITY,836,1,1
+Qwen3.8-Flash,QuALITY,837,1,1
+Qwen3.8-Flash,QuALITY,838,1,1
+Qwen3.8-Flash,QuALITY,839,0,0
+Qwen3.8-Flash,QuALITY,840,1,1
+Qwen3.8-Flash,QuALITY,841,0,0
+Qwen3.8-Flash,QuALITY,842,1,1
+Qwen3.8-Flash,QuALITY,843,1,1
+Qwen3.8-Flash,QuALITY,844,1,1
+Qwen3.8-Flash,QuALITY,845,1,1
+Qwen3.8-Flash,QuALITY,846,1,1
+Qwen3.8-Flash,QuALITY,847,1,1
+Qwen3.8-Flash,QuALITY,848,1,1
+Qwen3.8-Flash,QuALITY,849,0,0
+Qwen3.8-Flash,QuALITY,850,1,1
+Qwen3.8-Flash,QuALITY,851,0,0
+Qwen3.8-Flash,QuALITY,852,1,1
+Qwen3.8-Flash,QuALITY,853,1,1
+Qwen3.8-Flash,QuALITY,854,1,1
+Qwen3.8-Flash,QuALITY,855,1,1
+Qwen3.8-Flash,QuALITY,856,1,0
+Qwen3.8-Flash,QuALITY,857,1,0
+Qwen3.8-Flash,QuALITY,858,1,1
+Qwen3.8-Flash,QuALITY,859,1,1
+Qwen3.8-Flash,QuALITY,860,1,1
+Qwen3.8-Flash,QuALITY,861,1,1
+Qwen3.8-Flash,QuALITY,862,0,1
+Qwen3.8-Flash,QuALITY,863,0,0
+Qwen3.8-Flash,QuALITY,864,1,1
+Qwen3.8-Flash,QuALITY,865,1,1
+Qwen3.8-Flash,QuALITY,866,1,1
+Qwen3.8-Flash,QuALITY,867,1,1
+Qwen3.8-Flash,QuALITY,868,1,1
+Qwen3.8-Flash,QuALITY,869,1,1
+Qwen3.8-Flash,QuALITY,870,1,1
+Qwen3.8-Flash,QuALITY,871,0,0
+Qwen3.8-Flash,QuALITY,872,1,1
+Qwen3.8-Flash,QuALITY,873,1,1
+Qwen3.8-Flash,QuALITY,874,1,0
+Qwen3.8-Flash,QuALITY,875,1,1
+Qwen3.8-Flash,QuALITY,876,1,0
+Qwen3.8-Flash,QuALITY,877,1,1
+Qwen3.8-Flash,QuALITY,878,1,1
+Qwen3.8-Flash,QuALITY,879,1,1
+Qwen3.8-Flash,QuALITY,880,1,0
+Qwen3.8-Flash,QuALITY,881,1,0
+Qwen3.8-Flash,QuALITY,882,1,1
+Qwen3.8-Flash,QuALITY,883,1,0
+Qwen3.8-Flash,QuALITY,884,0,1
+Qwen3.8-Flash,QuALITY,885,1,1
+Qwen3.8-Flash,QuALITY,886,1,1
+Qwen3.8-Flash,QuALITY,887,1,1
+Qwen3.8-Flash,QuALITY,888,1,1
+Qwen3.8-Flash,QuALITY,889,1,1
+Qwen3.8-Flash,QuALITY,890,1,1
+Qwen3.8-Flash,QuALITY,891,1,0
+Qwen3.8-Flash,QuALITY,892,1,1
+Qwen3.8-Flash,QuALITY,893,1,1
+Qwen3.8-Flash,QuALITY,894,1,1
+Qwen3.8-Flash,QuALITY,895,1,1
+Qwen3.8-Flash,QuALITY,896,1,0
+Qwen3.8-Flash,QuALITY,897,1,1
+Qwen3.8-Flash,QuALITY,898,1,0
+Qwen3.8-Flash,QuALITY,899,1,0
+Qwen3.8-Flash,QuALITY,900,1,1
+Qwen3.8-Flash,QuALITY,901,1,1
+Qwen3.8-Flash,QuALITY,902,0,1
+Qwen3.8-Flash,QuALITY,903,1,1
+Qwen3.8-Flash,QuALITY,904,1,1
+Qwen3.8-Flash,QuALITY,905,1,1
+Qwen3.8-Flash,QuALITY,906,1,1
+Qwen3.8-Flash,QuALITY,907,1,1
+Qwen3.8-Flash,QuALITY,908,1,1
+Qwen3.8-Flash,QuALITY,909,1,1
+Qwen3.8-Flash,QuALITY,910,1,1
+Qwen3.8-Flash,QuALITY,911,1,1
+Qwen3.8-Flash,QuALITY,912,1,1
+Qwen3.8-Flash,QuALITY,913,1,1
+Qwen3.8-Flash,QuALITY,914,1,1
+Qwen3.8-Flash,QuALITY,915,1,1
+Qwen3.8-Flash,QuALITY,916,1,1
+Qwen3.8-Flash,QuALITY,917,1,1
+Qwen3.8-Flash,QuALITY,918,1,1
+Qwen3.8-Flash,QuALITY,919,1,1
+Qwen3.8-Flash,QuALITY,920,1,1
+Qwen3.8-Flash,QuALITY,921,0,0
+Qwen3.8-Flash,QuALITY,922,1,1
+Qwen3.8-Flash,QuALITY,923,1,1
+Qwen3.8-Flash,QuALITY,924,0,0
+Qwen3.8-Flash,QuALITY,925,1,1
+Qwen3.8-Flash,QuALITY,926,1,1
+Qwen3.8-Flash,QuALITY,927,1,1
+Qwen3.8-Flash,QuALITY,928,1,1
+Qwen3.8-Flash,QuALITY,929,1,1
+Qwen3.8-Flash,QuALITY,930,1,1
+Qwen3.8-Flash,QuALITY,931,1,1
+Qwen3.8-Flash,QuALITY,932,1,1
+Qwen3.8-Flash,QuALITY,933,1,1
+Qwen3.8-Flash,QuALITY,934,1,1
+Qwen3.8-Flash,QuALITY,935,1,1
+Qwen3.8-Flash,QuALITY,936,1,1
+Qwen3.8-Flash,QuALITY,937,1,0
+Qwen3.8-Flash,QuALITY,938,1,1
+Qwen3.8-Flash,QuALITY,939,1,1
+Qwen3.8-Flash,QuALITY,940,1,1
+Qwen3.8-Flash,QuALITY,941,0,1
+Qwen3.8-Flash,QuALITY,942,1,1
+Qwen3.8-Flash,QuALITY,943,1,1
+Qwen3.8-Flash,QuALITY,944,1,1
+Qwen3.8-Flash,QuALITY,945,1,1
+Qwen3.8-Flash,QuALITY,946,1,1
+Qwen3.8-Flash,QuALITY,947,1,1
+Qwen3.8-Flash,QuALITY,948,1,1
+Qwen3.8-Flash,QuALITY,949,1,1
+Qwen3.8-Flash,QuALITY,950,0,0
+Qwen3.8-Flash,QuALITY,951,1,1
+Qwen3.8-Flash,QuALITY,952,1,1
+Qwen3.8-Flash,QuALITY,953,1,1
+Qwen3.8-Flash,QuALITY,954,1,1
+Qwen3.8-Flash,QuALITY,955,1,1
+Qwen3.8-Flash,QuALITY,956,1,1
+Qwen3.8-Flash,QuALITY,957,1,1
+Qwen3.8-Flash,QuALITY,958,1,1
+Qwen3.8-Flash,QuALITY,959,1,1
+Qwen3.8-Flash,QuALITY,960,1,1
+Qwen3.8-Flash,QuALITY,961,1,1
+Qwen3.8-Flash,QuALITY,962,1,0
+Qwen3.8-Flash,QuALITY,963,1,1
+Qwen3.8-Flash,QuALITY,964,1,1
+Qwen3.8-Flash,QuALITY,965,1,0
+Qwen3.8-Flash,QuALITY,966,1,1
+Qwen3.8-Flash,QuALITY,967,1,1
+Qwen3.8-Flash,QuALITY,968,1,1
+Qwen3.8-Flash,QuALITY,969,1,1
+Qwen3.8-Flash,QuALITY,970,1,1
+Qwen3.8-Flash,QuALITY,971,1,1
+Qwen3.8-Flash,QuALITY,972,1,1
+Qwen3.8-Flash,QuALITY,973,1,1
+Qwen3.8-Flash,QuALITY,974,1,1
+Qwen3.8-Flash,QuALITY,975,1,1
+Qwen3.8-Flash,QuALITY,976,1,1
+Qwen3.8-Flash,QuALITY,977,1,1
+Qwen3.8-Flash,QuALITY,978,0,1
+Qwen3.8-Flash,QuALITY,979,1,1
+Qwen3.8-Flash,QuALITY,980,1,1
+Qwen3.8-Flash,QuALITY,981,1,1
+Qwen3.8-Flash,QuALITY,982,1,1
+Qwen3.8-Flash,QuALITY,983,1,1
+Qwen3.8-Flash,QuALITY,984,1,1
+Qwen3.8-Flash,QuALITY,985,1,1
+Qwen3.8-Flash,QuALITY,986,1,1
+Qwen3.8-Flash,QuALITY,987,1,1
+Qwen3.8-Flash,QuALITY,988,1,1
+Qwen3.8-Flash,QuALITY,989,0,1
+Qwen3.8-Flash,QuALITY,990,1,0
+Qwen3.8-Flash,QuALITY,991,1,1
+Qwen3.8-Flash,QuALITY,993,1,1
+Qwen3.8-Flash,QuALITY,994,1,1
+Qwen3.8-Flash,QuALITY,995,1,1
+Qwen3.8-Flash,QuALITY,996,1,1
+Qwen3.8-Flash,QuALITY,997,1,1
+Qwen3.8-Flash,QuALITY,998,1,1
+Qwen3.8-Flash,QuALITY,999,1,1
+Qwen3.8-Flash,QuALITY,1000,1,1
+Qwen3.8-Flash,SynContextQA,1,1,1
+Qwen3.8-Flash,SynContextQA,2,1,1
+Qwen3.8-Flash,SynContextQA,3,1,1
+Qwen3.8-Flash,SynContextQA,4,1,1
+Qwen3.8-Flash,SynContextQA,5,1,1
+Qwen3.8-Flash,SynContextQA,6,1,1
+Qwen3.8-Flash,SynContextQA,7,1,1
+Qwen3.8-Flash,SynContextQA,8,1,0
+Qwen3.8-Flash,SynContextQA,9,1,1
+Qwen3.8-Flash,SynContextQA,10,1,1
+Qwen3.8-Flash,SynContextQA,11,1,1
+Qwen3.8-Flash,SynContextQA,12,1,1
+Qwen3.8-Flash,SynContextQA,13,1,1
+Qwen3.8-Flash,SynContextQA,14,1,1
+Qwen3.8-Flash,SynContextQA,15,1,1
+Qwen3.8-Flash,SynContextQA,16,1,1
+Qwen3.8-Flash,SynContextQA,17,1,1
+Qwen3.8-Flash,SynContextQA,18,1,0
+Qwen3.8-Flash,SynContextQA,19,1,1
+Qwen3.8-Flash,SynContextQA,20,1,1
+Qwen3.8-Flash,SynContextQA,21,1,1
+Qwen3.8-Flash,SynContextQA,22,1,1
+Qwen3.8-Flash,SynContextQA,23,1,1
+Qwen3.8-Flash,SynContextQA,24,1,1
+Qwen3.8-Flash,SynContextQA,25,1,1
+Qwen3.8-Flash,SynContextQA,26,1,1
+Qwen3.8-Flash,SynContextQA,27,1,1
+Qwen3.8-Flash,SynContextQA,28,1,1
+Qwen3.8-Flash,SynContextQA,29,1,1
+Qwen3.8-Flash,SynContextQA,30,1,1
+Qwen3.8-Flash,SynContextQA,31,1,1
+Qwen3.8-Flash,SynContextQA,32,1,1
+Qwen3.8-Flash,SynContextQA,33,1,1
+Qwen3.8-Flash,SynContextQA,34,1,1
+Qwen3.8-Flash,SynContextQA,35,1,0
+Qwen3.8-Flash,SynContextQA,36,1,0
+Qwen3.8-Flash,SynContextQA,37,1,1
+Qwen3.8-Flash,SynContextQA,38,1,1
+Qwen3.8-Flash,SynContextQA,39,1,1
+Qwen3.8-Flash,SynContextQA,40,1,0
+Qwen3.8-Flash,SynContextQA,41,1,1
+Qwen3.8-Flash,SynContextQA,42,1,1
+Qwen3.8-Flash,SynContextQA,43,1,1
+Qwen3.8-Flash,SynContextQA,44,1,1
+Qwen3.8-Flash,SynContextQA,45,1,1
+Qwen3.8-Flash,SynContextQA,46,1,1
+Qwen3.8-Flash,SynContextQA,47,1,1
+Qwen3.8-Flash,SynContextQA,48,1,1
+Qwen3.8-Flash,SynContextQA,49,1,1
+Qwen3.8-Flash,SynContextQA,50,1,0
+Qwen3.8-Flash,SynContextQA,51,1,1
+Qwen3.8-Flash,SynContextQA,52,1,1
+Qwen3.8-Flash,SynContextQA,53,1,0
+Qwen3.8-Flash,SynContextQA,54,0,0
+Qwen3.8-Flash,SynContextQA,55,1,1
+Qwen3.8-Flash,SynContextQA,56,1,1
+Qwen3.8-Flash,SynContextQA,57,1,1
+Qwen3.8-Flash,SynContextQA,58,1,1
+Qwen3.8-Flash,SynContextQA,59,1,1
+Qwen3.8-Flash,SynContextQA,60,1,1
+Qwen3.8-Flash,SynContextQA,61,1,1
+Qwen3.8-Flash,SynContextQA,62,1,1
+Qwen3.8-Flash,SynContextQA,63,1,1
+Qwen3.8-Flash,SynContextQA,64,1,1
+Qwen3.8-Flash,SynContextQA,65,1,1
+Qwen3.8-Flash,SynContextQA,66,1,1
+Qwen3.8-Flash,SynContextQA,67,1,1
+Qwen3.8-Flash,SynContextQA,68,1,1
+Qwen3.8-Flash,SynContextQA,69,1,1
+Qwen3.8-Flash,SynContextQA,70,1,1
+Qwen3.8-Flash,SynContextQA,71,1,0
+Qwen3.8-Flash,SynContextQA,72,1,1
+Qwen3.8-Flash,SynContextQA,73,1,1
+Qwen3.8-Flash,SynContextQA,74,1,1
+Qwen3.8-Flash,SynContextQA,75,1,1
+Qwen3.8-Flash,SynContextQA,76,1,1
+Qwen3.8-Flash,SynContextQA,77,1,1
+Qwen3.8-Flash,SynContextQA,78,1,1
+Qwen3.8-Flash,SynContextQA,79,1,1
+Qwen3.8-Flash,SynContextQA,80,1,0
+Qwen3.8-Flash,SynContextQA,81,1,1
+Qwen3.8-Flash,SynContextQA,82,1,1
+Qwen3.8-Flash,SynContextQA,83,1,0
+Qwen3.8-Flash,SynContextQA,84,1,1
+Qwen3.8-Flash,SynContextQA,85,1,1
+Qwen3.8-Flash,SynContextQA,86,1,1
+Qwen3.8-Flash,SynContextQA,87,1,1
+Qwen3.8-Flash,SynContextQA,88,1,1
+Qwen3.8-Flash,SynContextQA,89,0,0
+Qwen3.8-Flash,SynContextQA,90,1,1
+Qwen3.8-Flash,SynContextQA,91,1,1
+Qwen3.8-Flash,SynContextQA,92,1,1
+Qwen3.8-Flash,SynContextQA,93,1,1
+Qwen3.8-Flash,SynContextQA,94,1,1
+Qwen3.8-Flash,SynContextQA,95,1,1
+Qwen3.8-Flash,SynContextQA,96,1,1
+Qwen3.8-Flash,SynContextQA,97,1,1
+Qwen3.8-Flash,SynContextQA,98,1,1
+Qwen3.8-Flash,SynContextQA,99,0,0
+Qwen3.8-Flash,SynContextQA,100,1,1
+Qwen3.8-Flash,SynContextQA,101,1,0
+Qwen3.8-Flash,SynContextQA,102,1,1
+Qwen3.8-Flash,SynContextQA,103,1,0
+Qwen3.8-Flash,SynContextQA,104,1,1
+Qwen3.8-Flash,SynContextQA,105,1,1
+Qwen3.8-Flash,SynContextQA,106,1,1
+Qwen3.8-Flash,SynContextQA,107,1,1
+Qwen3.8-Flash,SynContextQA,108,1,1
+Qwen3.8-Flash,SynContextQA,109,1,1
+Qwen3.8-Flash,SynContextQA,110,1,1
+Qwen3.8-Flash,SynContextQA,111,1,1
+Qwen3.8-Flash,SynContextQA,112,1,0
+Qwen3.8-Flash,SynContextQA,113,1,1
+Qwen3.8-Flash,SynContextQA,114,1,1
+Qwen3.8-Flash,SynContextQA,115,1,1
+Qwen3.8-Flash,SynContextQA,116,1,1
+Qwen3.8-Flash,SynContextQA,117,1,1
+Qwen3.8-Flash,SynContextQA,118,1,1
+Qwen3.8-Flash,SynContextQA,119,1,1
+Qwen3.8-Flash,SynContextQA,120,1,1
+Qwen3.8-Flash,SynContextQA,121,1,1
+Qwen3.8-Flash,SynContextQA,122,1,1
+Qwen3.8-Flash,SynContextQA,123,1,0
+Qwen3.8-Flash,SynContextQA,124,1,1
+Qwen3.8-Flash,SynContextQA,125,1,1
+Qwen3.8-Flash,SynContextQA,126,1,1
+Qwen3.8-Flash,SynContextQA,127,1,0
+Qwen3.8-Flash,SynContextQA,128,1,1
+Qwen3.8-Flash,SynContextQA,129,1,1
+Qwen3.8-Flash,SynContextQA,130,1,1
+Qwen3.8-Flash,SynContextQA,131,1,1
+Qwen3.8-Flash,SynContextQA,132,1,0
+Qwen3.8-Flash,SynContextQA,133,1,1
+Qwen3.8-Flash,SynContextQA,134,1,1
+Qwen3.8-Flash,SynContextQA,135,1,1
+Qwen3.8-Flash,SynContextQA,136,1,1
+Qwen3.8-Flash,SynContextQA,137,1,0
+Qwen3.8-Flash,SynContextQA,138,1,1
+Qwen3.8-Flash,SynContextQA,139,1,1
+Qwen3.8-Flash,SynContextQA,140,1,1
+Qwen3.8-Flash,SynContextQA,141,1,1
+Qwen3.8-Flash,SynContextQA,142,1,1
+Qwen3.8-Flash,SynContextQA,143,1,1
+Qwen3.8-Flash,SynContextQA,144,1,1
+Qwen3.8-Flash,SynContextQA,145,1,1
+Qwen3.8-Flash,SynContextQA,146,1,0
+Qwen3.8-Flash,SynContextQA,147,1,1
+Qwen3.8-Flash,SynContextQA,148,1,1
+Qwen3.8-Flash,SynContextQA,149,1,1
+Qwen3.8-Flash,SynContextQA,150,1,1
+Qwen3.8-Flash,SynContextQA,151,1,1
+Qwen3.8-Flash,SynContextQA,152,1,1
+Qwen3.8-Flash,SynContextQA,153,1,1
+Qwen3.8-Flash,SynContextQA,154,1,1
+Qwen3.8-Flash,SynContextQA,155,1,1
+Qwen3.8-Flash,SynContextQA,156,1,1
+Qwen3.8-Flash,SynContextQA,157,1,1
+Qwen3.8-Flash,SynContextQA,158,1,1
+Qwen3.8-Flash,SynContextQA,159,1,1
+Qwen3.8-Flash,SynContextQA,160,1,1
+Qwen3.8-Flash,SynContextQA,161,1,1
+Qwen3.8-Flash,SynContextQA,162,1,1
+Qwen3.8-Flash,SynContextQA,163,1,1
+Qwen3.8-Flash,SynContextQA,164,1,1
+Qwen3.8-Flash,SynContextQA,165,1,0
+Qwen3.8-Flash,SynContextQA,166,1,1
+Qwen3.8-Flash,SynContextQA,167,1,1
+Qwen3.8-Flash,SynContextQA,168,1,1
+Qwen3.8-Flash,SynContextQA,169,1,1
+Qwen3.8-Flash,SynContextQA,170,1,1
+Qwen3.8-Flash,SynContextQA,171,1,1
+Qwen3.8-Flash,SynContextQA,172,1,1
+Qwen3.8-Flash,SynContextQA,173,1,1
+Qwen3.8-Flash,SynContextQA,174,1,1
+Qwen3.8-Flash,SynContextQA,175,1,1
+Qwen3.8-Flash,SynContextQA,176,1,1
+Qwen3.8-Flash,SynContextQA,177,1,1
+Qwen3.8-Flash,SynContextQA,178,1,1
+Qwen3.8-Flash,SynContextQA,179,1,0
+Qwen3.8-Flash,SynContextQA,180,1,1
+Qwen3.8-Flash,SynContextQA,181,1,1
+Qwen3.8-Flash,SynContextQA,182,1,1
+Qwen3.8-Flash,SynContextQA,183,1,1
+Qwen3.8-Flash,SynContextQA,184,1,1
+Qwen3.8-Flash,SynContextQA,185,1,1
+Qwen3.8-Flash,SynContextQA,186,1,1
+Qwen3.8-Flash,SynContextQA,187,1,1
+Qwen3.8-Flash,SynContextQA,188,1,1
+Qwen3.8-Flash,SynContextQA,189,0,0
+Qwen3.8-Flash,SynContextQA,190,1,1
+Qwen3.8-Flash,SynContextQA,191,1,1
+Qwen3.8-Flash,SynContextQA,192,1,1
+Qwen3.8-Flash,SynContextQA,193,1,1
+Qwen3.8-Flash,SynContextQA,194,1,1
+Qwen3.8-Flash,SynContextQA,195,1,1
+Qwen3.8-Flash,SynContextQA,196,1,1
+Qwen3.8-Flash,SynContextQA,197,1,1
+Qwen3.8-Flash,SynContextQA,198,1,1
+Qwen3.8-Flash,SynContextQA,199,1,1
+Qwen3.8-Flash,SynContextQA,200,1,1

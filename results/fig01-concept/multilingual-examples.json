@@ -1,0 +1,81 @@
+{
+  "protocol": {
+    "producer": "qwen/qwen3.8-flash-next",
+    "producer_parameters": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "enable_thinking": false
+    },
+    "reader": "openai/gpt-5.6-luna",
+    "reader_parameters": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "low"
+    },
+    "reader_visibility": "Martian text and three questions only; original source withheld",
+    "bt_prompt_sha256": "7ce15deb920057ddc9cb9776df1c9f59dd76776097bc879d772a06f3eed432ce",
+    "automatic_paid_retries": 0
+  },
+  "cases": [
+    {
+      "id": "zh_museum",
+      "language": "zh",
+      "source": "周六凌晨的暴雨导致海港博物馆一楼西侧展厅积水。保安赵晨巡查时，在一艘木制模型船后面发现了一个上锁的绿色手提箱。箱外的标签写着“北极考察队”，登记册显示箱内存放着四卷旧胶片和一枚铜制指南针。赵晨没有撬开箱子，而是先关闭展厅电源，随后在早上7:40联系馆长林岚。林岚于8:15到达，并将箱子移交给修复室。原定上午10点开始的学生参观被推迟至下午2点，但没有取消；二楼的海洋摄影展仍然按时开放。",
+      "questions": [
+        "赵晨在哪里发现了什么物品，箱子有什么特征？",
+        "箱内存放了什么，赵晨发现箱子后做了什么？",
+        "学生参观和二楼摄影展分别发生了什么变化？"
+      ],
+      "bt": "Sat dawn ⛈️🌧️ → Harbor Museum L1 West Hall 🏚️💦. Guard Zhao Chen 🔍 behind wooden model ship 🚢 found locked green suitcase 🟩🔒. Label: \"Arctic Expedition\" ❄️📜. Registry: 4x old film reels 🎞️ + 1x copper compass 🧭. Zhao: no pry 🚫🔨, cut power ⚡🛑, called Director Lin Lan @07:40 📞. Lin arrived @08:15 🚗, transferred case to Restoration Lab 🛠️. Student tour (orig 10:00) delayed ➡️ 14:00 ⏳ (not canceled ✅). L2 Ocean Photo Expo 📸 opened on time ⏰✅.",
+      "reader_answers": "1. 赵晨在港口博物馆一楼西厅的木制模型船后面发现了一个上锁的绿色手提箱，箱子贴有“北极探险”标签。\n\n2. 箱内有四卷旧电影胶片和一个铜制指南针。赵晨没有撬箱，而是切断电源，并于7:40打电话给林兰馆长。\n\n3. 学生参观从原定10:00推迟到14:00，但没有取消；二楼海洋摄影展按时开放。",
+      "producer_usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 184,
+        "total_tokens": 463,
+        "prompt_tokens_details": {
+          "text_tokens": 279
+        },
+        "completion_tokens_details": {}
+      },
+      "producer_response_model": "qwen/qwen3.8-flash-next",
+      "reader_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 124,
+        "total_tokens": 405,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {}
+      },
+      "reader_response_model": "openai/gpt-5.6-luna"
+    },
+    {
+      "id": "es_observatory",
+      "language": "es",
+      "source": "Al amanecer del domingo, después de una fuerte tormenta, parte del observatorio costero quedó sin electricidad y la antena norte resultó dañada. Durante la inspección, la técnica Elena Ruiz encontró un maletín metálico plateado y cerrado con llave junto a la antena. La etiqueta exterior decía “Proyecto Aurora”, y el registro indicaba que contenía tres sensores de temperatura, una tarjeta de memoria y un pequeño mapa estelar. Elena no abrió el maletín. Primero desconectó un cable mojado para evitar un cortocircuito y, a las 6:50, llamó al director Carlos Vega. Carlos llegó a las 7:25 y trasladó el maletín al laboratorio número dos. La observación pública prevista para las 9:00 se aplazó hasta las 13:30, pero no fue cancelada. El planetario abrió con normalidad, mientras que la cafetería de la azotea permaneció cerrada.",
+      "questions": [
+        "¿Dónde encontró Elena el maletín y cómo estaba identificado?",
+        "¿Qué contenía el maletín y qué hizo Elena antes de llamar al director?",
+        "¿Qué ocurrió con la observación pública, el planetario y la cafetería?"
+      ],
+      "bt": "Sunrise Sun 🌅, post-storm ⛈️: coastal observatory ⚡outage + N-antenna 💥. Tech Elena Ruiz 🔍 found locked silver case 🧳 @ antenna; label \"Proyecto Aurora\", log = 3 temp sensors + mem card + star map ✨. E didn't open. First disconnected wet cable (prevent short) ⚡🔌, called Dir Carlos Vega @ 06:50. C arrived 07:25 → moved case to Lab #2. Public obs 09:00 ➡️ 13:30 (postponed ≠ canceled). Planetarium ✅ open, rooftop café ❌ closed.",
+      "reader_answers": "1. Elena encontró el maletín plateado junto a la antena norte; estaba identificado con la etiqueta «Proyecto Aurora».\n\n2. Contenía tres sensores de temperatura, una tarjeta de memoria y un mapa estelar. Elena no lo abrió: primero desconectó el cable mojado para evitar un cortocircuito y luego llamó al director.\n\n3. La observación pública se pospuso de las 09:00 a las 13:30, pero no se canceló. El planetario permaneció abierto y la cafetería de la azotea cerró.",
+      "producer_usage": {
+        "prompt_tokens": 366,
+        "completion_tokens": 150,
+        "total_tokens": 516,
+        "prompt_tokens_details": {
+          "text_tokens": 366
+        },
+        "completion_tokens_details": {}
+      },
+      "producer_response_model": "qwen/qwen3.8-flash-next",
+      "reader_usage": {
+        "prompt_tokens": 252,
+        "completion_tokens": 122,
+        "total_tokens": 374,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {}
+      },
+      "reader_response_model": "openai/gpt-5.6-luna"
+    }
+  ]
+}

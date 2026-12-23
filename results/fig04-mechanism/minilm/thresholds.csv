@@ -1,0 +1,5 @@
+dataset,sources,source_propositions,encoder,q1,q3
+QuALITY,156,114547,paraphrase-multilingual-MiniLM-L12-v2,0.2503943592309952,0.4106139838695526
+SynContextQA,100,95,paraphrase-multilingual-MiniLM-L12-v2,0.7458662390708923,0.8187524378299713
+LoCoMo,10,34265,paraphrase-multilingual-MiniLM-L12-v2,0.3011701703071594,0.5372962355613708
+LongBench v2,27,137693,paraphrase-multilingual-MiniLM-L12-v2,0.08949264883995056,0.2431487739086151

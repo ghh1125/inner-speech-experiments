@@ -1,0 +1,17 @@
+# Lightweight API-based runs, including Figure 3
+requests>=2.31
+numpy>=1.26,<2
+scipy
+pandas
+pyarrow
+ijson
+tqdm
+regex
+emoji>=2.15,<3
+unicodedataplus
+markdown-it-py
+python-dotenv
+PyYAML
+matplotlib
+flask
+ruamel.yaml

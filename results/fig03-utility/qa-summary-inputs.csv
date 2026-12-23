@@ -1,0 +1,16 @@
+dataset,model,paired_questions,natural_accuracy_pct,inner_accuracy_pct,source
+SynContextQA,DeepSeek V4.1 Flash,200,98.5,85.5,final Flash accuracy summary
+LoCoMo,DeepSeek V4.1 Flash,1664,73.01682692307692,68.20913461538461,final LoCoMo accuracy summary
+LoCoMo,Qwen3.8-Flash,1982,62.7648839556004,50.55499495459132,final LoCoMo accuracy summary
+LoCoMo,GLM 5.3 Flash,1982,76.3874873864783,68.01210898082745,final LoCoMo accuracy summary
+LoCoMo,MiniMax M3,1986,62.94058408862034,52.61832829808661,final LoCoMo accuracy summary
+LoCoMo,Doubao Seed 2.1 Pro,1928,75.05186721991701,70.02074688796681,final LoCoMo accuracy summary
+LongBench v2,DeepSeek V4.1 Flash,20,65.0,75.0,final Flash accuracy summary
+SynContextQA,GPT 5.6 Luna,200,98.5,91.5,official QA summary
+QuALITY,GPT 5.6 Luna,810,90.74074074074075,86.17283950617283,official QA summary
+LongBench v2,GPT 5.6 Luna,19,57.89473684210526,57.89473684210526,official QA summary
+LoCoMo,GPT 5.6 Luna,1663,69.09200240529164,65.18340348767288,semantic judge summary
+SynContextQA,GPT 6.1 Terra,200,98.5,91.0,official QA summary
+QuALITY,GPT 6.1 Terra,810,96.41975308641975,94.93827160493827,official QA summary
+LongBench v2,GPT 6.1 Terra,19,68.42105263157895,63.1578947368421,official QA summary
+LoCoMo,GPT 6.1 Terra,1663,81.77991581479255,78.8334335538184,semantic judge summary

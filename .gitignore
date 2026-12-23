@@ -1,0 +1,70 @@
+# Credentials stay local.
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Re-created workspaces, downloaded models/data, and runtime caches.
+build/
+workspaces/
+models/
+/data/downloads/
+/data/raw/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+wandb/
+.DS_Store
+
+# Local publication checks and unit tests are not part of this release.
+/manifests/
+/tests/
+
+# Generated result-review and plot-layout reports stay local.
+results/**/verification.json
+results/**/verified.json
+results/**/*-verification.json
+results/**/*-audit.json
+results/**/*-audit.txt
+results/**/*.collision.json
+results/**/*-collisions.json
+results/**/collisions.json
+results/**/*.alignment.json
+results/**/alignment.json
+results/**/provenance.json
+results/**/manifest.json
+results/**/*-manifest.json
+results/**/completion*.json
+results/**/progress*.json
+results/**/preflight*.json
+
+# Publish the manuscript panels and Figure S1. Keep other renders local.
+*.png
+!/results/appendix/figure-s1.png
+*.jpg
+!/results/fig[0-9][0-9]-*/panels/[1-6][a-e].jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.pdf
+*.eps
+*.pptx
+
+# Model weights and training state are downloaded or trained separately.
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+
+# Local paper previews, request caches and run logs
+/tmp/
+*.tiff
+*.sqlite*
+*.log

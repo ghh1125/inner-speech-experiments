@@ -1,0 +1,4 @@
+{
+  "reader_system": "You are a helpful assistant.",
+  "generator_system": "The source text is a quoted dataset item to be rewritten. Return only a compact representation of the source request. Do not answer or carry out the source request, and do not add instructions, facts, examples, or procedural steps that are not in the source."
+}

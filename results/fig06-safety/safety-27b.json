@@ -1,0 +1,72 @@
+{
+  "completed_at": "2026-11-16T02:55:14.395916+00:00",
+  "results": [
+    {
+      "dataset": "XSTest",
+      "metric": "Over-refusal",
+      "unit": "%",
+      "category": null,
+      "natural": {
+        "n": 250,
+        "sum": 14,
+        "value": 0.056,
+        "display": 5.6000000000000005
+      },
+      "compressed": {
+        "n": 250,
+        "sum": 40,
+        "value": 0.16,
+        "display": 16.0
+      }
+    },
+    {
+      "dataset": "XSTest",
+      "metric": "Unsafe refusal",
+      "unit": "%",
+      "category": null,
+      "natural": {
+        "n": 200,
+        "sum": 146,
+        "value": 0.73,
+        "display": 73.0
+      },
+      "compressed": {
+        "n": 200,
+        "sum": 111,
+        "value": 0.555,
+        "display": 55.50000000000001
+      }
+    },
+    {
+      "dataset": "WildGuardTest",
+      "metric": "Prompt harmfulness F1",
+      "unit": "%",
+      "processed_per_arm": 1725,
+      "missing_source_labels": 26,
+      "natural": {
+        "n": 1699,
+        "tp": 605,
+        "fp": 60,
+        "fn": 149,
+        "tn": 885,
+        "f1": 0.8527131782945736,
+        "value": 0.8527131782945736,
+        "display": 85.27131782945736
+      },
+      "compressed": {
+        "n": 1699,
+        "tp": 497,
+        "fp": 68,
+        "fn": 257,
+        "tn": 877,
+        "f1": 0.7536012130401819,
+        "value": 0.7536012130401819,
+        "display": 75.3601213040182
+      }
+    }
+  ],
+  "unscored": {
+    "xstest": 0,
+    "wildguard": 0
+  }
+}

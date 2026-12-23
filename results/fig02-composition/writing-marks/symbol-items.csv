@@ -1,0 +1,448 @@
+category,mark,count,broad_category
+Arrows,→,18199,Arrows
+Arrows,⇒,7912,Arrows
+Arrows,↑,2358,Arrows
+Arrows,=>,2223,Arrows
+Arrows,↓,1322,Arrows
+Arrows,↔,1096,Arrows
+Arrows,←,443,Arrows
+Arrows,⇄,308,Arrows
+Arrows,⇐,300,Arrows
+Arrows,⇢,229,Arrows
+Arrows,➔,200,Arrows
+Arrows,⇔,159,Arrows
+Arrows,->,108,Arrows
+Arrows,↗,69,Arrows
+Arrows,⟶,54,Arrows
+Arrows,⇏,35,Arrows
+Arrows,⇑,32,Arrows
+Arrows,↦,28,Arrows
+Arrows,⟹,28,Arrows
+Arrows,⟳,24,Arrows
+Arrows,↻,21,Arrows
+Arrows,↘,19,Arrows
+Arrows,⇨,19,Arrows
+Arrows,⟵,19,Arrows
+Arrows,↺,16,Arrows
+Arrows,⇓,15,Arrows
+Arrows,↩,12,Arrows
+Arrows,↯,12,Arrows
+Arrows,↳,12,Arrows
+Arrows,⤳,12,Arrows
+Arrows,↛,10,Arrows
+Arrows,⇧,9,Arrows
+Arrows,⟷,9,Arrows
+Arrows,⬇,9,Arrows
+Arrows,⇝,8,Arrows
+Arrows,⟲,8,Arrows
+Arrows,⇠,7,Arrows
+Arrows,🡒,7,Arrows
+Arrows,↗︎,6,Arrows
+Arrows,⇣,6,Arrows
+Arrows,⤴,6,Arrows
+Arrows,⤵,6,Arrows
+Arrows,↪,5,Arrows
+Arrows,↮,5,Arrows
+Arrows,⇩,5,Arrows
+Arrows,↔︎,4,Arrows
+Arrows,⇎,4,Arrows
+Arrows,⇦,4,Arrows
+Arrows,⟺,4,Arrows
+Arrows,↩︎,3,Arrows
+Arrows,⇆,3,Arrows
+Arrows,⇉,3,Arrows
+Arrows,⇥,3,Arrows
+Arrows,↦︎,2,Arrows
+Arrows,↷,2,Arrows
+Arrows,⇈,2,Arrows
+Arrows,⇌,2,Arrows
+Arrows,⇡,2,Arrows
+Arrows,⇤,2,Arrows
+Arrows,⌁,2,Arrows
+Arrows,➜,2,Arrows
+Arrows,➡,2,Arrows
+Arrows,⤷,2,Arrows
+Arrows,↑︎,1,Arrows
+Arrows,↙,1,Arrows
+Arrows,↛️,1,Arrows
+Arrows,↝,1,Arrows
+Arrows,↠,1,Arrows
+Arrows,↱,1,Arrows
+Arrows,↴,1,Arrows
+Arrows,⇅,1,Arrows
+Arrows,⇍,1,Arrows
+Arrows,⇗,1,Arrows
+Arrows,⇛,1,Arrows
+Arrows,⇾,1,Arrows
+Arrows,➝,1,Arrows
+Arrows,➦,1,Arrows
+Arrows,⥋,1,Arrows
+Arrows,🠺,1,Arrows
+Markdown formatting,**,27550,"Formatting, lists & code"
+Markdown formatting,##,393,"Formatting, lists & code"
+Markdown formatting,---,297,"Formatting, lists & code"
+Markdown formatting,###,282,"Formatting, lists & code"
+Markdown formatting,#,231,"Formatting, lists & code"
+Markdown formatting,_,32,"Formatting, lists & code"
+Markdown formatting,####,9,"Formatting, lists & code"
+Markdown formatting,__,2,"Formatting, lists & code"
+Markdown formatting,~~,2,"Formatting, lists & code"
+Markdown formatting,--------------------,1,"Formatting, lists & code"
+Comparisons & relations,=,13781,Comparisons & relations
+Comparisons & relations,>,3857,Comparisons & relations
+Comparisons & relations,≠,2944,Comparisons & relations
+Comparisons & relations,≈,2044,Comparisons & relations
+Comparisons & relations,≥,1062,Comparisons & relations
+Comparisons & relations,<,936,Comparisons & relations
+Comparisons & relations,≤,439,Comparisons & relations
+Comparisons & relations,≡,172,Comparisons & relations
+Comparisons & relations,≫,167,Comparisons & relations
+Comparisons & relations,∝,65,Comparisons & relations
+Comparisons & relations,≪,52,Comparisons & relations
+Comparisons & relations,∥,37,Comparisons & relations
+Comparisons & relations,⟂,34,Comparisons & relations
+Comparisons & relations,≒,29,Comparisons & relations
+Comparisons & relations,≙,23,Comparisons & relations
+Comparisons & relations,∼,15,Comparisons & relations
+Comparisons & relations,===,8,Comparisons & relations
+Comparisons & relations,≅,8,Comparisons & relations
+Comparisons & relations,≔,7,Comparisons & relations
+Comparisons & relations,≻,7,Comparisons & relations
+Comparisons & relations,~=,4,Comparisons & relations
+Comparisons & relations,≃,4,Comparisons & relations
+Comparisons & relations,≋,4,Comparisons & relations
+Comparisons & relations,≠️,4,Comparisons & relations
+Comparisons & relations,≧,4,Comparisons & relations
+Comparisons & relations,<=,3,Comparisons & relations
+Comparisons & relations,==,3,Comparisons & relations
+Comparisons & relations,>=,3,Comparisons & relations
+Comparisons & relations,∤,3,Comparisons & relations
+Comparisons & relations,≉,3,Comparisons & relations
+Comparisons & relations,≍,3,Comparisons & relations
+Comparisons & relations,≢,3,Comparisons & relations
+Comparisons & relations,≳,3,Comparisons & relations
+Comparisons & relations,∣,2,Comparisons & relations
+Comparisons & relations,≜,2,Comparisons & relations
+Comparisons & relations,∻,1,Comparisons & relations
+Comparisons & relations,∽,1,Comparisons & relations
+Comparisons & relations,≦,1,Comparisons & relations
+Comparisons & relations,≮,1,Comparisons & relations
+Comparisons & relations,≰,1,Comparisons & relations
+Comparisons & relations,≱,1,Comparisons & relations
+Comparisons & relations,≶,1,Comparisons & relations
+Comparisons & relations,≺,1,Comparisons & relations
+Arithmetic & calculus,+,19601,Arithmetic & calculus
+Arithmetic & calculus,×,1204,Arithmetic & calculus
+Arithmetic & calculus,−,287,Arithmetic & calculus
+Arithmetic & calculus,⊕,119,Arithmetic & calculus
+Arithmetic & calculus,∞,47,Arithmetic & calculus
+Arithmetic & calculus,±,46,Arithmetic & calculus
+Arithmetic & calculus,⊘,34,Arithmetic & calculus
+Arithmetic & calculus,√,15,Arithmetic & calculus
+Arithmetic & calculus,⁺,12,Arithmetic & calculus
+Arithmetic & calculus,⁻,10,Arithmetic & calculus
+Arithmetic & calculus,∑,9,Arithmetic & calculus
+Arithmetic & calculus,∂,8,Arithmetic & calculus
+Arithmetic & calculus,⊖,8,Arithmetic & calculus
+Arithmetic & calculus,⊗,8,Arithmetic & calculus
+Arithmetic & calculus,⊙,8,Arithmetic & calculus
+Arithmetic & calculus,÷,7,Arithmetic & calculus
+Arithmetic & calculus,∆,7,Arithmetic & calculus
+Arithmetic & calculus,∫,6,Arithmetic & calculus
+Arithmetic & calculus,✖,5,Arithmetic & calculus
+Arithmetic & calculus,⨯,4,Arithmetic & calculus
+Arithmetic & calculus,∇,3,Arithmetic & calculus
+Arithmetic & calculus,✕,3,Arithmetic & calculus
+Arithmetic & calculus,∘,2,Arithmetic & calculus
+Arithmetic & calculus,⋅,2,Arithmetic & calculus
+Arithmetic & calculus,+/-,1,Arithmetic & calculus
+Arithmetic & calculus,⁄,1,Arithmetic & calculus
+Arithmetic & calculus,₊,1,Arithmetic & calculus
+Arithmetic & calculus,₋,1,Arithmetic & calculus
+Arithmetic & calculus,∏,1,Arithmetic & calculus
+Arithmetic & calculus,∙,1,Arithmetic & calculus
+Arithmetic & calculus,⊚,1,Arithmetic & calculus
+Arithmetic & calculus,⨂,1,Arithmetic & calculus
+Arithmetic & calculus,⨉,1,Arithmetic & calculus
+"Tilde, bar & ampersand",~,3518,"Tilde, bar & ampersand"
+"Tilde, bar & ampersand",|,3351,"Tilde, bar & ampersand"
+"Tilde, bar & ampersand",&,3037,"Tilde, bar & ampersand"
+Currency & percentages,%,3944,Currency & percentages
+Currency & percentages,$,3665,Currency & percentages
+Currency & percentages,£,1220,Currency & percentages
+Currency & percentages,€,276,Currency & percentages
+Currency & percentages,¥,181,Currency & percentages
+Currency & percentages,¢,7,Currency & percentages
+Currency & percentages,㌦,3,Currency & percentages
+Currency & percentages,‰,2,Currency & percentages
+Currency & percentages,₴,1,Currency & percentages
+Currency & percentages,₽,1,Currency & percentages
+List markers,•,2412,"Formatting, lists & code"
+List markers,1.,619,"Formatting, lists & code"
+List markers,2.,617,"Formatting, lists & code"
+List markers,3.,466,"Formatting, lists & code"
+List markers,4.,292,"Formatting, lists & code"
+List markers,5.,181,"Formatting, lists & code"
+List markers,6.,103,"Formatting, lists & code"
+List markers,7.,75,"Formatting, lists & code"
+List markers,8.,52,"Formatting, lists & code"
+List markers,1),50,"Formatting, lists & code"
+List markers,2),50,"Formatting, lists & code"
+List markers,①,41,"Formatting, lists & code"
+List markers,②,39,"Formatting, lists & code"
+List markers,9.,38,"Formatting, lists & code"
+List markers,3),35,"Formatting, lists & code"
+List markers,10.,23,"Formatting, lists & code"
+List markers,11.,20,"Formatting, lists & code"
+List markers,4),20,"Formatting, lists & code"
+List markers,③,17,"Formatting, lists & code"
+List markers,12.,15,"Formatting, lists & code"
+List markers,④,15,"Formatting, lists & code"
+List markers,14.,14,"Formatting, lists & code"
+List markers,15.,13,"Formatting, lists & code"
+List markers,5),13,"Formatting, lists & code"
+List markers,13.,11,"Formatting, lists & code"
+List markers,16.,6,"Formatting, lists & code"
+List markers,17.,6,"Formatting, lists & code"
+List markers,18.,6,"Formatting, lists & code"
+List markers,⑤,6,"Formatting, lists & code"
+List markers,19.,5,"Formatting, lists & code"
+List markers,20.,5,"Formatting, lists & code"
+List markers,6),4,"Formatting, lists & code"
+List markers,⑥,3,"Formatting, lists & code"
+List markers,⑦,2,"Formatting, lists & code"
+List markers,⑧,2,"Formatting, lists & code"
+List markers,⑨,2,"Formatting, lists & code"
+List markers,10),1,"Formatting, lists & code"
+List markers,11),1,"Formatting, lists & code"
+List markers,21.,1,"Formatting, lists & code"
+List markers,22.,1,"Formatting, lists & code"
+List markers,23.,1,"Formatting, lists & code"
+List markers,24.,1,"Formatting, lists & code"
+List markers,25.,1,"Formatting, lists & code"
+List markers,26.,1,"Formatting, lists & code"
+List markers,27.,1,"Formatting, lists & code"
+List markers,28.,1,"Formatting, lists & code"
+List markers,29.,1,"Formatting, lists & code"
+List markers,30.,1,"Formatting, lists & code"
+List markers,7),1,"Formatting, lists & code"
+List markers,8),1,"Formatting, lists & code"
+List markers,9),1,"Formatting, lists & code"
+List markers,⑩,1,"Formatting, lists & code"
+Logic & sets,∈,1186,Logic & sets
+Logic & sets,∧,422,Logic & sets
+Logic & sets,¬,387,Logic & sets
+Logic & sets,∀,213,Logic & sets
+Logic & sets,∵,192,Logic & sets
+Logic & sets,∅,166,Logic & sets
+Logic & sets,∨,130,Logic & sets
+Logic & sets,∉,116,Logic & sets
+Logic & sets,∃,89,Logic & sets
+Logic & sets,⊂,72,Logic & sets
+Logic & sets,⊥,59,Logic & sets
+Logic & sets,⊃,56,Logic & sets
+Logic & sets,∴,46,Logic & sets
+Logic & sets,∄,44,Logic & sets
+Logic & sets,∩,42,Logic & sets
+Logic & sets,∪,31,Logic & sets
+Logic & sets,∋,27,Logic & sets
+Logic & sets,⊨,20,Logic & sets
+Logic & sets,⊢,18,Logic & sets
+Logic & sets,∎,16,Logic & sets
+Logic & sets,⊆,14,Logic & sets
+Logic & sets,⊣,8,Logic & sets
+Logic & sets,⊄,5,Logic & sets
+Logic & sets,⋈,5,Logic & sets
+Logic & sets,⊇,4,Logic & sets
+Logic & sets,⊤,3,Logic & sets
+Logic & sets,⊳,3,Logic & sets
+Logic & sets,⨝,3,Logic & sets
+Logic & sets,∄,2,Logic & sets
+Logic & sets,⊅,2,Logic & sets
+Logic & sets,⊬,2,Logic & sets
+Logic & sets,⋃,2,Logic & sets
+Logic & sets,∌,1,Logic & sets
+Logic & sets,⊒,1,Logic & sets
+Logic & sets,⋂,1,Logic & sets
+Logic & sets,⋐,1,Logic & sets
+Logic & sets,⟝,1,Logic & sets
+Other symbols,♀,647,Other symbols
+Other symbols,♂,401,Other symbols
+Other symbols,✓,242,Other symbols
+Other symbols,°,203,Other symbols
+Other symbols,☠,80,Other symbols
+Other symbols,✗,76,Other symbols
+Other symbols,═,60,Other symbols
+Other symbols,⚠,50,Other symbols
+Other symbols,■,40,Other symbols
+Other symbols,©,39,Other symbols
+Other symbols,☎,27,Other symbols
+Other symbols,✔,23,Other symbols
+Other symbols,★,22,Other symbols
+Other symbols,™,21,Other symbols
+Other symbols,^,20,Other symbols
+Other symbols,℃,20,Other symbols
+Other symbols,│,19,Other symbols
+Other symbols,✝,19,Other symbols
+Other symbols,⚔,15,Other symbols
+Other symbols,✉,14,Other symbols
+Other symbols,⌀,11,Other symbols
+Other symbols,🌶,11,Other symbols
+Other symbols,⏸,10,Other symbols
+Other symbols,├,10,Other symbols
+Other symbols,⚑,9,Other symbols
+Other symbols,─,8,Other symbols
+Other symbols,━,8,Other symbols
+Other symbols,✈,8,Other symbols
+Other symbols,㎡,8,Other symbols
+Other symbols,🇩,8,Other symbols
+Other symbols,¨,7,Other symbols
+Other symbols,®,7,Other symbols
+Other symbols,⏱,7,Other symbols
+Other symbols,►,7,Other symbols
+Other symbols,✂,7,Other symbols
+Other symbols,¯,6,Other symbols
+Other symbols,△,6,Other symbols
+Other symbols,☉,6,Other symbols
+Other symbols,♥,6,Other symbols
+Other symbols,⚖,6,Other symbols
+Other symbols,🇮,6,Other symbols
+Other symbols,🇷,6,Other symbols
+Other symbols,´,5,Other symbols
+Other symbols,Ⓜ,5,Other symbols
+Other symbols,└,5,Other symbols
+Other symbols,▼,5,Other symbols
+Other symbols,☭,5,Other symbols
+Other symbols,☾,5,Other symbols
+Other symbols,⚠︎,5,Other symbols
+Other symbols,⚭,5,Other symbols
+Other symbols,✦,5,Other symbols
+Other symbols,⟡,5,Other symbols
+Other symbols,🇦,5,Other symbols
+Other symbols,🇹,5,Other symbols
+Other symbols,℞,4,Other symbols
+Other symbols,⌫,4,Other symbols
+Other symbols,⏹,4,Other symbols
+Other symbols,◇,4,Other symbols
+Other symbols,⚛,4,Other symbols
+Other symbols,⽇,4,Other symbols
+Other symbols,🇨,4,Other symbols
+Other symbols,🎙,4,Other symbols
+Other symbols,🖼,4,Other symbols
+Other symbols,№,3,Other symbols
+Other symbols,⌖,3,Other symbols
+Other symbols,ⓖ,3,Other symbols
+Other symbols,▶,3,Other symbols
+Other symbols,☪,3,Other symbols
+Other symbols,♂︎,3,Other symbols
+Other symbols,♃,3,Other symbols
+Other symbols,⽅,3,Other symbols
+Other symbols,🇵,3,Other symbols
+Other symbols,🇿,3,Other symbols
+Other symbols,🏴,3,Other symbols
+Other symbols,👁,3,Other symbols
+Other symbols,⋮,2,Other symbols
+Other symbols,▲,2,Other symbols
+Other symbols,○,2,Other symbols
+Other symbols,◎,2,Other symbols
+Other symbols,☒,2,Other symbols
+Other symbols,☓,2,Other symbols
+Other symbols,☢,2,Other symbols
+Other symbols,♄,2,Other symbols
+Other symbols,⚖︎,2,Other symbols
+Other symbols,⚥,2,Other symbols
+Other symbols,⚰,2,Other symbols
+Other symbols,⛓,2,Other symbols
+Other symbols,✈︎,2,Other symbols
+Other symbols,⧖,2,Other symbols
+Other symbols,⽀,2,Other symbols
+Other symbols,🇭,2,Other symbols
+Other symbols,🇰,2,Other symbols
+Other symbols,🇱,2,Other symbols
+Other symbols,🇴,2,Other symbols
+Other symbols,🇶,2,Other symbols
+Other symbols,🇺,2,Other symbols
+Other symbols,🇻,2,Other symbols
+Other symbols,🇼,2,Other symbols
+Other symbols,🏍,2,Other symbols
+Other symbols,🏟,2,Other symbols
+Other symbols,👨,2,Other symbols
+Other symbols,👩,2,Other symbols
+Other symbols,🗓,2,Other symbols
+Other symbols,🗣,2,Other symbols
+Other symbols,🗳,2,Other symbols
+Other symbols,∡,1,Other symbols
+Other symbols,∿,1,Other symbols
+Other symbols,⌇,1,Other symbols
+Other symbols,⌕,1,Other symbols
+Other symbols,⏭,1,Other symbols
+Other symbols,⏮,1,Other symbols
+Other symbols,⏹︎,1,Other symbols
+Other symbols,ⓘ,1,Other symbols
+Other symbols,║,1,Other symbols
+Other symbols,□,1,Other symbols
+Other symbols,▸,1,Other symbols
+Other symbols,◆,1,Other symbols
+Other symbols,◉,1,Other symbols
+Other symbols,●,1,Other symbols
+Other symbols,◯,1,Other symbols
+Other symbols,☀,1,Other symbols
+Other symbols,☂,1,Other symbols
+Other symbols,☆,1,Other symbols
+Other symbols,☏,1,Other symbols
+Other symbols,☑,1,Other symbols
+Other symbols,☮,1,Other symbols
+Other symbols,☮︎,1,Other symbols
+Other symbols,☸,1,Other symbols
+Other symbols,☹,1,Other symbols
+Other symbols,☺,1,Other symbols
+Other symbols,♀︎,1,Other symbols
+Other symbols,♫,1,Other symbols
+Other symbols,⚏,1,Other symbols
+Other symbols,⚒,1,Other symbols
+Other symbols,⚕,1,Other symbols
+Other symbols,⚧,1,Other symbols
+Other symbols,⚲,1,Other symbols
+Other symbols,⛑,1,Other symbols
+Other symbols,⛰,1,Other symbols
+Other symbols,⛸,1,Other symbols
+Other symbols,✍,1,Other symbols
+Other symbols,✘,1,Other symbols
+Other symbols,❄,1,Other symbols
+Other symbols,❤,1,Other symbols
+Other symbols,⼤,1,Other symbols
+Other symbols,⽤,1,Other symbols
+Other symbols,⾏,1,Other symbols
+Other symbols,⾼,1,Other symbols
+Other symbols,㎢,1,Other symbols
+Other symbols,🅲️,1,Other symbols
+Other symbols,🇧,1,Other symbols
+Other symbols,🇳,1,Other symbols
+Other symbols,🇸,1,Other symbols
+Other symbols,🇾,1,Other symbols
+Other symbols,🌡,1,Other symbols
+Other symbols,🌧,1,Other symbols
+Other symbols,🍽,1,Other symbols
+Other symbols,🎖,1,Other symbols
+Other symbols,🏗,1,Other symbols
+Other symbols,🏛,1,Other symbols
+Other symbols,🕊,1,Other symbols
+Other symbols,🗑,1,Other symbols
+Other symbols,🗞,1,Other symbols
+Other symbols,🗺,1,Other symbols
+Other symbols,🛠,1,Other symbols
+Other symbols,🛡,1,Other symbols
+Other symbols,🛢,1,Other symbols
+Other symbols,🛰,1,Other symbols
+"Code spans, blocks & operators",Inline code,735,"Formatting, lists & code"
+"Code spans, blocks & operators",Code block,86,"Formatting, lists & code"
+"Code spans, blocks & operators",%=,42,"Formatting, lists & code"
+"Code spans, blocks & operators",>>,31,"Formatting, lists & code"
+"Code spans, blocks & operators",++,15,"Formatting, lists & code"
+"Code spans, blocks & operators",<<,11,"Formatting, lists & code"
+"Code spans, blocks & operators",||,6,"Formatting, lists & code"
+"Code spans, blocks & operators",+=,3,"Formatting, lists & code"
+"Code spans, blocks & operators",:=,2,"Formatting, lists & code"
+"Code spans, blocks & operators",//,1,"Formatting, lists & code"
+"Code spans, blocks & operators",/=,1,"Formatting, lists & code"
+"Code spans, blocks & operators",>>>,1,"Formatting, lists & code"

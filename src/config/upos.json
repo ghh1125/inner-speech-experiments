@@ -1,0 +1,92 @@
+{
+  "en": {
+    "model": "english-ewt",
+    "file": "en.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "zh": {
+    "model": "chinese-gsdsimp",
+    "file": "zh.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "ja": {
+    "model": "japanese-gsd",
+    "file": "ja.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "fr": {
+    "model": "french-gsd",
+    "file": "fr.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "es": {
+    "model": "spanish-ancora",
+    "file": "es.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "ar": {
+    "model": "arabic-padt",
+    "file": "ar.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "de": {
+    "model": "german-gsd",
+    "file": "de.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "ru": {
+    "model": "russian-syntagrus",
+    "file": "ru.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "pt": {
+    "model": "portuguese-bosque",
+    "file": "pt.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "it": {
+    "model": "italian-isdt",
+    "file": "it.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "ko": {
+    "model": "korean-gsd",
+    "file": "ko.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "nl": {
+    "model": "dutch-alpino",
+    "file": "nl.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "hi": {
+    "model": "hindi-hdtb",
+    "file": "hi.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "el": {
+    "model": "greek-gdt",
+    "file": "el.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "he": {
+    "model": "hebrew-htb",
+    "file": "he.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "tr": {
+    "model": "turkish-imst",
+    "file": "tr.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "id": {
+    "model": "indonesian-gsd",
+    "file": "id.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  },
+  "pl": {
+    "model": "polish-pdb",
+    "file": "pl.udpipe",
+    "revision": "17d6bbfb7f138f9ba2cf04692f15d892becf0246"
+  }
+}

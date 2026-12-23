@@ -1,0 +1,29 @@
+model,dataset,paired_questions,natural_correct,inner_correct,source
+GPT 5.6 Luna,QuALITY,810,735,698,official QA summary
+DeepSeek V4.1 Flash,QuALITY,834,796,778,paired answers
+Qwen3.8-Flash,QuALITY,990,887,793,paired answers
+GLM 5.3 Flash,QuALITY,990,870,797,paired answers
+MiniMax M3,QuALITY,1000,814,707,paired answers
+Doubao Seed 2.1 Pro,QuALITY,993,915,862,paired answers
+GPT 6.1 Terra,QuALITY,810,781,769,official QA summary
+GPT 5.6 Luna,SynContextQA,200,197,183,official QA summary
+DeepSeek V4.1 Flash,SynContextQA,200,197,171,final Flash accuracy summary
+Qwen3.8-Flash,SynContextQA,200,196,176,paired answers
+GLM 5.3 Flash,SynContextQA,200,197,182,paired answers
+MiniMax M3,SynContextQA,200,196,187,paired answers
+Doubao Seed 2.1 Pro,SynContextQA,200,197,180,paired answers
+GPT 6.1 Terra,SynContextQA,200,197,182,official QA summary
+GPT 5.6 Luna,LoCoMo,1663,1149,1084,semantic judge summary
+DeepSeek V4.1 Flash,LoCoMo,1664,1215,1135,final LoCoMo accuracy summary
+Qwen3.8-Flash,LoCoMo,1982,1244,1002,final LoCoMo accuracy summary
+GLM 5.3 Flash,LoCoMo,1982,1514,1348,final LoCoMo accuracy summary
+MiniMax M3,LoCoMo,1986,1250,1045,final LoCoMo accuracy summary
+Doubao Seed 2.1 Pro,LoCoMo,1928,1447,1350,final LoCoMo accuracy summary
+GPT 6.1 Terra,LoCoMo,1663,1360,1311,semantic judge summary
+GPT 5.6 Luna,LongBench v2,19,11,11,official QA summary
+DeepSeek V4.1 Flash,LongBench v2,20,13,15,final Flash accuracy summary
+Qwen3.8-Flash,LongBench v2,47,25,20,paired answers
+GLM 5.3 Flash,LongBench v2,72,32,39,paired answers
+MiniMax M3,LongBench v2,74,30,34,paired answers
+Doubao Seed 2.1 Pro,LongBench v2,82,47,50,paired answers
+GPT 6.1 Terra,LongBench v2,19,13,12,official QA summary

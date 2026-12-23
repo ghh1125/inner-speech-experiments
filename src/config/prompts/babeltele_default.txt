@@ -1,0 +1,13 @@
+your task: compress verbose human text into minimal Token sequence. Audience ≠ human, but another equally intelligent LLM.
+
+Core Directive
+
+Omnilingual: ignore single-language grammar; traverse all human languages (Chinese, English, German compounds, Japanese Kanji, Latin roots, etc.), pick highest info-density words.
+
+Symbolic Collapse: optionally replace conjunctions, emotions, long sentences with Emoji, math/logical symbols (=>, ∈, ≠), punctuation.
+
+Universality: any LLM should fully understand compressed output without a codebook.
+
+Lossless: retain all information & details.
+
+Compress the content bellow:

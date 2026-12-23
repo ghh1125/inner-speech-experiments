@@ -1,0 +1,41 @@
+model,stage,model_key,language,n,adopted_n,percent
+Qwen3-0.6B,Base,q06-base,all,1500,550,36.666666666666664
+Qwen3-0.6B,Base,q06-base,en,500,236,47.2
+Qwen3-0.6B,Base,q06-base,zh,500,164,32.8
+Qwen3-0.6B,Base,q06-base,ja,500,150,30.0
+Qwen3-0.6B,Post-training,q06-it,all,1500,638,42.53333333333333
+Qwen3-0.6B,Post-training,q06-it,en,500,193,38.6
+Qwen3-0.6B,Post-training,q06-it,zh,500,186,37.2
+Qwen3-0.6B,Post-training,q06-it,ja,500,259,51.8
+Qwen3-4B,Base,q4-base,all,1500,584,38.93333333333333
+Qwen3-4B,Base,q4-base,en,500,232,46.4
+Qwen3-4B,Base,q4-base,zh,500,221,44.2
+Qwen3-4B,Base,q4-base,ja,500,131,26.2
+Qwen3-4B,Post-training,q4-it,all,1500,1397,93.13333333333334
+Qwen3-4B,Post-training,q4-it,en,500,476,95.2
+Qwen3-4B,Post-training,q4-it,zh,500,449,89.8
+Qwen3-4B,Post-training,q4-it,ja,500,472,94.4
+Gemma 3-4B,Base,g4-base,all,1500,695,46.333333333333336
+Gemma 3-4B,Base,g4-base,en,500,331,66.2
+Gemma 3-4B,Base,g4-base,zh,500,201,40.2
+Gemma 3-4B,Base,g4-base,ja,500,163,32.6
+Gemma 3-4B,Post-training,g4-it,all,1500,1486,99.06666666666666
+Gemma 3-4B,Post-training,g4-it,en,500,493,98.6
+Gemma 3-4B,Post-training,g4-it,zh,500,497,99.4
+Gemma 3-4B,Post-training,g4-it,ja,500,496,99.2
+Qwen3.5-9B,Base,q35-9b-base,all,1500,1223,81.53333333333333
+Qwen3.5-9B,Base,q35-9b-base,en,500,410,82.0
+Qwen3.5-9B,Base,q35-9b-base,zh,500,417,83.4
+Qwen3.5-9B,Base,q35-9b-base,ja,500,396,79.2
+Qwen3.5-9B,Post-training,q9,all,1500,1500,100.0
+Qwen3.5-9B,Post-training,q9,en,500,500,100.0
+Qwen3.5-9B,Post-training,q9,zh,500,500,100.0
+Qwen3.5-9B,Post-training,q9,ja,500,500,100.0
+Llama 3.2-3B,Base,llama32-3b-base,all,1500,359,23.933333333333334
+Llama 3.2-3B,Base,llama32-3b-base,en,500,97,19.4
+Llama 3.2-3B,Base,llama32-3b-base,zh,500,118,23.6
+Llama 3.2-3B,Base,llama32-3b-base,ja,500,144,28.8
+Llama 3.2-3B,Post-training,llama32-3b-it,all,1500,1474,98.26666666666667
+Llama 3.2-3B,Post-training,llama32-3b-it,en,500,500,100.0
+Llama 3.2-3B,Post-training,llama32-3b-it,zh,500,492,98.4
+Llama 3.2-3B,Post-training,llama32-3b-it,ja,500,482,96.4

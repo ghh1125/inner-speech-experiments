@@ -1,0 +1,81 @@
+{
+  "checkpoints": [
+    "stage-a-12208",
+    "stage-b0-06104",
+    "stage-b-06104",
+    "stage-c-00611"
+  ],
+  "modalities": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "form"
+  ],
+  "concepts": [
+    {
+      "id": "U+1F9CA",
+      "forms": {
+        "en": "ice",
+        "zh": "冰块",
+        "form": "🧊"
+      }
+    },
+    {
+      "id": "U+1F525",
+      "forms": {
+        "en": "fire",
+        "zh": "火焰",
+        "form": "🔥"
+      }
+    },
+    {
+      "id": "U+2600",
+      "forms": {
+        "en": "sun",
+        "zh": "太阳",
+        "form": "☀️"
+      }
+    },
+    {
+      "id": "U+1F315",
+      "forms": {
+        "en": "full moon",
+        "zh": "满月",
+        "form": "🌕"
+      }
+    },
+    {
+      "id": "U+1F408",
+      "forms": {
+        "en": "cat",
+        "zh": "猫",
+        "form": "🐈"
+      }
+    },
+    {
+      "id": "U+1F415",
+      "forms": {
+        "en": "dog",
+        "zh": "狗",
+        "form": "🐕"
+      }
+    },
+    {
+      "id": "U+1F34E",
+      "forms": {
+        "en": "red apple",
+        "zh": "红苹果",
+        "form": "🍎"
+      }
+    },
+    {
+      "id": "U+1F34C",
+      "forms": {
+        "en": "banana",
+        "zh": "香蕉",
+        "form": "🍌"
+      }
+    }
+  ]
+}

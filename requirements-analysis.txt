@@ -1,0 +1,10 @@
+# Offline analyses, figure rendering and the appendix checks (Python 3.10+)
+numpy>=1.24
+pandas>=2.0
+pyarrow>=12
+matplotlib>=3.8
+Pillow>=10
+fonttools>=4.40
+PyMuPDF>=1.24.3
+scipy>=1.10
+httpx>=0.24

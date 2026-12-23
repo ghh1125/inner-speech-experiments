@@ -1,0 +1,29 @@
+{
+  "fasttext_sha256": "7e69ec5451bc261cc7844e49e4792a85d7f09c06789ec800fc4a44aec362764e",
+  "cldr": {
+    "zh": "92389f71659998736530c72d4dcc86e453fe0be170cde5c5ad27094cab2a2de8",
+    "ja": "27b1009d4ca4cb61b68a9e8c52f974629d76d00b95711bd984783bc0f58d3da4",
+    "ko": "1d7007de84c0431f892b3f8c87b24835c8f8474a1711a2406592aaf24f5db72d"
+  },
+  "materials_sha256": "732e1f55cb8079b3ba1779cb4232eeefb6a5299f9934892f9b2df77df3726d35",
+  "languages": [
+    "ar",
+    "de",
+    "el",
+    "es",
+    "fr",
+    "he",
+    "hi",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt",
+    "ru",
+    "sw",
+    "th",
+    "tr",
+    "vi",
+    "zh"
+  ]
+}

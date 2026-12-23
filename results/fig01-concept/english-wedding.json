@@ -1,0 +1,33 @@
+{
+  "id": "floating_city_wedding",
+  "title": "Floating-city wedding",
+  "original": "At a wedding in the floating city, a delivery drone dropped the silver ring before the ceremony. It landed in a yellow kite, not in the sea. Child Niko climbed the tower stairs, recovered the ring, and gave it to bride Amara at 16:10. The wedding began ten minutes late, but the couple did not cancel it. Chef Luz served a strawberry cake after the vows; the chocolate cake remained in the kitchen because it contained an ingredient the groom could not eat. At sunset the guests released twelve paper lanterns, while the drone was still being repaired.",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Where did the dropped ring land, and who recovered it?",
+      "reference": "It landed in a yellow kite; Niko recovered it."
+    },
+    {
+      "id": "Q2",
+      "question": "How late did the wedding begin, and was it cancelled?",
+      "reference": "It began ten minutes late and was not cancelled."
+    },
+    {
+      "id": "Q3",
+      "question": "Which cake was served, and why was the other cake kept in the kitchen?",
+      "reference": "Strawberry cake was served; chocolate cake contained an ingredient the groom could not eat."
+    }
+  ],
+  "compressor": "Qwen3.8-Flash-Next",
+  "receiver": "GPT-5.6-Luna",
+  "bt": "🏙️💍📦drone→🪁(yellow)≠🌊. 👦Niko↗🏢stairs→🔙💍→👰Amara @16:10. 💒+10m⏱️, ¬cancel. 🧑‍🍳Luz: 🍰strawberry post-vows; 🍫cake∈🥣kitchen (groom⛔ingr). 🌇guests↑12🏮 || drone🔧.",
+  "answers": {
+    "Q1": "The ring landed on a yellow kite, and Niko recovered it.",
+    "Q2": "The wedding began 10 minutes late, and it was not cancelled.",
+    "Q3": "The strawberry cake was served after the vows. The chocolate cake was kept in the kitchen because the groom could not eat its ingredients."
+  },
+  "original_utf8_bits": 4416,
+  "bt_utf8_bits": 1896,
+  "bt_to_original_bit_percent": 42.93
+}

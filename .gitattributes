@@ -1,0 +1,7 @@
+# Preserve original source bytes and line endings.
+* -text
+*.gz binary
+*.npz binary
+*.npy binary
+*.parquet binary
+

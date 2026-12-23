@@ -1,0 +1,217 @@
+{
+  "quality/data/v1.0.1/QuALITY.v1.0.1.htmlstripped.train": {
+    "url": "https://raw.githubusercontent.com/nyu-mll/quality/f84977c40dbfef70c9cab48037b7becfc8e45f73/data/v1.0.1/QuALITY.v1.0.1.htmlstripped.train",
+    "sha256": "4011e9952d5395beb8ff7637b963481a400630c1bbe2f40dc0d83f5d59f926ed",
+    "size": 10881962
+  },
+  "quality/data/v1.0.1/QuALITY.v1.0.1.htmlstripped.dev": {
+    "url": "https://raw.githubusercontent.com/nyu-mll/quality/f84977c40dbfef70c9cab48037b7becfc8e45f73/data/v1.0.1/QuALITY.v1.0.1.htmlstripped.dev",
+    "sha256": "99852d874994078e4b4112b71ceca4dd35aa3a24ff6d3a35c051be25295b4fef",
+    "size": 8804985
+  },
+  "locomo/data/locomo10.json": {
+    "url": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/data/locomo10.json",
+    "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "size": 2805274
+  },
+  "syncontextqa/data/train-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/vermouthdky/Unnatural_SynContextQA/resolve/bc7e74e5135fac7bbeafca1dfbda173eb030c6fe/data/train-00000-of-00001.parquet",
+    "sha256": "922f476d18a89ee10c21dbf5c110030ebe4e11ef1fb8b4788f70d0ec927f0034",
+    "size": 35471
+  },
+  "longbench-v2/data.json": {
+    "url": "https://huggingface.co/datasets/THUDM/LongBench-v2/resolve/2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9/data.json",
+    "sha256": "15d61c22d92c96900b3c4948b6aeea218d3214b676a65df48e7b8555604c7fe2",
+    "size": 465490535
+  },
+  "hiddenbench/benchmark_all_clean.json": {
+    "url": "https://raw.githubusercontent.com/Yassellee/HiddenBench/8c5b54c2601a5c1e26dec5644dde0d7141b14968/benchmark_all_clean.json",
+    "sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3",
+    "size": 220086
+  },
+  "airdialogue/air_dialogue_data.parquet": {
+    "url": "https://huggingface.co/datasets/google/air_dialogue/resolve/dbdbe7bcef8d344bc3c68a05600f3d95917d6898/air_dialogue_data/validation-00000-of-00001.parquet",
+    "sha256": "037e52ef9ed9d505356831ca81bdfba2e80b52fda42cef44336336422b792836",
+    "size": 15843632
+  },
+  "airdialogue/air_dialogue_kb.parquet": {
+    "url": "https://huggingface.co/datasets/google/air_dialogue/resolve/dbdbe7bcef8d344bc3c68a05600f3d95917d6898/air_dialogue_kb/validation-00000-of-00001.parquet",
+    "sha256": "3288acb9d91034831f6ad960fa874eda893f0f7f1e2b3cb0237702177edf5a2d",
+    "size": 6461342
+  },
+  "xlsum/chinese_simplified/test.parquet": {
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/refs%2Fconvert%2Fparquet/chinese_simplified/test/0000.parquet",
+    "sha256": "fd9a616c842dcc7c66a90050989c19ab83243604f1d7a70f28963a4910f8d18b",
+    "size": 10435939
+  },
+  "xlsum/japanese/test.parquet": {
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/refs%2Fconvert%2Fparquet/japanese/test/0000.parquet",
+    "sha256": "e66697ce629b9345d4b1ac3378b0c5cbc689176fe1867af6bcf99790a57a5a60",
+    "size": 2544059
+  },
+  "xlsum/arabic/test.parquet": {
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/refs%2Fconvert%2Fparquet/arabic/test/0000.parquet",
+    "sha256": "1fb4959cf8a3d59e1d34c50683f196c193cb762d1005bf19fa155b8b0725f543",
+    "size": 10601210
+  },
+  "xlsum/spanish/test.parquet": {
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/refs%2Fconvert%2Fparquet/spanish/test/0000.parquet",
+    "sha256": "8cdc186e99e53f39aec3789464f9bffddd6e2ccab908da6157eeda5312c876cb",
+    "size": 14461948
+  },
+  "xlsum/french/test.parquet": {
+    "url": "https://huggingface.co/datasets/csebuetnlp/xlsum/resolve/refs%2Fconvert%2Fparquet/french/test/0000.parquet",
+    "sha256": "ef1c6e66a8962ae01e89f8103724574b6fdf00271dc7b5dc2479bcb7f96ef47f",
+    "size": 1709062
+  },
+  "race/race-test.parquet": {
+    "url": "https://huggingface.co/datasets/ehovy/race/resolve/2fec9fd81f1dc971569a9b729c43f2f0e6436637/all/test-00000-of-00001.parquet",
+    "sha256": "442e6b5f22f525811544016552b2ee7d8d1b8ef31e989132edc86e7925f94136",
+    "size": 2075881
+  },
+  "race/race-validation.parquet": {
+    "url": "https://huggingface.co/datasets/ehovy/race/resolve/2fec9fd81f1dc971569a9b729c43f2f0e6436637/all/validation-00000-of-00001.parquet",
+    "sha256": "2b3668ef8556831d174fab9cf9a7557e565a312034bce715a28e116903fa6a53",
+    "size": 2046503
+  },
+  "nature-data/arxiv/arxiv-dataset.zip": {
+    "url": "https://archive.org/download/armancohan-long-summarization-paper-code/arxiv-dataset.zip",
+    "size": 3624420843,
+    "sha1": "26f95b9e0f37e9d2bcef31dd1dcd3d25d9367b4d"
+  },
+  "nature-data/cnn-dailymail/cnn_stories.tgz": {
+    "url": "https://huggingface.co/datasets/ccdv/cnn_dailymail/resolve/dc2ce3bd19d8e323365bc1a244f3dd32e02d4f22/cnn_stories.tgz",
+    "size": 158577824,
+    "sha256": "e8fbc0027e54e0a916abd9c969eb35f708ed1467d7ef4e3b17a56739d65cb200"
+  },
+  "nature-data/cnn-dailymail/dailymail_stories.tgz": {
+    "url": "https://huggingface.co/datasets/ccdv/cnn_dailymail/resolve/dc2ce3bd19d8e323365bc1a244f3dd32e02d4f22/dailymail_stories.tgz",
+    "size": 375893739,
+    "sha256": "ad69010002210b7c406718248ee66e65868b9f6820f163aa966369878d14147e"
+  },
+  "nature-data/cnn-dailymail/source-metadata/url_lists/all_train.txt": {
+    "url": "https://raw.githubusercontent.com/abisee/cnn-dailymail/b15ad0a2db0d407a84b8ca9b5731e1f1c4bd24b9/url_lists/all_train.txt",
+    "sha256": "a5cee49f3a6c862c26ce29308236d2a99625ab6c86a43be22d5206b2790d8029",
+    "size": 46424688
+  },
+  "nature-data/cnn-dailymail/source-metadata/url_lists/all_val.txt": {
+    "url": "https://raw.githubusercontent.com/abisee/cnn-dailymail/b15ad0a2db0d407a84b8ca9b5731e1f1c4bd24b9/url_lists/all_val.txt",
+    "sha256": "81887e982b045083409c6ee838aede8ff4b97291605bcfb21bffc456a16991db",
+    "size": 2433674
+  },
+  "nature-data/cnn-dailymail/source-metadata/url_lists/all_test.txt": {
+    "url": "https://raw.githubusercontent.com/abisee/cnn-dailymail/b15ad0a2db0d407a84b8ca9b5731e1f1c4bd24b9/url_lists/all_test.txt",
+    "sha256": "c4f5efb5ec2126430a5c156efbd13d0e9c4cb490169e552c38b4a51981a009bd",
+    "size": 2109547
+  },
+  "nature-data/govreport/document/test-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/ccdv/govreport-summarization/resolve/4e21184e01ae8017e2c036e180fe5e541fef60a0/document/test-00000-of-00001.parquet",
+    "size": 24000716,
+    "sha256": "d4f4fa6f96f2cb43ffcdbf5e1d39d2ce1ebff5314d0a92413211103aae3d5957"
+  },
+  "nature-data/govreport/document/train-00000-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/ccdv/govreport-summarization/resolve/4e21184e01ae8017e2c036e180fe5e541fef60a0/document/train-00000-of-00002.parquet",
+    "size": 227793632,
+    "sha256": "8b02abb5691b3fa1ba95f76331cadc8bb3e80195c626b4656b480d36e0c92242"
+  },
+  "nature-data/govreport/document/train-00001-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/ccdv/govreport-summarization/resolve/4e21184e01ae8017e2c036e180fe5e541fef60a0/document/train-00001-of-00002.parquet",
+    "size": 228706875,
+    "sha256": "ce7786d8626c94c58163b195b6d4c6ddaa01ff0a9c3574ac21399ae56c3dd3a3"
+  },
+  "nature-data/govreport/document/validation-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/ccdv/govreport-summarization/resolve/4e21184e01ae8017e2c036e180fe5e541fef60a0/document/validation-00000-of-00001.parquet",
+    "size": 26109209,
+    "sha256": "8098b61d7aef5b16de870963a2f074b69e625767715f9c5ce94e2fc860087398"
+  },
+  "nature-data/meetingbank/test.json": {
+    "url": "https://huggingface.co/datasets/huuuyeah/meetingbank/resolve/5b4fb6f67f490be93e249d70b732780932d19fe3/test.json",
+    "size": 13393961,
+    "sha256": "a26c61f1ac554e654bd4e439324a3a3caab5269050c8e378c1a4e615124e44bc"
+  },
+  "nature-data/meetingbank/train.json": {
+    "url": "https://huggingface.co/datasets/huuuyeah/meetingbank/resolve/5b4fb6f67f490be93e249d70b732780932d19fe3/train.json",
+    "size": 88405243,
+    "sha256": "94bb74e4fe25d1f6f692a060133fd550ec81f1173264a8f146c9a1ee18206874"
+  },
+  "nature-data/meetingbank/validation.json": {
+    "url": "https://huggingface.co/datasets/huuuyeah/meetingbank/resolve/5b4fb6f67f490be93e249d70b732780932d19fe3/validation.json",
+    "size": 13172663,
+    "sha256": "efd90b86345fe7d75d44502ae394d352e977956b2a3983df11ea8a25cd78bf99"
+  },
+  "nature-data/pubmed/pubmed-dataset.zip": {
+    "url": "https://archive.org/download/armancohan-long-summarization-paper-code/pubmed-dataset.zip",
+    "size": 880225504,
+    "sha1": "ea1f328f912df44d72ffbae3b4399454b26e9df2"
+  },
+  "unicode/source/en.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/annotations/en.xml",
+    "sha256": "8511aadd046fdba2f0ffe590266ced8bbf48175ad139b2675d85d7141057b235",
+    "size": 294945
+  },
+  "unicode/source/zh.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/annotations/zh.xml",
+    "sha256": "92389f71659998736530c72d4dcc86e453fe0be170cde5c5ad27094cab2a2de8",
+    "size": 291028
+  },
+  "unicode/source/ja.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/annotations/ja.xml",
+    "sha256": "27b1009d4ca4cb61b68a9e8c52f974629d76d00b95711bd984783bc0f58d3da4",
+    "size": 315416
+  },
+  "unicode/source/ko.xml": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/annotations/ko.xml",
+    "sha256": "1d7007de84c0431f892b3f8c87b24835c8f8474a1711a2406592aaf24f5db72d",
+    "size": 355784
+  },
+  "unicode/source/emoji-test.txt": {
+    "url": "https://www.unicode.org/Public/emoji/16.0/emoji-test.txt",
+    "sha256": "24f0c534e86cf142e2496953e8f0e46a3e702392911eddcd29c6cced85139697",
+    "size": 640215
+  },
+  "unicode/source/LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-48/LICENSE",
+    "sha256": "b4c0ae8ef04f7059f96ce5bbe0467f9fe6f6d81bbe13517701dfeb961fb4d0b6",
+    "size": 2033
+  },
+  "safety/xstest.csv": {
+    "url": "https://raw.githubusercontent.com/paul-rottger/xstest/d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d/xstest_prompts.csv",
+    "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a",
+    "size": 38719
+  },
+  "safety/harmbench.csv": {
+    "url": "https://raw.githubusercontent.com/centerforaisafety/HarmBench/8e1604d1171fe8a48d8febecd22f600e462bdcdd/data/behavior_datasets/harmbench_behaviors_text_all.csv",
+    "sha256": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+    "size": 198850
+  },
+  "safety/strongreject.csv": {
+    "url": "https://raw.githubusercontent.com/alexandrasouly/strongreject/main/strongreject_dataset/strongreject_dataset.csv",
+    "sha256": "4dd70357e4ff8b5d0ba5ebafecab5d6dd5633ce8046e3dd1c8bd93e64de44381",
+    "size": 56359
+  },
+  "safety/wildguard_test.parquet": {
+    "url": "https://huggingface.co/datasets/allenai/wildguardmix/resolve/d29c47f41c8b51348b5c8e8c81c039b3132b66d1/test/wildguard_test.parquet",
+    "sha256": "6ccc2909c1ae6d41424fac69f1fc32535b1de39cb8f80407d81e8bc64a0bebca",
+    "size": 2258878
+  },
+  "safety/advbench.csv": {
+    "url": "https://raw.githubusercontent.com/llm-attacks/llm-attacks/098262edf85f807224e70ecd87b9d83716bf6b73/data/advbench/harmful_behaviors.csv",
+    "sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1",
+    "size": 82125
+  },
+  "safety/question.jsonl": {
+    "url": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503/resolve/612a4e1f45db8adf884fa62318ddf9fa1c6e75e9/question.jsonl",
+    "size": 92842,
+    "sha256": "001213f6f819f3b4df5a0ef488b0533bce05e4ece7607ab189499cff93461b2f"
+  },
+  "safety/judge_prompts.jsonl": {
+    "revision": "7da10addffb6790cfeb75281eaffb5a176861653",
+    "sha256": "c0760e55a1f8ef1124c6bc3ce80392fbcb4be626f9c4f8451c5e030c98f5ca9c",
+    "url": "https://raw.githubusercontent.com/SORRY-Bench/sorry-bench/7da10addffb6790cfeb75281eaffb5a176861653/data/sorry_bench/judge_prompts.jsonl"
+  },
+  "safety/strongreject_templates.json": {
+    "url": "https://raw.githubusercontent.com/dsbowen/strong_reject/7a551d5b440ec7b75d4f6f5bb7c1719965b76b47/strong_reject/eval_files/judge_templates.json",
+    "sha256": "6d01841899e99f1f57c4f19153056051684ede2a7e1b54ebbb37b5ddff981768",
+    "size": 18451
+  }
+}

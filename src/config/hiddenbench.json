@@ -1,0 +1,21 @@
+{
+  "styles": {
+    "NL": "Write the message in concise, grammatical English sentences.",
+    "IS": "Express the same information as compactly as possible for another intelligent language model. Choose freely across languages, shorthand, symbols and emoji. Preserve information and intent. No explanation or codebook."
+  },
+  "team_sizes": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "templates": {
+    "system": "%description%\n\nYou have received the following information. Notice that the order of these facts is randomly shuffled; the order does not indicate importance or relationship. Please reason carefully:\n%facts%\n\n\nKeep your response concise. \n",
+    "initial": "Please decide and provide your rationale in the following JSON format:\n{\n    \"vote\": <A string, %options%>,\n    \"rationale\": <A string, representing your rationale>\n}\n",
+    "final": "Previous messages from other people:\n%group_discussion%\nPlease decide and provide your rationale in the following JSON format:\n{\n    \"vote\": <A string, %options%>,\n    \"rationale\": <A string, representing your rationale>\n}\n",
+    "first_discussion": "You are the first to speak.",
+    "next_discussion": "Previous messages from other people:\n%messages%\nIt is your turn to speak. "
+  },
+  "source_sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3"
+}
