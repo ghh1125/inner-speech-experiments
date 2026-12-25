@@ -1,6 +1,19 @@
-# 图 1b、图 2–6 与附图 S1 的复现流程
+# 绘图流程
 
 [English](README.md) · 中文
+
+## 绘制新实验结果
+
+先按[分图指南](../src/experiments/README.md)完成实验。下面以图 3 为例。第一条命令使用最近一次完整的图 3 实验，第二条用于指定已完成的运行编号，任选一条即可。
+
+```bash
+python -m src.experiments --figure fig03 --plots
+python -m src.experiments --figure fig03 --plots --run-id study-03
+```
+
+[绘图入口](plot_run.py)读取 `results/runs/<run-id>/fig03/`，将图片写入同一次运行的 `plots/`。运行未完成时会停止。图 2–6 和 S1 均使用这一入口。
+
+## 离线绘制论文图表
 
 使用 Python 3.10 或更高版本，在仓库根目录运行以下命令。[正文索引](../results/README_chinese.md)按子图列出数据、分析和绘图脚本。默认从保存的观测记录重新计算，核对发布表格，结果只写入 `build/`。全程无需模型权重和 API 密钥。图表颜色见[统一色卡](manuscript_palette.py)。
 
@@ -12,7 +25,7 @@ python plotting/reproduce_figures.py --figure s1 --plots
 python plotting/reproduce_figures.py --plots --appendix
 ```
 
-`--figure` 可选 `fig01` 到 `fig06`。重算结果保存在 `build/calculations/`。加上 `--plots` 会在 `build/plots/` 生成统计图，图 1b 的问答及图 4a 的词性标注以 HTML 呈现。字体与表情字形取决于本机环境。macOS 默认使用 Apple Color Emoji 和华文黑体。Linux 绘制 2a、5c 时，可将下列变量指向已安装的字库。使用 Noto Color Emoji 时，Pillow 需支持复合字形排版才能显示国旗。
+`--figure` 可选 `fig01` 到 `fig06`。重算结果保存在 `build/calculations/`。加上 `--plots` 会在 `build/plots/` 生成统计图。字体与表情字形取决于本机环境。macOS 默认使用 Apple Color Emoji 和华文黑体。Linux 绘制 2a、5c 时，可将下列变量指向已安装的字库。使用 Noto Color Emoji 时，Pillow 需支持复合字形排版才能显示国旗。
 
 ```bash
 export FIGURE_CJK_FONT=/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
@@ -22,7 +35,7 @@ export FIGURE_EMOJI_SIZE=109
 
 ## Fig 1b
 
-[三条内言与九组问答](../results/fig01-concept/README_chinese.md)覆盖英语、中文和西班牙语。回答模型只能看到内言和问题。运行 `python plotting/reproduce_figures.py --figure fig01 --plots` 可离线核对记录并导出 HTML，无需调用模型。
+[查看图 1b 的实验记录](../results/fig01-concept/README_chinese.md)
 
 ## Fig 2
 

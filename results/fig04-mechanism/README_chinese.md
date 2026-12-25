@@ -1,6 +1,6 @@
 # 图 4 · 词类变化与信息保留
 
-[English](README.md) · 中文
+[English](README.md) · 中文 · [创建环境、下载数据、运行实验和绘图](../../src/experiments/README.md#figure-4)
 
 图 4a 是词性标注示例。示例中的计数不参与图 4b–d 的统计。
 
@@ -15,7 +15,7 @@
 | 4c | 信息单元相对数量、密度与原文平均长度 | [relative-references.csv](relative-references.csv) | [summarize_mechanism.py](../../src/experiments/fig04_mechanism/summarize_mechanism.py) | [plot_mechanism.py](../../plotting/fig04-mechanism/plot_mechanism.py) |
 | 4d | 信息单元与问题的相似度分布 | [quartiles.csv](minilm/quartiles.csv) | [summarize_mechanism.py](../../src/experiments/fig04_mechanism/summarize_mechanism.py) | [plot_similarity_distributions.py](../../plotting/fig04-mechanism/plot_similarity_distributions.py) |
 
-[复现流程](../../plotting/README_chinese.md#fig-4) · [补充结果](../appendix/README_chinese.md)
+[离线复核论文结果](../../plotting/README_chinese.md#fig-4) · [补充结果](../appendix/README_chinese.md)
 
 ```bash
 python plotting/reproduce_figures.py --figure fig04 --plots

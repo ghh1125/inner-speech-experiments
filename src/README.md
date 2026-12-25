@@ -49,18 +49,10 @@ src/
 
 ## Run from the repository root
 
-Preview the experiment plan without downloading data or calling models.
+Choose the four-step instructions for [Figure 2](experiments/README.md#figure-2), [Figure 3](experiments/README.md#figure-3), [Figure 4](experiments/README.md#figure-4), [Figure 5](experiments/README.md#figure-5), [Figure 6](experiments/README.md#figure-6-on-a-local-gpu) or [S1](experiments/README.md#figure-s1).
+
+The runner saves measurements under `results/runs/<run-id>/`. After a run finishes, the [plotter](../plotting/plot_run.py) reads that directory and saves the figures under `plots/`. Preview any plan without downloading data or running a model.
 
 ```bash
 python -m src.experiments --figure all
-python -m src.experiments --figure fig03
 ```
-
-After installing the [analysis dependencies](../requirements-analysis.txt), verify the published files and redraw a single figure offline.
-
-```bash
-python src/verify_results.py
-python -m src.experiments --offline --figure fig02 --plots
-```
-
-Use `--figure fig01` to view the recorded exchanges in Figure 1b. The [Figure 2 walkthrough](../results/fig02-composition/README.md#reproduce-figure-2) also covers generating new results from public articles.

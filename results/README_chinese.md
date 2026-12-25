@@ -4,6 +4,8 @@
 
 [复现流程](../plotting/README_chinese.md) · [补充结果](appendix/README_chinese.md) · [子图索引](panels.csv)
 
+新实验请按[分图流程](../src/experiments/README.md)运行。默认表格和图片都在 `results/runs/<run-id>/`，下方链接为论文数据。
+
 ## [图 1b · 多语言输入与跨模型理解](fig01-concept/README_chinese.md)
 
 | 子图 | 实验 | 数据 | 分析代码 | 绘图代码 |

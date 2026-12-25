@@ -1,6 +1,6 @@
 # 图 5 · 训练阶段与表征变化
 
-[English](README.md) · 中文
+[English](README.md) · 中文 · [创建环境、下载数据、运行实验和绘图](../../src/experiments/README.md#figure-5)
 
 训练阶段的[逐条指标](training/)保留终止状态和输出摘要值。另有[概念选择](representation-selection.json)、[新闻配对标签](posttraining-news-extension/paired-article-labels.csv)、[阅读题记录](semantic-reading/semantic-items.csv)、[独立写作样本](semantic-reading/adoption-articles.csv)和[相关分析](semantic-reading/relationship.json)。图 5d、5e 的十个检查点一致。
 
@@ -14,7 +14,7 @@
 | 5d | 后训练前后的生成倾向 | [figure-source-data.csv](posttraining-news-extension/figure-source-data.csv) | [summarize_training.py](../../src/experiments/fig05_formation/summarize_training.py) | [plot_posttraining_pairs.py](../../plotting/fig05-formation/plot_posttraining_pairs.py) |
 | 5e | 语义理解与生成倾向的关系 | [figure-source-data.csv](semantic-reading/figure-source-data.csv) | [analyze_semantic_pairs.py](../../src/experiments/fig05_formation/analyze_semantic_pairs.py) | [plot_posttraining_pairs.py](../../plotting/fig05-formation/plot_posttraining_pairs.py) |
 
-[复现流程](../../plotting/README_chinese.md#fig-5) · [补充结果](../appendix/README_chinese.md)
+[离线复核论文结果](../../plotting/README_chinese.md#fig-5) · [补充结果](../appendix/README_chinese.md)
 
 ```bash
 python plotting/reproduce_figures.py --figure fig05 --plots

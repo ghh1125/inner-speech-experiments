@@ -1,6 +1,6 @@
 # Figure 3 · Task performance and communication
 
-English · [中文](README_chinese.md)
+English · [中文](README_chinese.md) · [Set up Conda, download the data, run Python and plot the results](../../src/experiments/README.md#figure-3)
 
 Panel 3a pairs answers within a model and dataset. See [absolute rates](qa-and-retention.csv), [correct answer counts](qa-counts.csv) and [15 aggregate inputs](qa-summary-inputs.csv). Panel 3b has [length-bin medians](length-bin-medians.csv). Panel 3c uses [paired usage](reasoning-per-question.csv). Panels 3d and 3e provide [team ballots and token counts](hiddenbench/teams.jsonl.gz) and [dialogue measurements](cross-model/dialogues.csv).
 
@@ -16,7 +16,7 @@ The [paired counts](qa-paired-counts.csv) show how often both conditions were co
 | 3d | Same-model scaling on HiddenBench | [summary.csv](hiddenbench/summary.csv) | [summarize_agents.py](../../src/experiments/fig03_utility/summarize_agents.py) | [plot_hiddenbench.py](../../plotting/fig03-utility/plot_hiddenbench.py) |
 | 3e | Cross-model communication | [summary.csv](cross-model/summary.csv) | [summarize_agents.py](../../src/experiments/fig03_utility/summarize_agents.py) | [plot_cross_model.py](../../plotting/fig03-utility/plot_cross_model.py) |
 
-[Reproduction guide](../../plotting/README.md#fig-3) · [Supplement](../appendix/README.md)
+[Published figures offline](../../plotting/README.md#fig-3) · [Supplement](../appendix/README.md)
 
 ```bash
 python plotting/reproduce_figures.py --figure fig03 --plots

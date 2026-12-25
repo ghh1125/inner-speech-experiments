@@ -34,6 +34,7 @@ PANELS = {
     for r in rows(ROOT / "results/panels.csv")
     if r["panel"] != "S1"
 }
+RUNS = ROOT / "results/runs"
 DISPLAY_ONLY = {"1b", "4a"}
 RESOURCES = {
     "1b": "recorded cross-model answers, offline only",
@@ -99,10 +100,10 @@ def parser():
     )
     p.add_argument(
         "--plots", action="store_true",
-        help="Render --offline results, or Figure 2 from --execute or a completed --run-id",
+        help="Render the latest fresh run for the selection, an explicit --run-id, or --offline records",
     )
     p.add_argument("--appendix", action="store_true", help="Include Figure S1 in --offline mode")
-    p.add_argument("--run-id", help="New run name, or the same name to resume in build/reruns/")
+    p.add_argument("--run-id", help="New run name, or the same name to resume in results/runs/")
     p.add_argument(
         "--limit", type=positive, help="Smoke run. Cap cases within each cell. Not a paper estimate."
     )
@@ -153,11 +154,9 @@ def parser():
 
 
 def select(args):
-    require(
-        args.figure != "s1" or args.offline,
-        "Use --offline --figure s1 for published results. Fresh --panel 2c also computes S1.",
-    )
     wanted = [p for p in PANELS if args.figure == "all" or args.figure == "fig0" + p[0]]
+    if args.figure == "s1" and not args.offline:
+        wanted = ["2c"]
     if args.panel:
         require(set(args.panel) <= set(wanted), "A panel is outside --figure")
         wanted = [p for p in wanted if p in args.panel]
@@ -183,16 +182,18 @@ def select(args):
     require("3d" in wanted or args.max_agents == 64, "--max-agents applies to 3d")
     require(not args.appendix or args.offline, "--appendix applies to --offline only")
     if args.plots and not args.offline:
-        require(
-            args.figure == "fig02" and not args.panel and not args.prepare,
-            "Use --offline --plots for published figures. Fresh plots require --figure fig02 and all four panels.",
-        )
-        if not (args.execute or args.check):
-            require(args.run_id, "Specify a completed --run-id or use --offline for the published Figure 2.")
-            require(
-                not (args.limit or args.model or args.max_calls),
-                "Replotting uses all observations in the named run. Remove the sampling and call options.",
-            )
+        require(not args.prepare, "Prepare the inputs first, then run the experiment and plot it.")
+        require(set(wanted) - DISPLAY_ONLY, "Use --offline --plots for recorded examples.")
+        group2 = {p for p in wanted if p.startswith("2")}
+        require(not group2 or args.figure == "s1" or len(group2) == 4,
+                "Plot all four panels with --figure fig02 or use --figure s1 for the 2c heatmap.")
+        filtered = args.limit or args.model or args.dataset or args.max_agents != 64
+        if args.execute or args.check:
+            require(not filtered or len(group2) == len(wanted) == 4,
+                    "This plot needs the complete cohort. Omit --plots for a filtered test.")
+        else:
+            require(not (filtered or args.max_calls),
+                    "Replotting reads the completed run. Remove sampling and call options.")
     require(
         not args.offline
         or not (
@@ -207,6 +208,40 @@ def select(args):
         "Published offline analyses run by figure. Remove fresh-run options.",
     )
     return wanted
+
+
+def selection_key(panels):
+    return "-".join(p for p in panels if p not in DISPLAY_ONLY)
+
+
+def run_path(name):
+    require(isinstance(name, str) and re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{0,95}", name),
+            "--run-id must be a simple directory name")
+    return RUNS / name
+
+
+def plot_input(args, panels):
+    if args.run_id:
+        return run_path(args.run_id)
+    index = RUNS / ".latest" / (selection_key(panels) + ".json")
+    require(index.is_file(), "No fresh run for this selection. Run --execute first, specify --run-id, "
+            "or use --offline for the published records.")
+    return run_path(read(index)["run_id"])
+
+
+def remember_run(ctx, identity):
+    # A small test must never silently replace the full figure. An unfinished
+    # run stays selected so a failed restart cannot show an older plot.
+    if identity["subset"]:
+        return
+    panels = [p for p in ctx.panels if p not in DISPLAY_ONLY]
+    keys = {selection_key(panels), *panels}
+    for number in {p[0] for p in panels}:
+        group = [p for p in PANELS if p[0] == number and p not in DISPLAY_ONLY]
+        if set(group) <= set(panels):
+            keys.add(selection_key(group))
+    for key in keys:
+        dump(RUNS / ".latest" / (key + ".json"), {"run_id": ctx.run_id})
 
 
 class Context:
@@ -225,11 +260,7 @@ class Context:
             "Invalid route configuration",
         )
         self.run_id = args.run_id or datetime.now(timezone.utc).strftime("run-%Y%m%dT%H%M%S%fZ")
-        require(
-            re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{0,95}", self.run_id),
-            "--run-id must be a simple directory name",
-        )
-        self.run = ROOT / "build/reruns" / self.run_id
+        self.run = run_path(self.run_id)
         self.client = Client(
             self.run,
             self.config_data,
@@ -412,6 +443,7 @@ def execute(ctx, jobs):
 
     try:
         report("running")
+        remember_run(ctx, identity)
         for job in jobs:
             print(f"Running {job.panels}  {job.description}", flush=True)
             done[job.panels] = job.run()
@@ -440,27 +472,24 @@ def main(argv=None):
                 "Plan only. Use --prepare for public inputs, --check for prerequisites, --execute for fresh inference."
             )
             return 0
-        ctx = Context(args, panels)
         if args.plots:
-            fig2 = module("plot_fig02_run", ROOT / "plotting/fig02-composition/plot_run.py")
+            plots = module("fresh_plots", ROOT / "plotting/plot_run.py")
             if not (args.execute or args.check):
-                fig2.render(ctx.run)
+                plots.render(plot_input(args, panels), panels, appendix=args.figure == "s1")
                 return 0
-            fig2.check_plotting()
+            plots.check_plotting(panels)
+        ctx = Context(args, panels)
         if args.prepare:
             from .resources import prepare
 
             prepare(ctx)
             return 0
-        for p in panels:
-            if p in DISPLAY_ONLY:
-                print(f"{p} uses saved examples. See --offline --plots.")
         jobs = validate(ctx)
         if args.execute and jobs:
             os.umask(0o077)
             execute(ctx, jobs)
             if args.plots:
-                fig2.render(ctx.run)
+                plots.render(ctx.run, panels, appendix=args.figure == "s1")
         elif args.check:
             print("Local inputs checked. No paid or GPU inference performed.")
         return 0

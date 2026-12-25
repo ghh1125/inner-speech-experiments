@@ -23,7 +23,8 @@ def released_files():
         data = subprocess.check_output(["git", "ls-files", "-z", "--", "results"], cwd=ROOT)
         paths = [p for p in data.decode().split("\0") if p]
     else:
-        paths = [p.relative_to(ROOT).as_posix() for p in (ROOT / "results").rglob("*") if p.is_file()]
+        paths = [p.relative_to(ROOT).as_posix() for p in (ROOT / "results").rglob("*")
+                 if p.is_file() and not p.is_relative_to(ROOT / "results/runs")]
     return {p for p in paths if not p.endswith(".md") and p != "results/panels.csv"}
 
 

@@ -15,7 +15,8 @@ inner-speech-experiments/
 │   ├── generation/         # Inner-speech generation
 │   ├── evaluation/         # QA scoring
 │   └── linguistics/        # Word classes and semantic analysis
-├── results/                # Published measurements and figures
+├── results/                # Published results and local runs
+│   ├── runs/               # Fresh measurements and plots, ignored by Git
 │   ├── panels.csv          # Data, analysis and plotting script for each panel
 │   ├── fig01-concept/      # Figure 1b cross-model exchanges
 │   ├── fig02-composition/
@@ -26,6 +27,7 @@ inner-speech-experiments/
 │   └── appendix/           # Figure S1
 └── plotting/               # Figure scripts and shared colors
     ├── README.md           # Plotting instructions
+    ├── plot_run.py         # Plot a new run
     └── reproduce_figures.py
 ```
 
@@ -33,45 +35,42 @@ inner-speech-experiments/
 
 [Dataset downloads](src/experiments/resources.py) · [Model training](src/experiments/fig05_formation/foundation/) · [QA scoring](src/evaluation/qa.py) · [Safety evaluation](src/experiments/fig06_safety/)
 
-Run commands from the repository root. Preview the experiment plan without downloading data or making model calls.
+Choose a figure for the [step-by-step instructions](src/experiments/README.md#run-from-scratch). Each guide covers Conda setup, dataset downloads, Python execution and plotting.
+
+| Commands | Experiment | Requirements |
+| --- | --- | --- |
+| [Figure 2](src/experiments/README.md#figure-2) | Languages, emoji and symbols | Model APIs and fastText |
+| [Figure 3](src/experiments/README.md#figure-3) | QA, compression, reasoning and multi-agent communication | Model APIs and a LoCoMo judge endpoint |
+| [Figure 4](src/experiments/README.md#figure-4) | Word classes, reference density and semantic similarity | Model APIs, UDPipe, Stanza and MiniLM |
+| [Figure 5](src/experiments/README.md#figure-5) | Training, representations and post-training | Linux and CUDA |
+| [Figure 6](src/experiments/README.md#figure-6-on-a-local-gpu) | Defense, attack success and judge agreement | Linux, CUDA and authorized datasets and weights |
+| [Figure S1](src/experiments/README.md#figure-s1) | Character shares across six languages | Reuse the Figure 2c run |
+
+### Figure 2 example
+
+Run from the repository root after setting up the [model routes and fonts](src/experiments/README.md#run-from-scratch). **The `--execute` step makes billable requests.**
 
 ```bash
-python -m src.experiments --figure all
+# 1. Create the environment
+conda create -n inner-fig02 python=3.11 -y
+conda activate inner-fig02
+python -m pip install -r src/experiments/fig02_composition/requirements.txt
+
+# 2. Download the data
+python -m src.experiments --figure fig02 --prepare --with-weights
+
+# 3. Run the experiment
+python -m src.experiments --figure fig02 --check --plots
+python -m src.experiments --figure fig02 --execute
+
+# 4. Plot the new results
+python -m src.experiments --figure fig02 --plots
 ```
 
-Follow the [setup and execution guide](src/experiments/README.md#run-from-scratch) to install dependencies and configure models. Use `--prepare` to download inputs, `--check` to check prerequisites and `--execute` to run the selected experiment. Add `--train` to train the models for panels 5a–c. Full runs require GPU resources and may incur API charges.
+New measurements go to `results/runs/<run-id>/fig02/`. The plots go to `results/runs/<run-id>/plots/`. By default, `--plots` selects the latest matching run and checks that it finished. Use `--run-id` to [choose another run](src/experiments/README.md#full-runs).
 
-The [Figure 2 walkthrough](results/fig02-composition/README.md#reproduce-figure-2) covers downloading CNN/DailyMail and XL-Sum, running the models and plotting 2a–d from your own run.
-
-## Results
+## Published results
 
 [Figure 1b](results/fig01-concept/) · [Figure 2](results/fig02-composition/) · [Figure 3](results/fig03-utility/) · [Figure 4](results/fig04-mechanism/) · [Figure 5](results/fig05-formation/) · [Figure 6](results/fig06-safety/) · [Figure S1](results/appendix/)
 
-The [panel index](results/panels.csv) links 21 main panels and Figure S1 to their data and code. Figure 1b uses recorded exchanges. Figure 4a is an annotated example.
-
-## Redraw the figures
-
-With Python 3.10 or later, rebuild the tables and plots from the published results offline.
-
-```bash
-python -m pip install -r requirements-analysis.txt
-python -m src.experiments --offline --plots --appendix
-```
-
-Tables go to `build/calculations/` and figures to `build/plots/`. See the [plotting guide](plotting/README.md) for font settings and commands for individual figures.
-
-### Run one figure
-
-After installing the dependencies above, run any one of these commands. Each command checks the released records, regenerates the selected panels and prints their file paths. The hand-drawn illustration in Figure 1a is outside this release.
-
-```bash
-python -m src.experiments --offline --plots --figure fig01  # 1b
-python -m src.experiments --offline --plots --figure fig02  # 2a–d
-python -m src.experiments --offline --plots --figure fig03  # 3a–e
-python -m src.experiments --offline --plots --figure fig04  # 4a–d
-python -m src.experiments --offline --plots --figure fig05  # 5a–e
-python -m src.experiments --offline --plots --figure fig06  # 6a–b
-python -m src.experiments --offline --plots --figure s1    # S1
-```
-
-The [index](results/panels.csv) identifies each experiment in `fresh_code` and the primary offline output in `rendered_file`. Panels 1b and 4a export HTML examples. Figure S1 reuses the messages from 2c. Figure 3a has paired counts for all 28 groups and public item-level scores for 13 of them.
+[Panel index](results/panels.csv) · [Verify and redraw the published figures offline](src/experiments/README.md#published-results)

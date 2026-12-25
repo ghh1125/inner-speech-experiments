@@ -10,6 +10,7 @@ secrets*.json
 build/
 workspaces/
 models/
+/results/runs/
 /data/downloads/
 /data/raw/
 .venv*/

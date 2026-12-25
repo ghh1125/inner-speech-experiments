@@ -13,9 +13,3 @@ Qwen3.8-Flash 将每篇原文转换成一条内言。GPT-5.6-Luna 只能看到�
 | 西班牙语 | [暴风雨后的天文台](multilingual-examples.json) · `es_observatory` |
 
 [实验设置](../../src/config/fig01b.json)记录了模型标识 `qwen/qwen3.8-flash-next` 和 `openai/gpt-5.6-luna`。[导出脚本](../../src/experiments/fig01_concept/export_examples.py)检查三条内言与对应问答，[展示脚本](../../plotting/fig01-concept/plot_examples.py)将它们与原文并排呈现。
-
-执行以下命令可离线生成 `build/plots/fig01/fig01b.html`。
-
-```bash
-python plotting/reproduce_figures.py --figure fig01 --plots
-```

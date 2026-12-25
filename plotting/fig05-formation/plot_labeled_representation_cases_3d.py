@@ -138,7 +138,7 @@ def cell(ax, xyz, forms, concepts, means, ci, si, frame):
                         ha="right" if left else "left", va="center", **options)
 
 
-def render(concepts, panels):
+def render(concepts, panels, output=OUT):
     plt.rcParams.update({"font.family":"Arial", "text.color":INK, "pdf.fonttype":42,
                          "svg.fonttype":"path"})
     fig, axes = plt.subplots(2,2,figsize=(9.3,5.15),gridspec_kw={
@@ -175,11 +175,11 @@ def render(concepts, panels):
     if qa.is_dir():
         sys.path.insert(0, str(qa))
         from audit_panel_alignment import require_matplotlib_panel_alignment
-        require_matplotlib_panel_alignment(fig,json_out=OUT/"alignment.json")
-    stem = OUT/"representation-cases-3d-labeled"
+        require_matplotlib_panel_alignment(fig,json_out=output/"alignment.json")
+    stem = output/"representation-cases-3d-labeled"
     for ext in ("pdf","svg","png"):
         fig.savefig(stem.with_suffix("."+ext),dpi=350)
-    fig.savefig(OUT/"preview.png",dpi=110)
+    fig.savefig(output/"preview.png",dpi=110)
     plt.close(fig)
 
 

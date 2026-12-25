@@ -24,6 +24,8 @@ MARKERS = ("o", "s", "^", "D", "p")
 
 
 def panel(title, subtitle, top, two_lines=False):
+    plt.rcParams.update({"font.family": "DejaVu Sans", "text.color": INK, "axes.labelcolor": INK,
+                         "axes.labelsize": 13, "axes.labelweight": "bold", "pdf.fonttype": 42, "svg.fonttype": "none"})
     fig, ax = plt.subplots(figsize=(10.3, 5.7))
     fig.subplots_adjust(left=.119, right=.975, top=top, bottom=.15)
     fig.text(.013, .965, title, va="top", size=18, weight="bold", linespacing=1.04)
@@ -40,15 +42,20 @@ def panel(title, subtitle, top, two_lines=False):
     return fig, ax
 
 
-def save(fig, name):
+def save(fig, name, output):
     for fmt in ("pdf", "png", "svg"):
-        fig.savefig(OUT / f"{name}.{fmt}", dpi=260, facecolor="white")
+        fig.savefig(output / f"{name}.{fmt}", dpi=260, facecolor="white")
     plt.close(fig)
 
 
-def news():
-    frame = pd.read_csv(DATA / "posttraining-news-extension/figure-source-data.csv")
-    data = frame[frame.language == "all"].set_index("model_key").loc[list(MODELS)]
+def news(source=DATA / "posttraining-news-extension/figure-source-data.csv", output=OUT):
+    frame = pd.read_csv(source)
+    data = frame[frame.language == "all"].set_index("model_key", verify_integrity=True).loc[list(MODELS)]
+    # Fresh news.csv contains checkpoint keys and counts. The release also includes display labels.
+    if "model" not in data and "stage" not in data:
+        data["model"], data["stage"] = zip(*(MODELS[k].rsplit(" ", 1) for k in data.index))
+    if not (data.n.gt(0).all() and np.allclose(data.percent, 100 * data.adopted_n / data.n)):
+        raise ValueError("News percentages disagree with the generation counts")
     if (data.model + " " + data.stage).tolist() != list(MODELS.values()):
         raise ValueError("Stage and model labels do not agree")
     fig, ax = panel("d   Inner-speech generation before and after post-training",
@@ -63,11 +70,11 @@ def news():
             ax.text(x, y+1.65, f"{y:.1f}%", ha="center", color=EDGE[i], size=11, weight="bold")
     ax.set_xticks(range(5), data.model.tolist()[::2], weight="bold")
     ax.set_xlabel("Model")
-    save(fig, "fig05d")
+    save(fig, "fig05d", output)
 
 
-def semantic():
-    frame = pd.read_csv(DATA / "semantic-reading/figure-source-data.csv").set_index("key").loc[list(MODELS)]
+def semantic(source=DATA / "semantic-reading/figure-source-data.csv", output=OUT):
+    frame = pd.read_csv(source).set_index("key").loc[list(MODELS)]
     if frame.model.tolist() != list(MODELS.values()):
         raise ValueError("Unpaired checkpoint")
     fig, ax = panel("e   How semantic comprehension relates to\n     the propensity to generate inner speech",
@@ -85,13 +92,15 @@ def semantic():
         keys.append(Line2D([], [], ls="", marker=marker, color=color, ms=8.5, label=row.model))
     fig.legend(handles=keys[::2] + keys[1::2], loc="center", bbox_to_anchor=(.53, .714),
                ncol=2, labelspacing=.32, frameon=False, handletextpad=.25, prop={"size": 10.5, "weight": "bold"})
-    ax.set(xlabel="Semantic comprehension (%)", xlim=(44, 95), xticks=[50, 60, 70, 80, 90])
-    save(fig, "fig05e")
+    lo = min(44, frame.semantic_ci_low.min() - 1)
+    hi = max(95, frame.semantic_ci_high.max() + 1)
+    ax.set(xlabel="Semantic comprehension (%)", xlim=(lo, hi))
+    if (lo, hi) == (44, 95):
+        ax.set_xticks([50, 60, 70, 80, 90])
+    save(fig, "fig05e", output)
 
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.family": "DejaVu Sans", "text.color": INK, "axes.labelcolor": INK,
-                         "axes.labelsize": 13, "axes.labelweight": "bold", "pdf.fonttype": 42, "svg.fonttype": "none"})
     news()
     semantic()

@@ -15,7 +15,8 @@ inner-speech-experiments/
 │   ├── generation/         # 生成内言
 │   ├── evaluation/         # 问答评分
 │   └── linguistics/        # 内容词与语义分析
-├── results/                # 论文实验结果和图表
+├── results/                # 论文实验结果和本地新结果
+│   ├── runs/               # 新实验的结果和图片，Git 忽略此目录
 │   ├── panels.csv          # 各子图对应的数据、分析和绘图脚本
 │   ├── fig01-concept/      # 图 1b 跨模型问答
 │   ├── fig02-composition/
@@ -26,6 +27,7 @@ inner-speech-experiments/
 │   └── appendix/           # 附图 S1
 └── plotting/               # 绘图脚本和统一色卡
     ├── README.md           # 各图的绘制方法
+    ├── plot_run.py         # 读取新实验结果
     └── reproduce_figures.py
 ```
 
@@ -33,45 +35,42 @@ inner-speech-experiments/
 
 [数据集下载](src/experiments/resources.py) · [模型训练](src/experiments/fig05_formation/foundation/) · [问答评分](src/evaluation/qa.py) · [安全测试](src/experiments/fig06_safety/)
 
-在仓库根目录运行以下命令即可预览实验计划。预览过程不会下载数据或调用模型。
+[分图运行指南](src/experiments/README.md#run-from-scratch)按四步组织。先创建 Conda 环境，再下载数据集，用 Python 运行实验，最后绘制该次实验的结果。
+
+| 四步命令 | 实验 | 环境 |
+| --- | --- | --- |
+| [图 2](src/experiments/README.md#figure-2) | 语言、表情符号与其他符号 | 模型 API、fastText |
+| [图 3](src/experiments/README.md#figure-3) | 问答、压缩、推理词元与多智能体通信 | 模型 API、LoCoMo 评审服务 |
+| [图 4](src/experiments/README.md#figure-4) | 词汇构成、信息密度与语义相关性 | 模型 API、UDPipe、Stanza、MiniLM |
+| [图 5](src/experiments/README.md#figure-5) | 训练、语义表征与后训练对照 | Linux、CUDA |
+| [图 6](src/experiments/README.md#figure-6-on-a-local-gpu) | 防御、攻击成功率与评审一致性 | Linux、CUDA、获授权的数据和权重 |
+| [附图 S1](src/experiments/README.md#figure-s1) | 六种语言的字符构成 | 可复用图 2c 的结果 |
+
+### 以图 2 为例
+
+在仓库根目录执行，先确认[模型接口和字体](src/experiments/README.md#run-from-scratch)。`--execute` 会产生模型调用费用。
 
 ```bash
-python -m src.experiments --figure all
+# 1. Create the environment
+conda create -n inner-fig02 python=3.11 -y
+conda activate inner-fig02
+python -m pip install -r src/experiments/fig02_composition/requirements.txt
+
+# 2. Download the data
+python -m src.experiments --figure fig02 --prepare --with-weights
+
+# 3. Run the experiment
+python -m src.experiments --figure fig02 --check --plots
+python -m src.experiments --figure fig02 --execute
+
+# 4. Plot the new results
+python -m src.experiments --figure fig02 --plots
 ```
 
-按[运行指南](src/experiments/README.md#run-from-scratch)安装依赖并配置模型。用 `--prepare` 下载数据，`--check` 检查本地环境，`--execute` 执行所选实验。图 5a–c 从头训练时加上 `--train`。全量实验需要 GPU，调用模型接口可能产生费用。
+新数据写入 `results/runs/<run-id>/fig02/`，图片写入同一次运行的 `plots/`。`--plots` 默认指向对应实验最近一次运行。用 `--run-id` 可指定其他已完成的运行。
 
-[以图 2 为例](results/fig02-composition/README_chinese.md#复现图-2)，可以从 CNN/DailyMail 和 XL-Sum 下载文章，运行模型并绘制图 2a–d。
-
-## 实验结果
+## 论文结果
 
 [图 1b](results/fig01-concept/README_chinese.md) · [图 2](results/fig02-composition/README_chinese.md) · [图 3](results/fig03-utility/README_chinese.md) · [图 4](results/fig04-mechanism/README_chinese.md) · [图 5](results/fig05-formation/README_chinese.md) · [图 6](results/fig06-safety/README_chinese.md) · [附图 S1](results/appendix/README_chinese.md)
 
-[子图索引](results/panels.csv)列出了正文 21 个子图和附图 S1 对应的数据与代码。图 1b 展示已保存的跨模型问答，图 4a 展示人工标注示例。
-
-## 重新绘图
-
-使用 Python 3.10 或更新版本，直接从已发布的结果离线复算表格并绘图。
-
-```bash
-python -m pip install -r requirements-analysis.txt
-python -m src.experiments --offline --plots --appendix
-```
-
-表格写入 `build/calculations/`，图表写入 `build/plots/`。字体配置和单图命令见[绘图指南](plotting/README_chinese.md)。
-
-### 按图复现
-
-安装上面的依赖后，可单独运行任意一行。每条命令查验仓库中的统计结果，重新生成所选子图并打印文件路径。图 1a 为手绘示意图，未纳入仓库。
-
-```bash
-python -m src.experiments --offline --plots --figure fig01  # 1b
-python -m src.experiments --offline --plots --figure fig02  # 2a–d
-python -m src.experiments --offline --plots --figure fig03  # 3a–e
-python -m src.experiments --offline --plots --figure fig04  # 4a–d
-python -m src.experiments --offline --plots --figure fig05  # 5a–e
-python -m src.experiments --offline --plots --figure fig06  # 6a–b
-python -m src.experiments --offline --plots --figure s1    # S1
-```
-
-在[索引](results/panels.csv)中，`fresh_code` 指向从公开数据运行实验的代码，`rendered_file` 是离线重绘后的主文件。图 1b 和 4a 导出为 HTML。附图 S1 复用图 2c 的消息。图 3a 的 28 组结果均有配对计数，其中 13 组可直接从公开的逐题评分重新统计。
+[子图索引](results/panels.csv) · [离线复核与绘图](src/experiments/README.md#published-results)

@@ -1,4 +1,4 @@
-"""Render Figures 4a–c from the published annotations and paired tables."""
+"""Render Figures 4a–c from annotations and paired tables."""
 from collections import Counter
 from html import escape
 import json
@@ -83,14 +83,14 @@ def canvas(title, note, scatter=False):
     return fig, axes
 
 
-def save(fig, letter):
+def save(fig, letter, output):
     for fmt in ("pdf", "svg", "png"):
-        fig.savefig(OUT / f"fig04{letter}.{fmt}", facecolor="white", dpi=250)
+        fig.savefig(output / f"fig04{letter}.{fmt}", facecolor="white", dpi=250)
     plt.close(fig)
 
 
-def changes():
-    table = pd.read_csv(DATA / "word-class-changes.csv").set_index(["dataset", "model"])
+def changes(data=DATA, output=OUT):
+    table = pd.read_csv(data / "word-class-changes.csv").set_index(["dataset", "model"])
     fig, axes = canvas("b   Changes in content- and function-word shares",
                        "Change from natural language in percentage points (pp). Positive bars show content-word gains "
                        "and negative bars show function-word losses.")
@@ -98,10 +98,13 @@ def changes():
                ncol=7, bbox_to_anchor=(.007, .662, .986, .085), mode="expand",
                loc="center", handlelength=1, handletextpad=.45, prop={"size": 13.25, "weight": "bold"})
     label_size = 13.4 * type_scale()
+    bound = max(45, 1.2 * table[["change_content_words_plus_emoji_pp", "change_function_words_pp"]].abs().max().max())
     for ax, ds in zip(axes, DATASETS):
         ax.set_title(ds, loc="left", pad=8, weight="bold", size=14.25)
         ax.set_facecolor("#f7faf9")
-        ax.set(xlim=(-.6, 6.6), ylim=(-45, 45), xticks=[], yticks=[-40, -20, 0, 20, 40])
+        ax.set(xlim=(-.6, 6.6), ylim=(-bound, bound), xticks=[])
+        if bound == 45:
+            ax.set_yticks([-40, -20, 0, 20, 40])
         ax.spines[:].set_visible(False)
         for i, model in enumerate(MODELS):
             row = table.loc[(ds, model)]
@@ -112,18 +115,23 @@ def changes():
                         va="bottom" if v > 0 else "top", weight="bold", size=label_size)
         ax.axhline(0, lw=1.1, color="#6E827D")
     axes[0].set_ylabel("pp", weight="bold", rotation=0, labelpad=11, size=12)
-    save(fig, "b")
+    save(fig, "b", output)
 
 
-def references():
-    counts = pd.read_csv(DATA / "relative-references.csv").set_index(["dataset", "model"], verify_integrity=True)
+def references(data=DATA, output=OUT):
+    counts = pd.read_csv(data / "relative-references.csv").set_index(["dataset", "model"], verify_integrity=True)
     pairs = counts.loc[pd.MultiIndex.from_product([DATASETS, MODELS]),
                        ["count_percent_of_source", "density_multiple_of_source"]]
     if not np.isfinite(pairs.values).all():
         raise ValueError("Expected finite reference counts and densities for each model and dataset")
     n = ((pairs.count_percent_of_source < 100) & (pairs.density_multiple_of_source > 1)).sum()
+    if (pairs.density_multiple_of_source <= 0).any():
+        raise ValueError("A zero density cannot be shown on the log scale in Figure 4c.")
+    xmax = max(108, 1.05 * pairs.count_percent_of_source.max())
+    ymin = min(.17, .85 * pairs.density_multiple_of_source.min())
+    ymax = max(21, 1.15 * pairs.density_multiple_of_source.max())
     shade = "#E3F2EC"
-    lengths = pd.read_csv(DATA / "source-lengths.csv").set_index("dataset")
+    lengths = pd.read_csv(data / "source-lengths.csv").set_index("dataset")
     fig, axes = canvas("c   Reference count and density relative to natural language",
                        "Reference density is expressed as a multiple of natural language. Reference count is a "
                        "percentage of the count in the same natural-language texts.",
@@ -145,9 +153,11 @@ def references():
         ax.text(.03, 1.055, f"Mean input length {length:.3f} kB" if length < 1 else f"Mean input length {length:.1f} kB",
                 transform=ax.transAxes, size=13.1, color=MUTED, weight="bold")
         ax.set_yscale("log", base=2)
-        ticks = (.25, .5, 1, 2, 4, 8, 16)
+        ticks = 2.0 ** np.arange(np.ceil(np.log2(ymin)), np.floor(np.log2(ymax)) + 1)
         ax.set_yticks(ticks, [f"{v:g}×" for v in ticks])
-        ax.set(xlim=(0, 108), ylim=(.17, 21), xticks=[0, 25, 50, 75, 100])
+        ax.set(xlim=(0, xmax), ylim=(ymin, ymax))
+        if xmax == 108:
+            ax.set_xticks([0, 25, 50, 75, 100])
         ax.fill_between([0, 100], 1, ax.get_ylim()[1], facecolor=shade, linewidth=0, zorder=0)
         ax.axhline(1, ls="--", lw=1, color="#84a59c")
         ax.axvline(100, ls=":", lw=1, color="#84a59c")
@@ -157,13 +167,17 @@ def references():
                     mfc=marker.get_markerfacecolor(), mec=marker.get_markeredgecolor(), ms=8, mew=.9)
     axes[0].set_ylabel("Mean references per kbit", size=14.5, weight="bold")
     fig.text(.53, .05, "Mean reference count (% of natural language)", ha="center", weight="bold", size=16)
-    save(fig, "c")
+    save(fig, "c", output)
+
+
+def configure():
+    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"],
+                         "text.color": INK, "axes.labelcolor": INK, "pdf.fonttype": 42, "svg.fonttype": "none"})
 
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True, parents=True)
-    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans", "DejaVu Sans"],
-                         "text.color": INK, "axes.labelcolor": INK, "pdf.fonttype": 42, "svg.fonttype": "none"})
+    configure()
     word_examples()
     changes()
     references()

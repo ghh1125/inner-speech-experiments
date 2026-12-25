@@ -1,6 +1,9 @@
 """Plot empirical similarity distributions of retained source propositions."""
 import argparse
 import csv
+import gzip
+import json
+from collections import defaultdict
 import sys
 from pathlib import Path
 
@@ -29,6 +32,48 @@ GRID = (EDGES[1:] + EDGES[:-1]) / 2
 STEP = EDGES[1] - EDGES[0]
 
 
+def score_density(scores, bandwidth):
+    if not np.isfinite(bandwidth) or bandwidth <= 0 or len(scores) == 0:
+        raise ValueError("A density requires nonempty scores and a positive source bandwidth.")
+    radius = int(np.ceil(5 * bandwidth / STEP))
+    offsets = np.arange(-radius, radius + 1) * STEP
+    kernel = np.exp(-.5 * (offsets / bandwidth) ** 2)
+    kernel /= kernel.sum()
+    hist, _ = np.histogram(scores, bins=EDGES)
+    density = np.convolve(np.pad(hist, radius, mode="symmetric"), kernel, mode="valid") / (len(scores) * STEP)
+    if not np.isclose(density.sum() * STEP, 1):
+        raise ValueError("Density area must be one")
+    return density
+
+
+def render_run(data, output):
+    """A new experiment stores the matched scores directly in each model record."""
+    from src.experiments.fig04_mechanism.mechanism import MINILM
+
+    groups = defaultdict(list)
+    with gzip.open(data / "similarity.jsonl.gz", "rt", encoding="utf-8") as stream:
+        for line in stream:
+            row = json.loads(line)
+            groups[row["dataset"], row["model"]].extend(row["scores"])
+    table = pd.read_csv(data / "quartiles.csv").set_index(["dataset", "model"], verify_integrity=True)
+    result, windows = {}, {}
+    for display in ALL_DATASETS.values():
+        bandwidth = table.loc[(display, MODELS["NL"]), "kde_bandwidth"]
+        for model, name in MODELS.items():
+            scores = np.asarray(groups[display, name], dtype=float)
+            summary = table.loc[display, name]
+            if (not len(scores) or len(scores) != summary.propositions or not np.isfinite(scores).all()
+                    or np.max(np.abs(scores)) > 1.000001):
+                raise ValueError(f"Missing or invalid cosine scores for {display}/{name}")
+            q1, q3 = np.quantile(scores, [.25, .75])
+            if not np.allclose([q1, q3, bandwidth], [summary.p25, summary.p75, summary.kde_bandwidth]):
+                raise ValueError(f"Quartiles or bandwidth disagree for {display}/{name}")
+            windows[display, model] = np.quantile(scores, [.025, .975], method="inverted_cdf")
+            density = score_density(scores.clip(-1, 1), bandwidth)
+            result[display, model] = density, len(scores), q1, q3, bandwidth
+    render(result, MINILM, output, datasets=ALL_DATASETS, row_windows=windows)
+
+
 def distributions(masks, inputs, datasets=DATASETS, row_windows=None):
     table = pd.read_csv(inputs / "source-scores.csv.gz")
     groups = table.groupby(["dataset", "source_id"])
@@ -54,10 +99,6 @@ def distributions(masks, inputs, datasets=DATASETS, row_windows=None):
         all_source = np.concatenate(chunks["NL"])
         # Scott bandwidth from the source is shared by all distributions in this column.
         bandwidth = np.std(all_source, ddof=1) * len(all_source) ** (-.2)
-        radius = int(np.ceil(5 * bandwidth / STEP))
-        offsets = np.arange(-radius, radius + 1) * STEP
-        kernel = np.exp(-.5 * (offsets / bandwidth) ** 2)
-        kernel /= kernel.sum()
         for model, name in MODELS.items():
             scores = np.concatenate(chunks[model])
             if len(scores) != saved.loc[(display, name), "propositions"]:
@@ -75,10 +116,7 @@ def distributions(masks, inputs, datasets=DATASETS, row_windows=None):
             if not np.allclose(tails, previous.to_numpy(float)):
                 raise ValueError(f"Median per-text shares differ from original figure: {display}/{name}")
             legacy_shares[display, model] = tails
-            hist, _ = np.histogram(scores, bins=EDGES)
-            density = np.convolve(np.pad(hist, radius, mode="symmetric"), kernel, mode="valid") / (len(scores) * STEP)
-            if not np.isclose(density.sum() * STEP, 1):
-                raise ValueError("Density area must be one")
+            density = score_density(scores, bandwidth)
             result[display, model] = (density, len(scores), float(q1), float(q3), bandwidth)
     return result, legacy_shares
 

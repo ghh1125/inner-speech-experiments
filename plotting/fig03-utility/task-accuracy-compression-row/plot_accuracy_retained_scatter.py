@@ -1,4 +1,4 @@
-"""Plot paired QA accuracy and byte retention for the original Figure 3a cohort."""
+"""Plot paired QA accuracy and byte retention for a Figure 3a cohort."""
 import argparse
 import csv
 from pathlib import Path
@@ -25,7 +25,7 @@ MODEL_COLORS, MODEL_EDGES = zip(*(model_color(m) for m in MODELS))
 MEAN_INPUT_KB = dict(zip(TASKS, ("24.4", "0.065", "79.2", "330.4")))
 
 
-def plot_datasets(rows, output):
+def plot_datasets(rows, output, lengths):
     fig, axes = plt.subplots(1, len(TASKS), figsize=(16, 4.5), sharex=True, sharey=True)
     fig.subplots_adjust(left=.084, right=.988, top=.536, bottom=.165, wspace=.23)
     fig.text(.02, .932, "a   QA accuracy and compression relative to natural language",
@@ -41,6 +41,8 @@ def plot_datasets(rows, output):
                bbox_to_anchor=(.088, .795, .84, 0), mode="expand", ncol=4, frameon=False,
                borderaxespad=0, prop={"size": 12.7, "weight": "bold"}, labelspacing=.43,
                handlelength=1.4, handletextpad=.45)
+    xmax = max(107, max(float(r["retained_bytes_pct"]) for r in rows) * 1.06)
+    ymax = max(132, max(r["relative_accuracy_pct"] for r in rows) * 1.05)
     for ax, dataset in zip(axes, TASKS):
         dataset_rows = {r["model"]: r for r in rows if r["dataset"] == dataset}
         counts = [int(r["paired_questions"]) for r in dataset_rows.values()]
@@ -49,10 +51,13 @@ def plot_datasets(rows, output):
         count_label = f"{max(counts):,}" if min(counts) == max(counts) else f"Up to {max(counts):,}"
         ax.text(0, 1.18, f"{count_label} questions/model", transform=ax.transAxes,
                 fontsize=11.4, weight="bold", color=MUTED)
-        ax.text(0, 1.061, f"Mean input length {MEAN_INPUT_KB[dataset]} kB", transform=ax.transAxes,
+        ax.text(0, 1.061, f"Mean input length {lengths[dataset]} kB", transform=ax.transAxes,
                 fontsize=11.4, weight="bold", color=MUTED)
-        ax.set(xlim=(0, 107), ylim=(0, 132), xticks=(0, 25, 50, 75, 100),
-               yticks=(0, 25, 50, 75, 100, 125))
+        ax.set(xlim=(0, xmax), ylim=(0, ymax))
+        if xmax == 107:
+            ax.set_xticks((0, 25, 50, 75, 100))
+        if ymax == 132:
+            ax.set_yticks((0, 25, 50, 75, 100, 125))
         ax.tick_params(length=3, labelsize=12, colors=MUTED, labelleft=True, labelbottom=True)
         for tick in (*ax.get_xticklabels(), *ax.get_yticklabels()):
             tick.set_fontweight("bold")
@@ -76,7 +81,7 @@ def plot_datasets(rows, output):
     plt.close(fig)
 
 
-def plot(source, output, by_dataset=False):
+def plot(source, output, by_dataset=False, *, lengths=MEAN_INPUT_KB):
     with source.open(encoding="utf-8-sig", newline="") as stream:
         rows = list(csv.DictReader(stream))
     if len(rows) != len(MODELS) * len(TASKS) or {
@@ -98,7 +103,7 @@ def plot(source, output, by_dataset=False):
     plt.rcParams.update({"font.family": "DejaVu Sans", "svg.fonttype": "none",
                          "pdf.fonttype": 42, "text.color": INK, "axes.labelcolor": INK})
     if by_dataset:
-        plot_datasets(rows, output)
+        plot_datasets(rows, output, lengths)
         return
     fig = plt.figure(figsize=(11.1, 4.85), facecolor="white")
     fig.text(.025, .925, "a   QA accuracy versus inner-speech length", fontsize=19, weight="bold")

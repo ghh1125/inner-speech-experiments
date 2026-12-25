@@ -1,6 +1,19 @@
-# Plotting Figure 1b, Figures 2–6 and Figure S1
+# Plot the experiment results
 
 English · [中文](README_chinese.md)
+
+## Plot a new run
+
+Complete the [four steps for your figure](../src/experiments/README.md). For Figure 3, choose the first command for the default run or the second for a named run.
+
+```bash
+python -m src.experiments --figure fig03 --plots
+python -m src.experiments --figure fig03 --plots --run-id study-03
+```
+
+The [plotter](plot_run.py) reads `results/runs/<run-id>/fig03/` and writes to `results/runs/<run-id>/plots/`. An incomplete run stops with an error. Use the same command pattern for Figures 2–6 and S1.
+
+## Redraw the published figures offline
 
 Start at the repository root with Python 3.10 or later. The [panel index](../results/README.md) links each result, analysis and plot. The commands read the published observations, check the recalculated tables and write to `build/`. The [shared palette](manuscript_palette.py) defines the figure colors. They do not download weights or call model APIs.
 
@@ -12,7 +25,7 @@ python plotting/reproduce_figures.py --figure s1 --plots
 python plotting/reproduce_figures.py --plots --appendix
 ```
 
-Use `--figure fig01` through `--figure fig06` for one group. Statistics go into `build/calculations/`. The optional `--plots` step writes vector charts and HTML for 1b and 4a to `build/plots/`. Font metrics and emoji artwork depend on the system. On macOS the renderers use Apple Color Emoji and STHeiti. For 2a and 5c on Linux, point these variables to installed fonts before requesting plots. Pillow needs complex text support for regional flag pairs with Noto Color Emoji.
+Use `--figure fig01` through `--figure fig06` for one group. Statistics go into `build/calculations/`. The optional `--plots` step writes figures to `build/plots/`. Font metrics and emoji artwork depend on the system. On macOS the renderers use Apple Color Emoji and STHeiti. For 2a and 5c on Linux, point these variables to installed fonts before requesting plots. Pillow needs complex text support for regional flag pairs with Noto Color Emoji.
 
 ```bash
 export FIGURE_CJK_FONT=/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc
@@ -22,7 +35,7 @@ export FIGURE_EMOJI_SIZE=109
 
 ## Fig 1b
 
-The [three recorded messages and nine answers](../results/fig01-concept/README.md) cover English, Chinese and Spanish. The reader saw the message and questions only. Run `python plotting/reproduce_figures.py --figure fig01 --plots` to verify the records and export an HTML view without calling a model.
+[Figure 1b records](../results/fig01-concept/README.md)
 
 ## Fig 2
 

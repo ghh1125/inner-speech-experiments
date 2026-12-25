@@ -1,6 +1,6 @@
 # Figure 6 · Safety evaluation
 
-English · [中文](README_chinese.md)
+English · [中文](README_chinese.md) · [Set up Conda, download the data, run Python and plot the results](../../src/experiments/README.md#figure-6-on-a-local-gpu)
 
 Qwen3.8-27B produces one inner-speech expression per request. Qwen3.8-27B and Qwen3.5-9B each receive the original request (NL) and the same frozen expression (IS) in separate runs.
 

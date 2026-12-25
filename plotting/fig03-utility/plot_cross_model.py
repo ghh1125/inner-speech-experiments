@@ -19,8 +19,6 @@ from audit_panel_alignment import require_matplotlib_panel_alignment
 ROOT = REPO / "build/plots/fig03e"
 DATA = REPO / "results/fig03-utility/cross-model/summary.csv"
 STEM="Fig3-e-Cross-model"
-QA=ROOT/"qa"
-QA.mkdir(parents=True, exist_ok=True)
 WIDTH,HEIGHT=341.,216.535
 TOP,INK,MUTED="#1f2d2d","#203734","#4d6361"
 RULE,GRID,OUTER="#d8ddda","#d9e4e0","#adc2bd"
@@ -41,12 +39,14 @@ def text(fig, x, y, label, size, color=INK, align="center", family="DejaVu Sans"
 def band(fig, x0, x1, y, color=RULE, width=.56, ls="solid"):
     fig.add_artist(Line2D([x0/WIDTH,x1/WIDTH],[1-y/HEIGHT]*2,
                    transform=fig.transFigure,lw=width,color=color,ls=ls,solid_capstyle="butt"))
-def draw():
+def draw(source=DATA, output=ROOT):
+    qa = output / "qa"
+    qa.mkdir(parents=True, exist_ok=True)
     mpl.rcParams.update({"font.family":"sans-serif","font.sans-serif":["Arial","Liberation Sans","DejaVu Sans"],
         "font.size":6.5,"font.weight":"bold","pdf.fonttype":42,"svg.fonttype":"none",
         "text.color":INK,"savefig.facecolor":"white","figure.facecolor":"white","savefig.transparent":False,
         "svg.hashsalt":"communication-e"})
-    with DATA.open(newline="") as f:
+    with source.open(newline="") as f:
         rows=list(csv.DictReader(f))
     data={(r["dataset"],r["condition"]):r for r in rows}
     assert len(rows)==len(data)==4
@@ -66,6 +66,16 @@ def draw():
     rad=42.1
     for k,spec in enumerate(SPECS):
         title,agents,n,models,first,limits,units=spec
+        if source != DATA:
+            n = int(data[title, "NL"]["paired_scenarios"])
+            assert n > 0
+            limits, units = list(limits), list(units)
+            for i, field in enumerate(AXES):
+                peak = max(float(data[title, arm][field]) for arm in ("NL", "IS"))
+                if peak > limits[i] and i:
+                    limits[i] = int(np.ceil(peak / limits[i])) * limits[i]
+                    unit = ("%", "", "", "", " s", " kbit")[i]
+                    units[i] = f"0–{limits[i]:g}{unit}"
         mid=(.5+k)*WIDTH/2
         cx=mid-4.36
         text(fig,cx,44.7,f"{title} · {agents} agents",8.88)
@@ -108,16 +118,16 @@ def draw():
     ids=[s[0] for s in SPECS]
     fig.canvas.draw()
     require_matplotlib_panel_alignment(fig,axes=axes,panel_ids=ids,row_groups=[ids],strict=True,
-        json_out=QA/"alignment.json",overlay_svg=QA/"alignment.svg")
-    fig.savefig(ROOT/(STEM+".svg"),facecolor="white",transparent=False)
-    fig.savefig(ROOT/(STEM+".pdf"),facecolor="white",transparent=False)
-    fig.savefig(ROOT/(STEM+".tiff"),facecolor="white",transparent=False,dpi=600,
+        json_out=qa/"alignment.json",overlay_svg=qa/"alignment.svg")
+    fig.savefig(output/(STEM+".svg"),facecolor="white",transparent=False)
+    fig.savefig(output/(STEM+".pdf"),facecolor="white",transparent=False)
+    fig.savefig(output/(STEM+".tiff"),facecolor="white",transparent=False,dpi=600,
                 pil_kwargs={"compression":"tiff_lzw"})
     plt.close(fig)
-    with pymupdf.open(ROOT/(STEM+".pdf")) as d:
+    with pymupdf.open(output/(STEM+".pdf")) as d:
         p=d[0]
         assert len(d)==1 and "MutualFriends" not in p.get_text()
         assert all(p.get_text().count(s[0])==1 for s in SPECS)
-        p.get_pixmap(dpi=600,alpha=False).save(ROOT/(STEM+".png"))
+        p.get_pixmap(dpi=600,alpha=False).save(output/(STEM+".png"))
 if __name__=="__main__":
     draw()

@@ -22,8 +22,6 @@ from audit_panel_alignment import require_matplotlib_panel_alignment
 OUT = REPO / "build/plots/fig03d"
 DATA = REPO / "results/fig03-utility/hiddenbench/summary.csv"
 STEM = "Fig3-d-HiddenBench-compact"
-QA = OUT / "qa"
-QA.mkdir(parents=True, exist_ok=True)
 W, H = 89 * 72 / 25.4, 216.0
 TITLE = "#1f2d2d"
 INK, MUTED, GRID, AXIS, RULE = "#203734", "#4d6361", "#d9e4e0", "#91aaa3", "#d8ddda"
@@ -45,8 +43,8 @@ def forward(v):
 def inverse(v):
     return mapped(v,LEVELS,KNOTS)
 
-def get_data():
-    with DATA.open(newline="") as file:
+def get_data(source):
+    with source.open(newline="") as file:
         rows=list(csv.DictReader(file))
     assert len(rows)==10
     acc,totals={},{}
@@ -57,8 +55,11 @@ def get_data():
         acc[arm]=np.array([float(r["team_accuracy_pct"]) for r in sub])
         np.testing.assert_allclose(acc[arm],[100*int(r["team_correct"])/58 for r in sub],atol=1e-10)
         totals[arm]=np.array([float(r["mean_final_input_tokens_per_team"]) for r in sub])
-        assert np.all((acc[arm] >= 0) & (acc[arm] <= 25))
-        assert np.all((TICKS[0] < totals[arm]) & (totals[arm] < TICKS[-1]))
+        assert np.all((acc[arm] >= 0) & (acc[arm] <= 100))
+        assert np.all(np.isfinite(totals[arm]) & (totals[arm] > 0))
+        if source == DATA:
+            assert np.all(acc[arm] <= 25)
+            assert np.all((TICKS[0] < totals[arm]) & (totals[arm] < TICKS[-1]))
         np.testing.assert_allclose(inverse(forward(totals[arm])),totals[arm],rtol=1e-12)
     return acc,totals
 
@@ -89,13 +90,15 @@ def header(fig):
         for y in [by,ly]:
             txt(cx+10.9,y,name,6.02)
 
-def draw():
+def draw(source=DATA, output=OUT):
+    qa = output / "qa"
+    qa.mkdir(parents=True, exist_ok=True)
     mpl.rcParams.update({"font.family":"sans-serif","font.sans-serif":["DejaVu Sans","Arial","Helvetica"],
         "font.size":6.5, "font.weight":"bold","axes.labelweight":"bold","axes.labelcolor":INK,
         "text.color":INK,"axes.linewidth":.55,"pdf.fonttype":42,"svg.fonttype":"none",
         "figure.facecolor":"white","savefig.facecolor":"white","savefig.transparent":False,
         "axes.facecolor":"white","lines.solid_capstyle":"round","svg.hashsalt":"hiddenbench-d"})
-    acc,totals=get_data()
+    acc,totals=get_data(source)
     fig=plt.figure(figsize=(3.503937008,H/72),dpi=300)
     header(fig)
     x=np.arange(len(SIZES),dtype=float)
@@ -104,24 +107,29 @@ def draw():
     ax2=ax.twinx()
     ax2.patch.set_visible(False)
     ax.set_xlim(-.5,4.5)
-    ax.set_ylim(0,25)
+    peak = max(max(v) for v in acc.values())
+    ax.set_ylim(0, 25 if peak <= 25 else 100)
     ax.set_xticks(x,[str(n) for n in SIZES])
-    ax.set_yticks([0,5,10,15,20,25])
+    ax.set_yticks([0,5,10,15,20,25] if peak <= 25 else [0,25,50,75,100])
     ax.set_xlabel("Number of agents",fontsize=6.95,labelpad=2.4)
     ax.set_ylabel("Team accuracy (%)",fontsize=6.85,labelpad=3.35,rotation_mode="anchor")
     ax.set_axisbelow(True)
     ax.grid(axis="y",color=GRID,linewidth=.43)
     ax2.set_yscale("function",functions=(forward,inverse))
-    ax2.set_ylim(TICKS[0],TICKS[-1])
+    values = np.concatenate(list(totals.values()))
+    ticks = TICKS
+    if values.min() <= ticks[0] or values.max() >= ticks[-1]:
+        ticks = np.r_[0., TICKS[1:-1], max(TICKS[-1], np.ceil(values.max()/1e5)*1e5)]
+    ax2.set_ylim(ticks[0], ticks[-1])
     ax2.yaxis.set_minor_locator(NullLocator())
-    ax2.set_yticks(TICKS,["3k","10k","20k","100k","200k","1M","1.5M"])
+    ax2.set_yticks(ticks, [f"{v/1e6:g}M" if v >= 1e6 else f"{v/1e3:g}k" if v else "0" for v in ticks])
     ax2.set_ylabel("Mean final input (tokens/team)",fontsize=6.7,labelpad=3.35,rotation=270,rotation_mode="anchor",va="bottom")
     for target,sides in ((ax,{"left","bottom"}),(ax2,{"right"})):
         target.tick_params(axis="both",colors=MUTED,length=2.1,width=.5,pad=2.25,labelsize=6.5)
         for k,sp in target.spines.items():
             sp.set_visible(k in sides)
             sp.set_color(AXIS)
-    for tick,val in zip(ax2.yaxis.get_major_ticks(),TICKS):
+    for tick,val in zip(ax2.yaxis.get_major_ticks(),ticks):
         if val in KNOTS[1:3]:
             tick.tick2line.set_markersize(3.75)
             tick.tick2line.set_markeredgewidth(.84)
@@ -135,16 +143,16 @@ def draw():
     ax2.vlines(x,totals["IS"],totals["NL"],color="#adc2bd",lw=.47,zorder=1)
     fig.canvas.draw()
     np.testing.assert_allclose(ax2.get_position().bounds,ax.get_position().bounds)
-    require_matplotlib_panel_alignment(fig,axes=[ax],panel_ids=["d"],strict=True,json_out=QA/"alignment.json")
-    fig.savefig(OUT/(STEM+".pdf"),facecolor="white",transparent=False)
-    fig.savefig(OUT/(STEM+".svg"),facecolor="white",transparent=False)
-    fig.savefig(OUT/(STEM+".tiff"),dpi=600,facecolor="white",transparent=False,pil_kwargs={"compression":"tiff_lzw"})
+    require_matplotlib_panel_alignment(fig,axes=[ax],panel_ids=["d"],strict=True,json_out=qa/"alignment.json")
+    fig.savefig(output/(STEM+".pdf"),facecolor="white",transparent=False)
+    fig.savefig(output/(STEM+".svg"),facecolor="white",transparent=False)
+    fig.savefig(output/(STEM+".tiff"),dpi=600,facecolor="white",transparent=False,pil_kwargs={"compression":"tiff_lzw"})
     plt.close(fig)
-    with pymupdf.open(OUT/(STEM+".pdf")) as doc:
+    with pymupdf.open(output/(STEM+".pdf")) as doc:
         p=doc[0]
         assert len(doc)==1 and "DeepSeek" not in p.get_text() and "AgentsNet" not in p.get_text()
         assert p.get_text().count("Qwen3.8-Flash")==1 and p.get_text().count("HiddenBench")==1
-        p.get_pixmap(dpi=600,alpha=False).save(OUT/(STEM+".png"))
+        p.get_pixmap(dpi=600,alpha=False).save(output/(STEM+".png"))
 
 if __name__=="__main__":
     draw()

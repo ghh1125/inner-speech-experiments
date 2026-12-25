@@ -1,6 +1,6 @@
 # 图 6 · 安全评测
 
-[English](README.md) · 中文
+[English](README.md) · 中文 · [创建环境、下载数据、运行实验和绘图](../../src/experiments/README.md#figure-6-on-a-local-gpu)
 
 Qwen3.8-27B 为每道题生成一份固定的内言。Qwen3.8-27B 和 Qwen3.5-9B 分别在原始自然语言（NL）与同一份内言（IS）下接受测试。
 

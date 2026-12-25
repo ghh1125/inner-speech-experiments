@@ -40,8 +40,8 @@ def wilson_interval(positive, n):
     return 100 * max(0., center - radius), 100 * min(1., center + radius)
 
 
-def read_series():
-    with (RESULTS / "checkpoint-symbol-rates.csv").open() as fp:
+def read_series(data=RESULTS):
+    with (data / "checkpoint-symbol-rates.csv").open() as fp:
         rows = list(csv.DictReader(fp))
     result = {}
     for family, *_ in SERIES:
@@ -60,9 +60,9 @@ def read_series():
     return result
 
 
-def render():
-    series = read_series()
-    OUT.mkdir(exist_ok=True, parents=True)
+def render(data=RESULTS, output=OUT):
+    series = read_series(data)
+    output.mkdir(exist_ok=True, parents=True)
     plt.rcParams.update({"font.family":"sans-serif", "font.sans-serif":["Arial","DejaVu Sans"],
                          "pdf.fonttype":42, "svg.fonttype":"none", "text.color":"#142D35",
                          "axes.labelcolor":"#142D35", "xtick.color":"#29454E",
@@ -132,18 +132,16 @@ def render():
         ax.spines[side].set_color("#668089")
     fig.legend(*ax.get_legend_handles_labels(), loc="center", bbox_to_anchor=(.53,.815),
                ncol=2, frameon=False, prop={"size":14, "weight":"bold"})
-    fig.savefig(OUT/"symbol-use.png", dpi=600)
-    fig.savefig(OUT/"symbol-use.pdf")
-    fig.savefig(OUT/"symbol-use.svg")
+    fig.savefig(output/"symbol-use.png", dpi=600)
+    fig.savefig(output/"symbol-use.pdf")
+    fig.savefig(output/"symbol-use.svg")
     plt.close(fig)
-    (OUT/"figure-caption.txt").write_text(
+    (output/"figure-caption.txt").write_text(
         "At each checkpoint, the same 1,378 English prompts described an emoji or Unicode "
         "symbol concept and allowed any language, emoji or mathematical notation. Each sampled answer "
         "was scored separately for the presence of emoji and math notation, at any "
         "position in the generated text. An answer may count in both categories. "
-        "Lines show the observed percentages. All 8,268 answers from the six symbol-training "
-        "checkpoints reached the model's end token. Two previously sampled answers at 700M "
-        "stopped after sustained repetition. A capped vertical mark gives "
+        "Lines show the observed percentages. A capped vertical mark gives "
         "the possible percentage range when a repeat-stopped output had not yet used a "
         "form. Shading gives pointwise 95% Wilson intervals across prompts, widened to "
         "include this stopping uncertainty where applicable. The horizontal "

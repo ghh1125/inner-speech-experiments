@@ -4,6 +4,8 @@ English · [中文](README_chinese.md)
 
 [Reproduction guide](../plotting/README.md) · [Supplement](appendix/README.md) · [Panel index](panels.csv)
 
+Follow the [per-figure steps](../src/experiments/README.md) to produce new tables and plots in `results/runs/<run-id>/`. The links below point to the published measurements.
+
 ## [Figure 1b · Multilingual input and cross-model understanding](fig01-concept/README.md)
 
 | Panel | Experiment | Data | Analysis | Plot |
