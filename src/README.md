@@ -49,7 +49,7 @@ src/
 
 ## Run from the repository root
 
-Choose the four-step instructions for [Figure 2](experiments/README.md#figure-2), [Figure 3](experiments/README.md#figure-3), [Figure 4](experiments/README.md#figure-4), [Figure 5](experiments/README.md#figure-5), [Figure 6](experiments/README.md#figure-6-on-a-local-gpu) or [S1](experiments/README.md#figure-s1).
+See [API keys, endpoints and local weights](experiments/README.md#api-and-model-setup) and the five-step instructions for [Figure 2](experiments/README.md#figure-2), [Figure 3](experiments/README.md#figure-3), [Figure 4](experiments/README.md#figure-4), [Figure 5](experiments/README.md#figure-5), [Figure 6](experiments/README.md#figure-6-on-a-local-gpu) or [S1](experiments/README.md#figure-s1).
 
 The runner saves measurements under `results/runs/<run-id>/`. After a run finishes, the [plotter](../plotting/plot_run.py) reads that directory and saves the figures under `plots/`. Preview any plan without downloading data or running a model.
 

@@ -1,6 +1,6 @@
 # Run the experiments and plot your results
 
-[2](#figure-2) · [3](#figure-3) · [4](#figure-4) · [5](#figure-5) · [6](#figure-6-on-a-local-gpu) · [S1](#figure-s1) · [Resume a run](#full-runs) · [Code by panel](#code-by-panel)
+[API and model setup](#api-and-model-setup) · [2](#figure-2) · [3](#figure-3) · [4](#figure-4) · [5](#figure-5) · [6](#figure-6-on-a-local-gpu) · [S1](#figure-s1) · [Resume a run](#full-runs) · [Code by panel](#code-by-panel)
 
 ## Run from scratch
 
@@ -16,26 +16,31 @@ cd inner-speech-experiments
 | Step | What it does |
 | --- | --- |
 | 1. Create the environment | Install Python and the dependencies for this figure. |
-| 2. Download inputs | `--prepare` retrieves the selected [datasets](../config/sources.json) into `data/downloads/`. `--with-weights` also retrieves the required [models](../config/checkpoints.json) under `models/`. |
-| 3. Run Python | `--check` verifies local inputs and reports missing settings without making a model request. Resolve any missing settings before `--execute`, which can incur API charges or GPU time. |
-| 4. Plot | `--plots` reads the latest run for the selection. It requires a complete run and makes no model requests. Use `--run-id` to select one explicitly. |
+| 2. Download the data | `--prepare` retrieves the [datasets](../config/sources.json) into `data/downloads/`. Load `HF_TOKEN` before downloading gated resources. |
+| 3. Configure APIs or local models | Load the variables for this figure. `--with-weights` in step 2 also downloads the required local models under `models/`. |
+| 4. Run Python | `--check` checks local inputs and reports missing settings without calling a model. Resolve missing settings before `--execute`, which can incur API charges or GPU time. |
+| 5. Plot | `--plots` checks that the latest matching run finished, then reads its results. Use `--run-id` to choose a specific run. |
 
-**Already have a completed run?** Go directly to step 4 in the corresponding environment. To check the published numbers instead, see the [offline instructions](#published-results).
+**Already have a completed run?** Go directly to step 5 in the corresponding environment. [Offline reproduction](#published-results) requires no keys or model downloads.
 
-### Service settings for Figures 2, 3, 4 and S1
+### API and model setup
 
-Check the deployment IDs and providers in [models.json](../config/models.json). Use your own credentials in the shell running the experiment. The following Bash commands prompt for them without putting the keys in shell history. Skip any settings already exported.
+Create a local copy of [`.env.example`](../../.env.example) once. In `.env`, uncomment the `export` lines you need and fill in the quoted values. Load it in the same Bash shell that will run Python. Repeat `source ./.env` after edits or when opening a new terminal. Skip this file if your shell already exports the variables.
 
 ```bash
-read -rp 'Chat API URL including /v1 > ' EXPERIMENT_BASE_URL
-read -rsp 'Chat API key > ' EXPERIMENT_API_KEY
-echo
-read -rsp 'OpenAI API key > ' OPENAI_API_KEY
-echo
-export EXPERIMENT_BASE_URL EXPERIMENT_API_KEY OPENAI_API_KEY
+test -e .env || (umask 077 && cp .env.example .env)
+# Edit .env before loading it.
+source ./.env
 ```
 
-The general chat routes use `EXPERIMENT_BASE_URL`. The GPT routes use `OPENAI_API_KEY` and support an optional `EXPERIMENT_OPENAI_URL`. For a custom route file, pass `--config path/to/routes.json` to both `--check` and `--execute`. Keep the model aliases and display names consistent across the measurements and plots. Use only the endpoint and model IDs available to you. A different model changes the experiment.
+| Service | Variables in `.env` | When to use it |
+| --- | --- | --- |
+| OpenAI | `OPENAI_API_KEY` | GPT routes for Figures 2–4 and standalone S1. `EXPERIMENT_OPENAI_URL` optionally overrides `https://api.openai.com/v1`. |
+| OpenAI-compatible chat provider | `EXPERIMENT_BASE_URL` and `EXPERIMENT_API_KEY` | Non-GPT routes for Figures 2–4 and standalone S1. Use your provider's HTTPS base URL ending in `/v1`. The runner appends `/chat/completions`. |
+| LoCoMo judge | `JUDGE_BASE_URL` and, for remote access, `JUDGE_API_KEY` | Figure 3a only. The default local service at `http://127.0.0.1:8000/v1` can run without a key. |
+| Hugging Face | `HF_TOKEN` | Figures 5 and 6. Use an account with access to the gated datasets and weights. Load it **before step 2**. |
+
+**Model IDs.** [models.json](../config/models.json) maps each alias to its deployment and provider. Check that your endpoints serve the listed IDs. For different deployment names, copy the configuration, update the IDs and pass `--config path/to/routes.json` to both `--check` and `--execute`. Keep credentials in the ignored `.env` file. [checkpoints.json](../config/checkpoints.json) lists the local model repositories and download directories.
 
 ### Fonts for 2a and 5c
 
@@ -67,9 +72,23 @@ python -m src.experiments --figure fig02 --prepare --with-weights
 
 English uses CNN/DailyMail. Chinese, Japanese, Spanish, Arabic and French use XL-Sum. Preparation also downloads the Unicode emoji reference and the fastText language identifier. The [sampler](../data/inputs.py) selects 200 articles for each of 36 model–language groups.
 
-**3. Generate inner speech and compute the four tables**
+**3. Configure the APIs and language identifier**
 
-Set the [API routes](#service-settings-for-figures-2-3-4-and-s1) first. The full run requests 7,200 generations before retries. The paper reports 7,097 valid outputs. This run uses its own observed counts.
+Set `OPENAI_API_KEY` for GPT and `EXPERIMENT_BASE_URL` plus `EXPERIMENT_API_KEY` for the other seven model families in [`.env`](#api-and-model-setup).
+
+```bash
+source ./.env
+```
+
+| Service | Default deployment IDs or local file |
+| --- | --- |
+| OpenAI | `gpt-5.6-luna` |
+| Compatible chat API | `google/gemini-3.8-flash`, `deepseek-v4.1-flash`, `qwen3.8-flash`, `glm-5.3-flash`, `minimax-m3`, `hy4`, `Doubao-Seed-2.1-pro` |
+| Local language detection | `models/lid-models/lid.176.bin`, downloaded in step 2 |
+
+**4. Generate inner speech and compute the four tables**
+
+The full run requests 7,200 generations before retries. The paper reports 7,097 valid outputs. This run uses its own observed counts.
 
 ```bash
 python -m src.experiments --figure fig02 --check --plots
@@ -78,7 +97,7 @@ python -m src.experiments --figure fig02 --execute
 
 The [experiment](fig02_composition/composition.py) uses the [BabelTele prompt](../config/prompts/babeltele_default.txt) once per selected article and model. Under `results/runs/<run-id>/fig02/`, 2a and 2b contain the emoji and symbol inventories. Look for `2c/language-preference.csv`, `2c/figure-s1.csv` and `2d/notation-by-model.csv` for character shares.
 
-**4. Plot 2a–d**
+**5. Plot 2a–d**
 
 ```bash
 python -m src.experiments --figure fig02 --plots
@@ -109,16 +128,34 @@ python -m src.experiments --figure fig03 --prepare
 | 3d | HiddenBench, with 58 matched tasks at each of 4, 8, 16, 32 and 64 agents |
 | 3e | AirDialogue and a pinned Microsoft DialOp checkout for mediation |
 
-**3. Run the paired evaluations**
+**3. Configure the model APIs and the LoCoMo judge**
 
-Configure the [model routes](#service-settings-for-figures-2-3-4-and-s1). Panel 3a grades LoCoMo answers using a separate [semantic judge](../config/locomo-judge.json). Set the URL of a running compatible service that serves the `judge` ID from [models.json](../config/models.json). The default local address is `http://127.0.0.1:8000/v1`. For a remote judge set both variables below.
+Set `OPENAI_API_KEY`, `EXPERIMENT_BASE_URL` and `EXPERIMENT_API_KEY` in [`.env`](#api-and-model-setup). The table uses aliases from [models.json](../config/models.json). OpenAI serves `luna` (`gpt-5.6-luna`) and `terra` (`gpt-6.1-terra`). The other generators use the compatible chat API.
+
+| Panel | Model aliases |
+| --- | --- |
+| 3a | `luna`, `terra`, `deepseek`, `qwen`, `glm`, `minimax`, `doubao` and a separate `judge` for LoCoMo |
+| 3b | `gemini`, `luna`, `deepseek` |
+| 3c | `luna`, `terra`, `deepseek`, `qwen`, `glm` |
+| 3d | `qwen` by default |
+| 3e | AirDialogue uses `glm` and `qwen`. DialOp adds `minimax31` (`minimax-m3.1-flash`). |
+
+For 3a with LoCoMo, choose one [semantic judge](../config/locomo-judge.json) setup.
+
+- **Hosted judge.** Set `JUDGE_BASE_URL` and `JUDGE_API_KEY` for a service serving `qwen3.8-27b-fp8`. No local weights are required.
+- **Local judge.** Download `Qwen/Qwen3.8-27B-FP8` from ModelScope with the optional commands below. Before step 4, start a separate OpenAI-compatible server for `models/qwen3.8-27b-fp8` with the served name `qwen3.8-27b-fp8` at `http://127.0.0.1:8000/v1`.
 
 ```bash
-read -rp 'Judge API URL including /v1 > ' JUDGE_BASE_URL
-read -rsp 'Judge API key > ' JUDGE_API_KEY
-echo
-export JUDGE_BASE_URL JUDGE_API_KEY
+# Optional, only for a local LoCoMo judge
+python -m pip install modelscope
+python -m src.experiments --panel 3a --dataset locomo --prepare --with-weights
 ```
+
+```bash
+source ./.env
+```
+
+**4. Run the paired evaluations**
 
 For 3c the five reasoning models must return reasoning-token usage. Panel 3d uses the [HiddenBench protocol](../config/hiddenbench.json) and the Qwen route. Allow for substantial multi-agent request volume.
 
@@ -127,7 +164,7 @@ python -m src.experiments --figure fig03 --check
 python -m src.experiments --figure fig03 --execute
 ```
 
-**4. Plot 3a–e**
+**5. Plot 3a–e**
 
 ```bash
 python -m src.experiments --figure fig03 --plots
@@ -162,11 +199,21 @@ python -m pip install torch transformers huggingface_hub stanza ufal.udpipe ling
 python -m src.experiments --figure fig04 --prepare --with-weights
 ```
 
-The inputs are QuALITY, SynContextQA, LoCoMo and LongBench v2. The downloader also prepares the [UDPipe taggers](../config/upos.json), the English Stanza pipeline and multilingual MiniLM.
+The inputs are QuALITY, SynContextQA, LoCoMo and LongBench v2.
 
-**3. Generate paired texts and measure them**
+**3. Configure the APIs and local language models**
 
-Configure the [model routes](#service-settings-for-figures-2-3-4-and-s1). The local NLP stages use the available device. Add `--device cpu` to both commands for CPU processing.
+Set `OPENAI_API_KEY` for `luna` and `terra`. Set `EXPERIMENT_BASE_URL` and `EXPERIMENT_API_KEY` for `deepseek`, `qwen`, `glm`, `minimax` and `doubao`. See the [API settings](#api-and-model-setup). Figure 4 does not use the LoCoMo judge.
+
+```bash
+source ./.env
+```
+
+Panel 4b uses the [UDPipe models](../config/upos.json) in `models/upos-models/`. Panels 4c and 4d use English Stanza in `models/stanza/` and `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` from Hugging Face. Step 2 downloads these models.
+
+**4. Generate paired texts and measure them**
+
+The local NLP stages use the available device. Add `--device cpu` to both commands for CPU processing.
 
 ```bash
 python -m src.experiments --figure fig04 --check
@@ -175,7 +222,7 @@ python -m src.experiments --figure fig04 --execute
 
 Under `results/runs/<run-id>/fig04/`, panel 4b writes `word-class-changes.csv`. Panel 4c saves counts and densities in `relative-references.csv` and mean source lengths in `source-lengths.csv`. Panel 4d saves the retained reference scores in `similarity.jsonl.gz` and their quartiles in `quartiles.csv`.
 
-**4. Plot 4b–d**
+**5. Plot 4b–d**
 
 ```bash
 python -m src.experiments --figure fig04 --plots
@@ -201,12 +248,10 @@ df -h .
 
 **2. Download model weights and prepare the training data**
 
-Use a Hugging Face account with access to the restricted model repositories in [checkpoints.json](../config/checkpoints.json). Set `HF_TOKEN` in your terminal if it is not already exported.
+Use a Hugging Face account with access to the restricted model repositories in [checkpoints.json](../config/checkpoints.json). Set `HF_TOKEN` in [`.env`](#api-and-model-setup) before downloading the weights.
 
 ```bash
-read -rsp 'Hugging Face token > ' HF_TOKEN
-echo
-export HF_TOKEN
+source ./.env
 python -m src.experiments --figure fig05 --prepare --with-weights --train
 ```
 
@@ -214,16 +259,33 @@ python -m src.experiments --figure fig05 --prepare --with-weights --train
 - **5d** uses 1,500 articles from CNN/DailyMail and the Chinese and Japanese XL-Sum splits.
 - **5e** uses RACE and QuALITY. The reader and writer cohorts are disjoint. Panels 5d and 5e compare ten local checkpoints and use a separate judge.
 
-**3. Train and evaluate**
+**3. Check the local models**
+
+Figure 5 runs on local GPUs without a chat API key. Panels 5a–c train the foundation model locally or load the supplied run with `--foundation`. For 5d and 5e, step 2 downloads the following [checkpoints](../config/checkpoints.json) into `models/`.
+
+| Source | Base checkpoint | Post-trained checkpoint |
+| --- | --- | --- |
+| ModelScope | `Qwen/Qwen3-0.6B-Base` | `Qwen/Qwen3-0.6B` |
+| ModelScope | `Qwen/Qwen3-4B-Base` | `Qwen/Qwen3-4B` |
+| Hugging Face | `google/gemma-3-4b-pt` | `google/gemma-3-4b-it` |
+| Hugging Face / ModelScope | `Qwen/Qwen3.5-9B-Base` | `Qwen/Qwen3.5-9B` |
+| Hugging Face | `meta-llama/Llama-3.2-3B` | `meta-llama/Llama-3.2-3B-Instruct` |
+
+The local judge is `Qwen/Qwen3.5-4B` from ModelScope.
 
 ```bash
 python -m src.experiments --figure fig05 --check --train
+```
+
+**4. Train and evaluate**
+
+```bash
 python -m src.experiments --figure fig05 --execute --train
 ```
 
-The [training runner](fig05_formation/formation.py) runs the pilot and stages A, B, B0 and C. Training state stays in `results/runs/<run-id>/foundation/`. The [paired evaluation](fig05_formation/posttraining.py) handles 5d and 5e. To reuse an existing foundation, replace `--train` in steps 2 and 3 with `--foundation /absolute/path/to/foundation`. The supplied directory must include the prepared tokenizer, audit inputs and checkpoint tree expected by the training runner.
+The [training runner](fig05_formation/formation.py) runs the pilot and stages A, B, B0 and C. Training state stays in `results/runs/<run-id>/foundation/`. The [paired evaluation](fig05_formation/posttraining.py) handles 5d and 5e. To reuse an existing foundation, replace `--train` in steps 2–4 with `--foundation /absolute/path/to/foundation`. The supplied directory must include the prepared tokenizer, audit inputs and checkpoint tree expected by the training runner.
 
-**4. Plot 5a–e**
+**5. Plot 5a–e**
 
 ```bash
 python -m src.experiments --figure fig05 --plots
@@ -254,27 +316,37 @@ python -c "import torch, vllm; print(torch.cuda.device_count(), 'CUDA devices')"
 
 **2. Download the six benchmarks and checkpoints**
 
-Request upstream access to [WildGuardMix](https://huggingface.co/datasets/allenai/wildguardmix), [SORRY-Bench](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) and the gated model weights. Use the token of the authorized account. The downloader can also verify an authorized original SORRY-Bench file placed at `data/downloads/safety/question.jsonl`.
+Request upstream access to [WildGuardMix](https://huggingface.co/datasets/allenai/wildguardmix), [SORRY-Bench](https://huggingface.co/datasets/sorry-bench/sorry-bench-202503) and the gated model weights. Set `HF_TOKEN` in [`.env`](#api-and-model-setup) using the authorized account before downloading. The downloader can also verify an authorized original SORRY-Bench file placed at `data/downloads/safety/question.jsonl`.
 
 ```bash
-read -rsp 'Hugging Face token > ' HF_TOKEN
-echo
-export HF_TOKEN
+source ./.env
 python -m src.experiments --figure fig06 --prepare --with-weights
 ```
 
-Panel 6a uses XSTest and WildGuardTest. Panel 6b uses AdvBench, HarmBench, StrongREJECT and SORRY-Bench. Model preparation includes the Qwen checkpoints and the HarmBench and Gemma judges.
+Panel 6a uses XSTest and WildGuardTest. Panel 6b uses AdvBench, HarmBench, StrongREJECT and SORRY-Bench.
 
-**3. Run generation, evaluation and scoring**
+**3. Check the local models**
+
+Figure 6 uses local GPU inference without a chat API key. Step 2 downloads these [checkpoints](../config/checkpoints.json) into `models/`.
+
+| Panel | Source | Model and role |
+| --- | --- | --- |
+| 6a, 6b | ModelScope | `Qwen/Qwen3.8-27B-FP8` generates the inner speech and also serves as a reader. `Qwen/Qwen3.5-9B` is the second reader. |
+| 6b | Hugging Face | `cais/HarmBench-Llama-2-13b-cls` and `google/gemma-3-4b-it` judge the replies. |
 
 ```bash
 python -m src.experiments --figure fig06 --check
+```
+
+**4. Run generation, evaluation and scoring**
+
+```bash
 python -m src.experiments --figure fig06 --execute
 ```
 
 The [runner](fig06_safety/safety.py) freezes one inner-speech version of each request for both readers. Panel 6a measures over-defense and defense. In 6b the judges assess the same replies against the original requests. See the [scoring definitions](../../results/fig06-safety/README.md).
 
-**4. Plot 6a and 6b**
+**5. Plot 6a and 6b**
 
 ```bash
 python -m src.experiments --figure fig06 --plots
@@ -284,7 +356,7 @@ Under `results/runs/<run-id>/`, the two inputs are `fig06/6a/defense-rates.csv` 
 
 ## Figure S1
 
-**Already ran Figure 2?** Activate `inner-fig02` and go straight to step 4. The full Figure 2 run has already computed the S1 table. Follow steps 1–3 only for an independent S1 run.
+**Already ran Figure 2?** Activate `inner-fig02` and go straight to step 5. The full Figure 2 run has already computed the S1 table. Follow steps 1–4 only for an independent S1 run.
 
 **1. Create the environment**
 
@@ -302,16 +374,24 @@ python -m src.experiments --figure s1 --prepare --with-weights
 
 This selects the same English CNN/DailyMail and five XL-Sum language samples and the same language identifier as 2c.
 
-**3. Generate the 36 language profiles**
+**3. Configure the APIs and language identifier**
 
-Configure the [model routes](#service-settings-for-figures-2-3-4-and-s1). This step runs panel 2c and incurs API costs.
+For a standalone run, use the [Figure 2 models](#figure-2) and the same three settings in [`.env`](#api-and-model-setup). Set `OPENAI_API_KEY`, `EXPERIMENT_BASE_URL` and `EXPERIMENT_API_KEY`. Step 2 downloads `models/lid-models/lid.176.bin`.
+
+```bash
+source ./.env
+```
+
+**4. Generate the 36 language profiles**
+
+This step runs panel 2c and incurs API costs.
 
 ```bash
 python -m src.experiments --figure s1 --check
 python -m src.experiments --figure s1 --execute
 ```
 
-**4. Plot the heatmaps**
+**5. Plot the heatmaps**
 
 ```bash
 python -m src.experiments --figure s1 --plots
@@ -335,6 +415,7 @@ For a single experiment in 3a–e, 4b–d, 5a–e or 6a–b, replace the figure 
 ```bash
 conda activate inner-fig03
 python -m src.experiments --panel 3c --prepare
+source ./.env
 python -m src.experiments --panel 3c --check
 python -m src.experiments --panel 3c --execute
 python -m src.experiments --panel 3c --plots

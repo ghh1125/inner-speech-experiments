@@ -8,6 +8,7 @@ English · [中文](README_chinese.md)
 
 ```text
 inner-speech-experiments/
+├── .env.example            # API keys, endpoints and model access
 ├── src/                    # Download data, train models and evaluate them
 │   ├── config/             # Datasets, prompts, model routes and checkpoints
 │   ├── data/               # Sampling and preprocessing
@@ -35,20 +36,20 @@ inner-speech-experiments/
 
 [Dataset downloads](src/experiments/resources.py) · [Model training](src/experiments/fig05_formation/foundation/) · [QA scoring](src/evaluation/qa.py) · [Safety evaluation](src/experiments/fig06_safety/)
 
-Choose a figure for the [step-by-step instructions](src/experiments/README.md#run-from-scratch). Each guide covers Conda setup, dataset downloads, Python execution and plotting.
+Choose a figure for the [step-by-step instructions](src/experiments/README.md#run-from-scratch). Each guide covers Conda setup, data downloads, API or local model setup, running the experiment and plotting.
 
 | Commands | Experiment | Requirements |
 | --- | --- | --- |
-| [Figure 2](src/experiments/README.md#figure-2) | Languages, emoji and symbols | Model APIs and fastText |
-| [Figure 3](src/experiments/README.md#figure-3) | QA, compression, reasoning and multi-agent communication | Model APIs and a LoCoMo judge endpoint |
-| [Figure 4](src/experiments/README.md#figure-4) | Word classes, reference density and semantic similarity | Model APIs, UDPipe, Stanza and MiniLM |
-| [Figure 5](src/experiments/README.md#figure-5) | Training, representations and post-training | Linux and CUDA |
-| [Figure 6](src/experiments/README.md#figure-6-on-a-local-gpu) | Defense, attack success and judge agreement | Linux, CUDA and authorized datasets and weights |
-| [Figure S1](src/experiments/README.md#figure-s1) | Character shares across six languages | Reuse the Figure 2c run |
+| [Figure 2](src/experiments/README.md#figure-2) | Languages, emoji and symbols | OpenAI and compatible chat APIs, local fastText |
+| [Figure 3](src/experiments/README.md#figure-3) | QA, compression, reasoning and multi-agent communication | OpenAI and compatible chat APIs, separate LoCoMo judge |
+| [Figure 4](src/experiments/README.md#figure-4) | Word classes, reference density and semantic similarity | OpenAI and compatible chat APIs, local UDPipe, Stanza and MiniLM |
+| [Figure 5](src/experiments/README.md#figure-5) | Training, representations and post-training | Local CUDA training and evaluation, Hugging Face and ModelScope weights |
+| [Figure 6](src/experiments/README.md#figure-6-on-a-local-gpu) | Defense, attack success and judge agreement | Local CUDA inference, gated datasets and weights |
+| [Figure S1](src/experiments/README.md#figure-s1) | Character shares across six languages | Reuse Figure 2c or use the Figure 2 setup |
 
 ### Figure 2 example
 
-Run from the repository root after setting up the [model routes and fonts](src/experiments/README.md#run-from-scratch). **The `--execute` step makes billable requests.**
+Use Bash in the repository root. For a full Figure 2 run, use the [`.env.example` template](.env.example) to set three API variables in your local `.env`. Check the [model IDs](src/config/models.json) and [emoji font](src/experiments/README.md#fonts-for-2a-and-5c). **`--execute` makes billable requests.**
 
 ```bash
 # 1. Create the environment
@@ -59,11 +60,28 @@ python -m pip install -r src/experiments/fig02_composition/requirements.txt
 # 2. Download the data
 python -m src.experiments --figure fig02 --prepare --with-weights
 
-# 3. Run the experiment
+# 3. Configure .env and the models
+test -e .env || (umask 077 && cp .env.example .env)
+```
+
+Edit `.env` and uncomment these three lines before continuing.
+
+| Variable | Value for Figure 2 |
+| --- | --- |
+| `EXPERIMENT_BASE_URL` | Your OpenAI-compatible provider's HTTPS base URL ending in `/v1` |
+| `EXPERIMENT_API_KEY` | The key for Gemini, DeepSeek, Qwen, GLM, MiniMax, Hunyuan and Doubao |
+| `OPENAI_API_KEY` | The OpenAI key for GPT 5.6 Luna |
+
+Step 2 downloads the fastText language identifier (`lid.176.bin`). See the [API and model guide](src/experiments/README.md#api-and-model-setup) for other figures.
+
+```bash
+source ./.env
+
+# 4. Run the experiment
 python -m src.experiments --figure fig02 --check --plots
 python -m src.experiments --figure fig02 --execute
 
-# 4. Plot the new results
+# 5. Plot the new results
 python -m src.experiments --figure fig02 --plots
 ```
 

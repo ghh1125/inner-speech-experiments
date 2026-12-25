@@ -8,6 +8,7 @@
 
 ```text
 inner-speech-experiments/
+├── .env.example            # API 接口和模型下载权限配置模板
 ├── src/                    # 数据下载、模型训练和测试
 │   ├── config/             # 数据集、提示词、模型接口和权重配置
 │   ├── data/               # 抽样与预处理
@@ -35,9 +36,9 @@ inner-speech-experiments/
 
 [数据集下载](src/experiments/resources.py) · [模型训练](src/experiments/fig05_formation/foundation/) · [问答评分](src/evaluation/qa.py) · [安全测试](src/experiments/fig06_safety/)
 
-[分图运行指南](src/experiments/README.md#run-from-scratch)按四步组织。先创建 Conda 环境，再下载数据集，用 Python 运行实验，最后绘制该次实验的结果。
+[分图运行指南](src/experiments/README.md#run-from-scratch)按五步组织。创建 Conda 环境、下载数据、配置接口或本地模型、运行实验、绘图。
 
-| 四步命令 | 实验 | 环境 |
+| 五步命令 | 实验 | 环境 |
 | --- | --- | --- |
 | [图 2](src/experiments/README.md#figure-2) | 语言、表情符号与其他符号 | 模型 API、fastText |
 | [图 3](src/experiments/README.md#figure-3) | 问答、压缩、推理词元与多智能体通信 | 模型 API、LoCoMo 评审服务 |
@@ -48,7 +49,7 @@ inner-speech-experiments/
 
 ### 以图 2 为例
 
-在仓库根目录执行，先确认[模型接口和字体](src/experiments/README.md#run-from-scratch)。`--execute` 会产生模型调用费用。
+在仓库根目录用 Bash 执行。完整运行图 2 时，按 [`.env.example` 模板](.env.example)在本地 `.env` 填写三个 API 变量，并确认[模型 ID](src/config/models.json) 和 [emoji 字体](src/experiments/README.md#fonts-for-2a-and-5c)。`--execute` 会产生模型调用费用。
 
 ```bash
 # 1. Create the environment
@@ -59,11 +60,28 @@ python -m pip install -r src/experiments/fig02_composition/requirements.txt
 # 2. Download the data
 python -m src.experiments --figure fig02 --prepare --with-weights
 
-# 3. Run the experiment
+# 3. Configure .env and the models
+test -e .env || (umask 077 && cp .env.example .env)
+```
+
+打开 `.env`，取消以下三行的注释并填入自己的配置，再继续执行。
+
+| 变量 | 图 2 使用的配置 |
+| --- | --- |
+| `EXPERIMENT_BASE_URL` | 兼容 OpenAI 的服务地址，以 `https://` 开头、`/v1` 结尾 |
+| `EXPERIMENT_API_KEY` | 调用 Gemini、DeepSeek、Qwen、GLM、MiniMax、Hunyuan 和 Doubao 的服务密钥 |
+| `OPENAI_API_KEY` | 调用 GPT 5.6 Luna 的 OpenAI 密钥 |
+
+第 2 步会下载 fastText 语言识别模型 `lid.176.bin`。其余各图见 [API 与本地模型配置](src/experiments/README.md#api-and-model-setup)。
+
+```bash
+source ./.env
+
+# 4. Run the experiment
 python -m src.experiments --figure fig02 --check --plots
 python -m src.experiments --figure fig02 --execute
 
-# 4. Plot the new results
+# 5. Plot the new results
 python -m src.experiments --figure fig02 --plots
 ```
 
