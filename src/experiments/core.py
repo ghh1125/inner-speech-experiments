@@ -34,6 +34,15 @@ def require(valid, message):
         raise Stop(message)
 
 
+def require_modules(*names):
+    """Check imports needed by later workers without initializing them here."""
+    missing = [name for name in names if importlib.util.find_spec(name) is None]
+    require(
+        not missing,
+        "Missing Python modules " + ", ".join(missing) + ". Install the dependencies in step 1 for this figure.",
+    )
+
+
 def sha(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
@@ -154,15 +163,36 @@ class Client:
         self.calls = self.hits = 0
 
     def info(self, model):
-        return self.config["models"][model]
+        info = self.config["models"].get(model)
+        require(isinstance(info, dict), f"Missing model configuration for {model}")
+        for field in ("id", "name", "provider"):
+            value = info.get(field)
+            require(
+                isinstance(value, str) and value.strip(),
+                f"Set models.{model}.{field} in the route configuration",
+            )
+        return info
 
     def service(self, model, auth=True):
         info = self.info(model)
-        provider = self.config["providers"][info["provider"]]
-        base = os.environ.get(provider["url_env"], provider.get("default_url", "")).rstrip("/")
-        parts = urlsplit(base)
+        provider = self.config["providers"].get(info["provider"])
+        require(isinstance(provider, dict), f"Unknown provider {info['provider']} for {model}")
+        for field in ("url_env", "key_env"):
+            value = provider.get(field)
+            require(isinstance(value, str) and value.strip(), f"Missing {field} for provider {info['provider']}")
+        base = os.environ.get(provider["url_env"], provider.get("default_url", ""))
+        require(isinstance(base, str), f"Set a valid URL for {provider['url_env']}")
+        base = base.rstrip("/")
+        try:
+            parts = urlsplit(base)
+            port = parts.port
+        except ValueError:
+            raise Stop(f"Invalid URL or port in {provider['url_env']}") from None
         require(
             parts.hostname
+            and port != 0
+            and not any(c.isspace() for c in base)
+            and not parts.path.rstrip("/").endswith("/chat/completions")
             and not (parts.username or parts.password or parts.query or parts.fragment)
             and (
                 parts.scheme == "https"

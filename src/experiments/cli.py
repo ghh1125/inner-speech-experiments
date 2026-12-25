@@ -88,7 +88,7 @@ def parser():
         "--prepare", action="store_true", help="Download and verify public inputs for the selected panels"
     )
     mode.add_argument(
-        "--check", action="store_true", help="Verify inputs and local dependencies. No inference."
+        "--check", action="store_true", help="Check inputs, API settings, hardware and plotting locally. No inference."
     )
     mode.add_argument(
         "--execute", action="store_true", help="Start real inference/training. Can incur substantial cost."
@@ -141,7 +141,7 @@ def parser():
     p.add_argument(
         "--train",
         action="store_true",
-        help="Retrain the 202M foundation from prepared pools on two CUDA devices (5a–c)",
+        help="Retrain the 202M foundation from prepared pools using available CUDA devices (5a–c)",
     )
     p.add_argument("--device", default="auto", choices=("auto", "cuda", "cpu"))
     p.add_argument(
@@ -255,10 +255,10 @@ class Context:
             if path:
                 setattr(self, name, path.expanduser().resolve())
         self.config_data = read(args.config)
-        require(
-            self.config_data.get("models") and self.config_data.get("providers"),
-            "Invalid route configuration",
-        )
+        require(isinstance(self.config_data, dict), "Invalid route configuration")
+        for field in ("models", "providers"):
+            entries = self.config_data.get(field)
+            require(isinstance(entries, dict) and entries, f"Missing or invalid {field} in {args.config}")
         self.run_id = args.run_id or datetime.now(timezone.utc).strftime("run-%Y%m%dT%H%M%S%fZ")
         self.run = run_path(self.run_id)
         self.client = Client(
@@ -382,10 +382,18 @@ def builders(ctx):
             raise Stop(f"Unknown panel {p}")
 
 
-def validate(ctx):
+def validate(ctx, plots=None):
+    from .resources import check_inputs
+
     jobs = []
     failures = []
     print("Checking inputs before starting any model inference.", flush=True)
+    check_inputs(ctx)
+    if plots is not None:
+        try:
+            plots.check_plotting(ctx.panels)
+        except (ImportError, ValueError, OSError, RuntimeError) as exc:
+            failures.append(f"Plotting  {exc or type(exc).__name__}")
     for panel, prepare in builders(ctx):
         try:
             job = prepare()
@@ -402,15 +410,10 @@ def validate(ctx):
         for model in sorted(providers):
             try:
                 ctx.client.service(model)
-            except (Stop, KeyError) as err:
+            except (Stop, KeyError, ValueError) as err:
                 missing.add(str(err))
-        if missing:
-            if ctx.execute:
-                failures.extend(sorted(missing))
-            else:
-                print("  Execution also needs the following settings (no live connection checked).")
-                for item in sorted(missing):
-                    print("   ", item)
+        failures.extend(sorted(missing))
+        print("API settings checked locally. Endpoint availability and model access are untested.")
         print("Call estimates precede retries and cache reuse. They are not spending limits.")
     if failures:
         for failure in failures:
@@ -472,19 +475,19 @@ def main(argv=None):
                 "Plan only. Use --prepare for public inputs, --check for prerequisites, --execute for fresh inference."
             )
             return 0
-        if args.plots:
+        plots = None
+        if args.plots or args.check:
             plots = module("fresh_plots", ROOT / "plotting/plot_run.py")
             if not (args.execute or args.check):
                 plots.render(plot_input(args, panels), panels, appendix=args.figure == "s1")
                 return 0
-            plots.check_plotting(panels)
         ctx = Context(args, panels)
         if args.prepare:
             from .resources import prepare
 
             prepare(ctx)
             return 0
-        jobs = validate(ctx)
+        jobs = validate(ctx, plots)
         if args.execute and jobs:
             os.umask(0o077)
             execute(ctx, jobs)

@@ -304,8 +304,6 @@ def main():
         }, ensure_ascii=False, indent=2))
         return
 
-    if torch.cuda.device_count() != 1:
-        raise RuntimeError("Exactly one explicitly selected GPU is required")
     torch.cuda.set_device(0)
     torch.set_num_threads(4)
     torch.set_float32_matmul_precision("high")

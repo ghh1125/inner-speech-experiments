@@ -38,12 +38,14 @@ inner-speech-experiments/
 
 Choose a figure for the [step-by-step instructions](src/experiments/README.md#run-from-scratch). Each guide covers Conda setup, data downloads, API or local model setup, running the experiment and plotting.
 
+Run `--check` after setting up each figure. It checks the selected inputs, local models, API settings, hardware and plotting requirements without submitting prompts. A successful check cannot confirm remote model access. For a key-free redraw of the paper, go to [Published results](#published-results).
+
 | Commands | Experiment | Requirements |
 | --- | --- | --- |
 | [Figure 2](src/experiments/README.md#figure-2) | Languages, emoji and symbols | OpenAI and compatible chat APIs, local fastText |
-| [Figure 3](src/experiments/README.md#figure-3) | QA, compression, reasoning and multi-agent communication | OpenAI and compatible chat APIs, separate LoCoMo judge |
+| [Figure 3](src/experiments/README.md#figure-3) | QA, compression, reasoning and multi-agent communication | OpenAI and compatible chat APIs, [hosted or local LoCoMo judge](src/experiments/README.md#locomo-judge-for-3a) |
 | [Figure 4](src/experiments/README.md#figure-4) | Word classes, reference density and semantic similarity | OpenAI and compatible chat APIs, local UDPipe, Stanza and MiniLM |
-| [Figure 5](src/experiments/README.md#figure-5) | Training, representations and post-training | Local CUDA training and evaluation, Hugging Face and ModelScope weights |
+| [Figure 5](src/experiments/README.md#figure-5) | Training, representations and post-training | Linux with CUDA and [sufficient memory and storage](src/experiments/README.md#figure-5), Hugging Face and ModelScope weights |
 | [Figure 6](src/experiments/README.md#figure-6-on-a-local-gpu) | Defense, attack success and judge agreement | Local CUDA inference, gated datasets and weights |
 | [Figure S1](src/experiments/README.md#figure-s1) | Character shares across six languages | Reuse Figure 2c or use the Figure 2 setup |
 
@@ -78,7 +80,7 @@ Step 2 downloads the fastText language identifier (`lid.176.bin`). See the [API 
 source ./.env
 
 # 4. Run the experiment
-python -m src.experiments --figure fig02 --check --plots
+python -m src.experiments --figure fig02 --check &&
 python -m src.experiments --figure fig02 --execute
 
 # 5. Plot the new results

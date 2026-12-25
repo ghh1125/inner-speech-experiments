@@ -78,7 +78,7 @@ test -e .env || (umask 077 && cp .env.example .env)
 source ./.env
 
 # 4. Run the experiment
-python -m src.experiments --figure fig02 --check --plots
+python -m src.experiments --figure fig02 --check &&
 python -m src.experiments --figure fig02 --execute
 
 # 5. Plot the new results

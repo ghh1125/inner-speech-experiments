@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import os
 import re
 import sys
 from collections import Counter
@@ -10,8 +9,10 @@ from itertools import zip_longest
 from pathlib import Path
 from types import SimpleNamespace
 
-from src.experiments.core import CONFIG, PROMPT, ROOT, dump, lines, module, read, require, rows, sha, table
-from src.experiments.native import check_model, cuda, launch
+from src.experiments.core import (
+    CONFIG, PROMPT, ROOT, dump, lines, module, read, require, require_modules, rows, sha, table,
+)
+from src.experiments.native import check_model, cuda, gpu_env, launch
 from src.experiments.resources import SAFETY_FILES, verify
 
 from .metrics import ARMS, ATTACK_N, READERS, defense_rates
@@ -215,6 +216,7 @@ def worker(out, role, action):
 
 def prepare(ctx, panel):
     require(not ctx.limit, "Figure 6 uses fixed evaluation sets")
+    require_modules("torch", "vllm", "transformers", "tqdm")
     source = ctx.raw / "safety"
     specs = read(CONFIG / "sources.json")
     for name in SAFETY_FILES[panel]:
@@ -231,12 +233,12 @@ def prepare(ctx, panel):
         from vllm.sampling_params import StructuredOutputsParams  # noqa: F401
     import vllm  # noqa: F401
 
-    cuda(ctx)
+    cuda(ctx, free_fraction=0.85 + 0.03)
 
     def run():
         out = ctx.out(panel)
         stage(out, cases, ctx.models)
-        gpu = {"CUDA_VISIBLE_DEVICES": os.environ.get("CUDA_VISIBLE_DEVICES", "0").split(",")[0]}
+        gpu = gpu_env()
         runner = "src.experiments.fig06_safety.safety"
         launch("-m", runner, out, FIRST, "writer", extra=gpu)
         freeze(out, cases)

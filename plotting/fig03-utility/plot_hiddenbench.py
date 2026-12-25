@@ -1,6 +1,7 @@
 """Single matched-team comparison. Bars show team accuracy and lines show final team input."""
 from pathlib import Path
 import csv
+import json
 
 import matplotlib as mpl
 mpl.use("Agg")
@@ -43,15 +44,34 @@ def forward(v):
 def inverse(v):
     return mapped(v,LEVELS,KNOTS)
 
+def model_label(rows):
+    """Keep the run's display name even when the deployment configuration changes."""
+    identities = {(r["model"], r.get("model_alias"), r.get("model_name")) for r in rows}
+    if len(identities) != 1:
+        raise ValueError("Expected one consistent HiddenBench model across all arms and sizes")
+    deployment, alias, name = identities.pop()
+    if not deployment:
+        raise ValueError("Missing HiddenBench deployment ID")
+    if alias is not None or name is not None:
+        if alias != "qwen" or not name or not name.strip():
+            raise ValueError("Expected the configured Qwen route and display name for Figure 3d")
+        return name
+    # Published and older summaries predate the two model metadata columns.
+    config = json.loads((REPO / "src/config/models.json").read_text(encoding="utf-8"))
+    qwen = config["models"]["qwen"]
+    return qwen["name"] if deployment == qwen["id"] else deployment
+
+
 def get_data(source):
-    with source.open(newline="") as file:
+    with source.open(newline="", encoding="utf-8") as file:
         rows=list(csv.DictReader(file))
     assert len(rows)==10
+    label = model_label(rows)
     acc,totals={},{}
     for arm in ARMS:
         sub=sorted((r for r in rows if r["condition"]==arm),key=lambda r:int(r["agents"]))
         assert [int(r["agents"]) for r in sub] == list(SIZES)
-        assert all((r["model"],r["dataset"],r["paired_tasks"])==("qwen3.8-flash","HiddenBench","58") for r in sub)
+        assert all((r["dataset"],r["paired_tasks"])==("HiddenBench","58") for r in sub)
         acc[arm]=np.array([float(r["team_accuracy_pct"]) for r in sub])
         np.testing.assert_allclose(acc[arm],[100*int(r["team_correct"])/58 for r in sub],atol=1e-10)
         totals[arm]=np.array([float(r["mean_final_input_tokens_per_team"]) for r in sub])
@@ -61,20 +81,20 @@ def get_data(source):
             assert np.all(acc[arm] <= 25)
             assert np.all((TICKS[0] < totals[arm]) & (totals[arm] < TICKS[-1]))
         np.testing.assert_allclose(inverse(forward(totals[arm])),totals[arm],rtol=1e-12)
-    return acc,totals
+    return acc,totals,label
 
 def marker(arm):
     _,_,color,_,shape,ms,_=ARMS[arm]
     return dict(linestyle="none",marker=shape,markersize=ms,markeredgecolor=color if arm=="NL" else "white",
                 markerfacecolor="white" if arm=="NL" else color,markeredgewidth=.78 if arm=="NL" else .36)
 
-def header(fig):
+def header(fig, model_name):
     def txt(x,y,t,s,*,weight="bold",color=INK,align="left",family="DejaVu Sans",va="center"):
         return fig.text(x/W,1-y/H,t,ha=align,va=va,fontsize=s,fontweight=weight,color=color,family=family)
     txt(5.75,13.25,"d",10.05,color=TITLE,family="Arial",va="baseline")
     txt(18.4,13.25,"Same-model agent scaling on HiddenBench",9.85,color=TITLE,family="Arial",va="baseline")
     fig.add_artist(Line2D([5.75/W,1-5.75/W],[1-18.7/H]*2,lw=.56,color=RULE,transform=fig.transFigure))
-    txt(7.2,27.3,"Qwen3.8-Flash",8.25)
+    txt(7.2,27.3,model_name,8.25)
     txt(W-7.2,27.6,"58 paired tasks per team size",6.25,weight="medium",color=MUTED,align="right")
     by,ly=39.4,50.0
     txt(7.2,by,"Bars",6.45)
@@ -98,9 +118,9 @@ def draw(source=DATA, output=OUT):
         "text.color":INK,"axes.linewidth":.55,"pdf.fonttype":42,"svg.fonttype":"none",
         "figure.facecolor":"white","savefig.facecolor":"white","savefig.transparent":False,
         "axes.facecolor":"white","lines.solid_capstyle":"round","svg.hashsalt":"hiddenbench-d"})
-    acc,totals=get_data(source)
+    acc,totals,model_name=get_data(source)
     fig=plt.figure(figsize=(3.503937008,H/72),dpi=300)
-    header(fig)
+    header(fig, model_name)
     x=np.arange(len(SIZES),dtype=float)
     left,right,top,bottom=28.0,41.5,61.6,24.7
     ax=fig.add_axes([left/W,bottom/H,(W-left-right)/W,(H-bottom-top)/H])
@@ -151,7 +171,7 @@ def draw(source=DATA, output=OUT):
     with pymupdf.open(output/(STEM+".pdf")) as doc:
         p=doc[0]
         assert len(doc)==1 and "DeepSeek" not in p.get_text() and "AgentsNet" not in p.get_text()
-        assert p.get_text().count("Qwen3.8-Flash")==1 and p.get_text().count("HiddenBench")==1
+        assert model_name in p.get_text() and p.get_text().count("HiddenBench")==1
         p.get_pixmap(dpi=600,alpha=False).save(output/(STEM+".png"))
 
 if __name__=="__main__":

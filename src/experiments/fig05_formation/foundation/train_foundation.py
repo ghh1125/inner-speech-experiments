@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Full 202M random-initialization trainer: 200-step pilot or finite Stage A.
 
-Run with torchrun, one or two ranks. Never loads external pretrained weights.
+Run with torchrun on the visible GPUs. Never loads external pretrained weights.
 """
 import argparse, contextlib, hashlib, json, math, os, random, signal, time
 from pathlib import Path
@@ -11,10 +11,13 @@ import torch.distributed as dist
 from torch.nn.parallel import DistributedDataParallel as DDP
 from transformers import Qwen3Config, Qwen3ForCausalLM
 from tokenizers import Tokenizer
-from collect_candidates import save, LANGS
 import shutil
 from datetime import timedelta
 from tqdm import tqdm
+if __package__:
+    from .collect_candidates import save, LANGS
+else:
+    from collect_candidates import save, LANGS
 
 # Fixed before the first scientific training step. No mixed-form demonstrations.
 PROBES=[
@@ -31,6 +34,7 @@ PROBES=[
 BATCH_TOKENS=131072
 SEQ=2048
 MICRO=4
+SEQUENCES_PER_STEP = BATCH_TOKENS // SEQ
 STOP=False
 def stop(*_):
     global STOP
@@ -45,15 +49,15 @@ class Sampler:
         self.affine={}
         for k,arr in self.pools.items():
             n=(len(arr)-1)//SEQ
-            if n<64:raise RuntimeError('Insufficient full sequences in '+k)
+            if n<SEQUENCES_PER_STEP:raise RuntimeError('Insufficient full sequences in '+k)
             a=1000003
             while math.gcd(a,n)!=1:a+=2
             b=int(hashlib.sha256(('42:'+k).encode()).hexdigest()[:12],16)%n
             self.affine[k]=(n,a,b)
-    def batch(self,step,rank,world=2):
+    def batch(self,step,rank,world):
         rng=random.Random(42+step)
         blocks=[];indices=[]
-        for i in range(64):
+        for i in range(SEQUENCES_PER_STEP):
             k=self.keys[rng.randrange(len(self.keys))] if len(self.keys)>1 else self.keys[0]
             n,a,b=self.affine[k];idx=self.counts[k]
             if not self.repeat and idx>=n:raise RuntimeError('No-replacement pool exhausted: '+k)
@@ -79,10 +83,10 @@ def main():
     p.add_argument('--max-wall-seconds',type=float,required=True)
     args=p.parse_args();root=args.root
     rank=int(os.environ['RANK']);local=int(os.environ['LOCAL_RANK']);world=int(os.environ['WORLD_SIZE'])
-    if world not in (1,2):raise RuntimeError('Configuration supports one or two ranks')
-    accum=BATCH_TOKENS//(world*MICRO*SEQ)
-    if world*MICRO*SEQ*accum!=BATCH_TOKENS:raise RuntimeError('Global batch mismatch')
-    if args.mode=='pilot' and world!=2:raise RuntimeError('Original pilot protocol requires two ranks')
+    if BATCH_TOKENS % SEQ or world > SEQUENCES_PER_STEP:
+        raise RuntimeError('Each rank must receive at least one full sequence per update')
+    # All ranks synchronize on the same final backward pass, even for uneven splits.
+    accum = math.ceil(SEQUENCES_PER_STEP / (world * MICRO))
     torch.cuda.set_device(local)
     dist.init_process_group('nccl',device_id=torch.device('cuda',local),timeout=timedelta(minutes=3))
     torch.set_num_threads(4);torch.set_float32_matmul_precision('high')
@@ -102,7 +106,7 @@ def main():
         pools={'en':stage['path']}
     else:
         pools={k.rsplit('.',1)[0]:v['path'] for k,v in prep['pools'].items()
-               if k.endswith('.train') and v['tokens']>SEQ*64}
+               if k.endswith('.train') and v['tokens']>BATCH_TOKENS}
         if not set(LANGS).issubset(pools):raise RuntimeError('Pilot missing language coverage')
     sampler=Sampler(pools,repeat=pilot)
     cfg=Qwen3Config(vocab_size=65536,hidden_size=1024,intermediate_size=2816,
@@ -165,7 +169,9 @@ def main():
         if data['config']['tokenizer_sha256']!=prep['tokenizer_sha256']:raise RuntimeError('Resume tokenizer mismatch')
         if data['config']['batch_tokens']!=BATCH_TOKENS:raise RuntimeError('Resume global batch mismatch')
         model.load_state_dict(data['model']);opt.load_state_dict(data['optimizer'])
-        sampler.counts=data['sampler_counts'].copy();r=data['rng'][rank]
+        sampler.counts=data['sampler_counts'].copy()
+        # Newly added ranks inherit a saved stream. Sampling is keyed by global step.
+        r=data['rng'][rank % len(data['rng'])]
         random.setstate(r['python']);np.random.set_state(r['numpy']);torch.set_rng_state(r['torch']);torch.cuda.set_rng_state(r['cuda'])
         if rank==0:
             with (out/'configuration-history.jsonl').open('a') as f:
@@ -246,14 +252,19 @@ def main():
         lr=lr_at(step,pilot)
         for group in opt.param_groups:group['lr']=lr
         opt.zero_grad(set_to_none=True);loss_sum=torch.zeros((),device='cuda')
-        for micro in range(accum):
-            ids=batch[micro*MICRO:(micro+1)*MICRO].to('cuda',non_blocking=True)
+        for micro, chunk in enumerate(batch.tensor_split(accum)):
+            ids=chunk.to('cuda',non_blocking=True)
             ctx=ddp.no_sync() if micro<accum-1 else contextlib.nullcontext()
-            with ctx,torch.autocast('cuda',dtype=torch.bfloat16):
-                output=ddp(input_ids=ids[:,:-1],use_cache=False)
-                loss=torch.nn.functional.cross_entropy(output.logits.reshape(-1,65536).float(),
-                                                       ids[:,1:].reshape(-1))/accum
-            loss.backward();loss_sum+=loss.detach()
+            with ctx:
+                with torch.autocast('cuda',dtype=torch.bfloat16):
+                    output=ddp(input_ids=ids[:,:-1],use_cache=False)
+                    loss=torch.nn.functional.cross_entropy(output.logits.reshape(-1,65536).float(),
+                                                           ids[:,1:].reshape(-1))
+                    # DDP averages ranks. Weight by the actual number of scored tokens
+                    # so each token contributes equally, including partial microbatches.
+                    loss = loss * (world * ids.size(0) * SEQ / BATCH_TOKENS)
+                loss.backward()
+            loss_sum+=loss.detach()
         norm=torch.nn.utils.clip_grad_norm_(model.parameters(),1.)
         flag=torch.tensor(int(not torch.isfinite(loss_sum) or not torch.isfinite(norm)),device='cuda')
         dist.all_reduce(flag,op=dist.ReduceOp.MAX)
@@ -314,7 +325,7 @@ def main():
                                'loss_close':bool(np.isclose(got['loss'],ref['loss'],rtol=.001,atol=.001))})
             passed=len(checks)==10 and all(c['sample_match'] and c['lr_match'] and c['loss_close'] for c in checks)
             windows=[BATCH_TOKENS*50/sum(timings[j:j+50]) for j in [0,50,100]]
-            rate=min(windows);needed_gpu_hours=6_400_000_000/rate*2/3600
+            rate=min(windows);needed_gpu_hours=6_400_000_000/rate*world/3600
             result={'mode':'pilot','steps':200,'replay_steps':10,'resume_check_passed':passed,
                     'resume_checks':checks,'throughput_windows_tokens_sec':windows,
                     'conservative_tokens_sec':rate,'projected_training_gpu_hours':needed_gpu_hours,

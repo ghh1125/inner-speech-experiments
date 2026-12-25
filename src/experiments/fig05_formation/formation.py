@@ -5,8 +5,8 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
-from src.experiments.core import CONFIG, ROOT, dump, lines, module, read, require, rows
-from src.experiments.native import check_hashes, cuda, digest, files, launch
+from src.experiments.core import CONFIG, ROOT, dump, lines, module, read, require, require_modules, rows
+from src.experiments.native import check_hashes, cuda, digest, files, gpu_env, launch
 
 EXP = ROOT / "src/experiments/fig05_formation"
 TRAIN = EXP / "foundation"
@@ -71,7 +71,7 @@ def pool_manifests(source, with_symbols):
     return result
 
 
-def retrain(ctx, panels, manifests):
+def retrain(ctx, panels, manifests, workers):
     dest = ctx.run / "foundation"
     for name, contents in manifests.items():
         p = dest / name
@@ -95,7 +95,7 @@ def retrain(ctx, panels, manifests):
                 "-m",
                 "torch.distributed.run",
                 "--standalone",
-                "--nproc-per-node=2",
+                f"--nproc-per-node={workers}",
                 TRAIN / "train_foundation.py",
                 "--mode",
                 mode,
@@ -105,15 +105,24 @@ def retrain(ctx, panels, manifests):
                 "86400",
             )
         elif mode in ("stage-b", "stage-b0"):
-            launch(TRAIN / "train_stage_b.py", "--mode", mode, "--root", dest)
+            launch(TRAIN / "train_stage_b.py", "--mode", mode, "--root", dest, extra=gpu_env())
         else:
-            launch(TRAIN / "train_stage_c.py", "--root", dest)
+            launch(TRAIN / "train_stage_c.py", "--root", dest, extra=gpu_env())
         require(done.exists(), f"{mode} paused before completion. Resume with --run-id {ctx.run_id}.")
     return dest
 
 
 def training(ctx, panels):
     require(not ctx.limit, "5a–c use a fixed set of concepts. Select other panels for --limit.")
+    require_modules("numpy", "tqdm", "torch", "tokenizers", "transformers")
+    if ctx.train:
+        require_modules("requests", "pyarrow", "regex")
+    if "5a" in panels:
+        require_modules("lingua", "regex", "unicodedataplus", "emoji", "pandas", "matplotlib")
+    if "5b" in panels:
+        require_modules("regex")
+    if "5c" in panels:
+        require_modules("matplotlib")
     materials = ctx.raw / "unicode/materials.jsonl"
     base = ctx.foundation
     info = read(CONFIG / "foundation.json")
@@ -130,14 +139,30 @@ def training(ctx, panels):
     check_hashes(data)
     cohort = [r["id"] for r in lines(materials) if r["domain"] != "formula"]
     require(len(set(cohort)) == len(cohort) == 1378, "Expected 1,378 concepts")
+    visible = cuda(ctx, free_gib=20 if "5c" in panels else 0)
     if ctx.train:
-        config = pool_manifests(base, bool({"5b", "5c"}.intersection(panels)))
+        import torch.distributed as dist
+        from .foundation.train_foundation import SEQUENCES_PER_STEP
+
+        require(dist.is_nccl_available(), "Training requires PyTorch with NCCL support")
+        # Every participating rank needs at least one sequence per update.
+        workers = min(visible, SEQUENCES_PER_STEP)
+        # Match the scratch-space checks in train_stage_b and train_stage_c.
+        dest = ctx.run / "foundation"
+        volume = next(path for path in (dest, *dest.parents) if path.exists())
+        with_symbols = bool({"5b", "5c"}.intersection(panels))
+        required = 200
+        if not (dest / "runs/stage-b-pair/protocol.json").exists():
+            required += 20
+        elif with_symbols and not (dest / "runs/stage-c/protocol.json").exists():
+            required += 8
         require(
-            shutil.disk_usage(ROOT).free > 200 * 1024**3, "Training guard requires more than 200 GiB free"
+            shutil.disk_usage(volume).free >= required * 1024**3,
+            f"Training needs at least {required} GiB free on the volume containing {dest}",
         )
+        config = pool_manifests(base, with_symbols)
     else:
         weights(base, panels)
-    cuda(ctx, 2 if ctx.train else 1)
     from tokenizers import Tokenizer  # noqa: F401
     from transformers import Qwen3Config, Qwen3ForCausalLM  # noqa: F401
 
@@ -150,7 +175,7 @@ def training(ctx, panels):
         from transformers.modeling_utils import ALL_ATTENTION_FUNCTIONS  # noqa: F401
 
     def run():
-        root = retrain(ctx, panels, config) if ctx.train else base
+        root = retrain(ctx, panels, config, workers) if ctx.train else base
         weights(root, panels)
         results = {}
         if {"5a", "5b"}.intersection(panels):
@@ -212,7 +237,7 @@ def training(ctx, panels):
             results["mean_distances"] = [dist.tolist() for _, _, dist in pairs]
         return results
 
-    source = "new pilot and training" if ctx.train else "local weight snapshots"
+    source = f"pilot and Stage A on {workers} GPU(s)" if ctx.train else "local weight snapshots"
     return ctx.job(",".join(panels), f"{source}, 1,378 paired expressions", [], None, run)
 
 

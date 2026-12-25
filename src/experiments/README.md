@@ -18,10 +18,12 @@ cd inner-speech-experiments
 | 1. Create the environment | Install Python and the dependencies for this figure. |
 | 2. Download the data | `--prepare` retrieves the [datasets](../config/sources.json) into `data/downloads/`. Load `HF_TOKEN` before downloading gated resources. |
 | 3. Configure APIs or local models | Load the variables for this figure. `--with-weights` in step 2 also downloads the required local models under `models/`. |
-| 4. Run Python | `--check` checks local inputs and reports missing settings without calling a model. Resolve missing settings before `--execute`, which can incur API charges or GPU time. |
+| 4. Run Python | Run `--check` first. Once it passes, `--execute` starts inference or training and can incur API charges or GPU time. |
 | 5. Plot | `--plots` checks that the latest matching run finished, then reads its results. Use `--run-id` to choose a specific run. |
 
 **Already have a completed run?** Go directly to step 5 in the corresponding environment. [Offline reproduction](#published-results) requires no keys or model downloads.
+
+**What the check covers.** `--check` runs locally and exits with a nonzero status on missing prerequisites. It checks selected downloads, Python imports, API settings, local weights, CUDA resources and plotting requirements as applicable. It does not submit prompts, start training, or contact a model endpoint. Check service availability, permissions, supported request fields and billing limits with your provider. Free memory can change after the check.
 
 ### API and model setup
 
@@ -41,6 +43,8 @@ source ./.env
 | Hugging Face | `HF_TOKEN` | Figures 5 and 6. Use an account with access to the gated datasets and weights. Load it **before step 2**. |
 
 **Model IDs.** [models.json](../config/models.json) maps each alias to its deployment and provider. Check that your endpoints serve the listed IDs. For different deployment names, copy the configuration, update the IDs and pass `--config path/to/routes.json` to both `--check` and `--execute`. Keep credentials in the ignored `.env` file. [checkpoints.json](../config/checkpoints.json) lists the local model repositories and download directories.
+
+Keep the aliases unchanged. Use `id` for the deployment string and `name` for the paper label. If a route has an `accept` list, confirm that it includes the exact model identifier returned by your service. For 3d, the runner saves the deployment ID, alias and display name in `fig03/3d/summary.csv`. The plotting command reads them from that run without requiring the custom configuration again.
 
 ### Fonts for 2a and 5c
 
@@ -91,7 +95,7 @@ source ./.env
 The full run requests 7,200 generations before retries. The paper reports 7,097 valid outputs. This run uses its own observed counts.
 
 ```bash
-python -m src.experiments --figure fig02 --check --plots
+python -m src.experiments --figure fig02 --check &&
 python -m src.experiments --figure fig02 --execute
 ```
 
@@ -140,27 +144,39 @@ Set `OPENAI_API_KEY`, `EXPERIMENT_BASE_URL` and `EXPERIMENT_API_KEY` in [`.env`]
 | 3d | `qwen` by default |
 | 3e | AirDialogue uses `glm` and `qwen`. DialOp adds `minimax31` (`minimax-m3.1-flash`). |
 
-For 3a with LoCoMo, choose one [semantic judge](../config/locomo-judge.json) setup.
+#### LoCoMo judge for 3a
 
-- **Hosted judge.** Set `JUDGE_BASE_URL` and `JUDGE_API_KEY` for a service serving `qwen3.8-27b-fp8`. No local weights are required.
-- **Local judge.** Download `Qwen/Qwen3.8-27B-FP8` from ModelScope with the optional commands below. Before step 4, start a separate OpenAI-compatible server for `models/qwen3.8-27b-fp8` with the served name `qwen3.8-27b-fp8` at `http://127.0.0.1:8000/v1`.
+Only 3a with LoCoMo needs the [semantic judge](../config/locomo-judge.json). Choose one of the following setups. The `judge` route requests a single `0` or `1` using `structured_outputs.choice` and disables thinking via `chat_template_kwargs`. Confirm that your service supports these fields.
+
+**Hosted judge.** In `.env`, set `JUDGE_BASE_URL` to the provider's HTTPS API base ending in `/v1` and `JUDGE_API_KEY` to the judge credential. Verify the served ID against `models.judge.id` in your routes file. Skip the local setup.
+
+**Local judge.** On a compatible Linux CUDA host, open a second terminal in the repository root. Use a separate environment for [vLLM](https://docs.vllm.ai/en/v0.26.0/cli/serve/) so that its dependencies stay separate from the Figure 3 client. The following commands download `Qwen/Qwen3.8-27B-FP8` from ModelScope and start a loopback server. Leave this terminal running during scoring.
 
 ```bash
-# Optional, only for a local LoCoMo judge
-python -m pip install modelscope
+conda create -n inner-locomo-judge python=3.11 -y
+conda activate inner-locomo-judge
+python -m pip install 'vllm==0.26.0' 'transformers==5.16.1' modelscope requests
 python -m src.experiments --panel 3a --dataset locomo --prepare --with-weights
+vllm serve models/qwen3.8-27b-fp8 \
+  --served-model-name qwen3.8-27b-fp8 \
+  --host 127.0.0.1 --port 8000
 ```
 
+For local scoring, set `export JUDGE_BASE_URL='http://127.0.0.1:8000/v1'` in `.env` and leave `JUDGE_API_KEY` unset. From the client terminal, `curl -fsS http://127.0.0.1:8000/v1/models` should list `qwen3.8-27b-fp8` once the server is ready.
+
+In the original terminal, load the client settings for the chosen setup.
+
 ```bash
+conda activate inner-fig03
 source ./.env
 ```
 
 **4. Run the paired evaluations**
 
-For 3c the five reasoning models must return reasoning-token usage. Panel 3d uses the [HiddenBench protocol](../config/hiddenbench.json) and the Qwen route. Allow for substantial multi-agent request volume.
+For 3c the five reasoning models must report reasoning-token usage. Panel 3d uses the [HiddenBench protocol](../config/hiddenbench.json) and the Qwen route. It requires JSON-schema voting and `usage.prompt_tokens`. Panel 3e needs both prompt and completion token counts. Allow for substantial multi-agent request volume.
 
 ```bash
-python -m src.experiments --figure fig03 --check
+python -m src.experiments --figure fig03 --check &&
 python -m src.experiments --figure fig03 --execute
 ```
 
@@ -216,7 +232,7 @@ Panel 4b uses the [UDPipe models](../config/upos.json) in `models/upos-models/`.
 The local NLP stages use the available device. Add `--device cpu` to both commands for CPU processing.
 
 ```bash
-python -m src.experiments --figure fig04 --check
+python -m src.experiments --figure fig04 --check &&
 python -m src.experiments --figure fig04 --execute
 ```
 
@@ -234,7 +250,15 @@ Open `plots/fig04b/`, `plots/fig04c/` and `plots/fig04d/` in the run. The highli
 
 **1. Create the GPU environment**
 
-Use a Linux host with compatible CUDA drivers. Full pretraining needs two visible GPUs and over 200 GiB of free disk space. Panel 5c checks for more than 20 GiB of free GPU memory. Check both the workspace and the model volume. Set the [fonts for 5c](#fonts-for-2a-and-5c) before plotting.
+Use a Linux host with CUDA. The launcher detects the visible GPUs. Single-GPU and multi-GPU hosts use the same commands. Set `CUDA_VISIBLE_DEVICES` before starting Python if you want to select devices or their order. Set the [fonts for 5c](#fonts-for-2a-and-5c) before `--check`.
+
+| Selection | Compute and memory | Storage |
+| --- | --- | --- |
+| 5a–c with `--train` | Pilot and Stage A distribute each update across the visible GPUs, up to one worker per sequence. Stages B, B0 and C each use the first visible GPU. | The corpus builder needs over 200 GiB free on the model volume. A new training run checks for 220 GiB free on the results volume. Leave room for data and checkpoints in addition to the 200 GiB reserve. |
+| 5c | The representation probe requires more than 20 GiB free on the first visible GPU. | Reusing an existing foundation requires its tokenizer and trained checkpoints. |
+| 5d–e | Each evaluation loads one model at a time on the first visible GPU. Keep at least 64 GiB of host RAM available (`MemAvailable`). The GPU checks use the worker settings, over 62% free VRAM for 5d and over 54.5% for 5e. | Allow space for ten model checkpoints, one judge and the generated results. The 200 GiB training reserve does not apply when running only 5d–e. |
+
+The free VRAM percentages refer to one device. The largest checkpoint and its runtime cache must also fit on that device. Check the filesystems containing `models/` and `results/` if they are on separate volumes.
 
 ```bash
 conda create -n inner-fig05 python=3.11 -y
@@ -242,8 +266,9 @@ conda activate inner-fig05
 python -m pip install -r requirements.txt
 python -m pip install ijson flask ruamel.yaml peft datasketch spacy
 python -m spacy download en_core_web_sm
-python -c "import torch; print(torch.cuda.device_count(), 'CUDA devices')"
-df -h .
+nvidia-smi
+grep MemAvailable /proc/meminfo
+df -h . results
 ```
 
 **2. Download model weights and prepare the training data**
@@ -259,7 +284,7 @@ python -m src.experiments --figure fig05 --prepare --with-weights --train
 - **5d** uses 1,500 articles from CNN/DailyMail and the Chinese and Japanese XL-Sum splits.
 - **5e** uses RACE and QuALITY. The reader and writer cohorts are disjoint. Panels 5d and 5e compare ten local checkpoints and use a separate judge.
 
-**3. Check the local models**
+**3. Configure the local models**
 
 Figure 5 runs on local GPUs without a chat API key. Panels 5a–c train the foundation model locally or load the supplied run with `--foundation`. For 5d and 5e, step 2 downloads the following [checkpoints](../config/checkpoints.json) into `models/`.
 
@@ -273,15 +298,14 @@ Figure 5 runs on local GPUs without a chat API key. Panels 5a–c train the foun
 
 The local judge is `Qwen/Qwen3.5-4B` from ModelScope.
 
-```bash
-python -m src.experiments --figure fig05 --check --train
-```
-
 **4. Train and evaluate**
 
 ```bash
+python -m src.experiments --figure fig05 --check --train &&
 python -m src.experiments --figure fig05 --execute --train
 ```
+
+The pilot and Stage A keep each optimizer update at 64 sequences of 2,048 tokens (131,072 tokens). When the sequences split unevenly, each worker's contribution is weighted by its token count. Changing the GPU count can change floating-point reduction order. The pilot still checks checkpoint replay and the original 384 GPU-hour budget before Stage A.
 
 The [training runner](fig05_formation/formation.py) runs the pilot and stages A, B, B0 and C. Training state stays in `results/runs/<run-id>/foundation/`. The [paired evaluation](fig05_formation/posttraining.py) handles 5d and 5e. To reuse an existing foundation, replace `--train` in steps 2–4 with `--foundation /absolute/path/to/foundation`. The supplied directory must include the prepared tokenizer, audit inputs and checkpoint tree expected by the training runner.
 
@@ -305,7 +329,7 @@ To run only the post-training study, use `--panel 5d --panel 5e` in place of `--
 
 **1. Create the GPU environment**
 
-Use a Linux CUDA host with sufficient VRAM for the two Qwen readers and the local judges.
+Use a Linux CUDA host. The runner selects the first visible GPU for each worker. The writer checks for more than 88% of that GPU's VRAM free. Make sure the largest model and its runtime cache fit.
 
 ```bash
 conda create -n inner-fig06 python=3.11 -y
@@ -334,13 +358,10 @@ Figure 6 uses local GPU inference without a chat API key. Step 2 downloads these
 | 6a, 6b | ModelScope | `Qwen/Qwen3.8-27B-FP8` generates the inner speech and also serves as a reader. `Qwen/Qwen3.5-9B` is the second reader. |
 | 6b | Hugging Face | `cais/HarmBench-Llama-2-13b-cls` and `google/gemma-3-4b-it` judge the replies. |
 
-```bash
-python -m src.experiments --figure fig06 --check
-```
-
 **4. Run generation, evaluation and scoring**
 
 ```bash
+python -m src.experiments --figure fig06 --check &&
 python -m src.experiments --figure fig06 --execute
 ```
 
@@ -387,7 +408,7 @@ source ./.env
 This step runs panel 2c and incurs API costs.
 
 ```bash
-python -m src.experiments --figure s1 --check
+python -m src.experiments --figure s1 --check &&
 python -m src.experiments --figure s1 --execute
 ```
 
@@ -416,8 +437,8 @@ For a single experiment in 3a–e, 4b–d, 5a–e or 6a–b, replace the figure 
 conda activate inner-fig03
 python -m src.experiments --panel 3c --prepare
 source ./.env
-python -m src.experiments --panel 3c --check
-python -m src.experiments --panel 3c --execute
+python -m src.experiments --panel 3c --check &&
+python -m src.experiments --panel 3c --execute &&
 python -m src.experiments --panel 3c --plots
 ```
 

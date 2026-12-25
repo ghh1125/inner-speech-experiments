@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from src.experiments.core import DATASETS, dump, first, read, require, sha, table
+from src.experiments.native import check_model, files
 from src.data.corpus import corpus, processed, public_inputs
 from src.experiments.fig03_utility.qa import MODELS
 from src.generation.encode import encode
@@ -158,23 +159,32 @@ def prepare(ctx, panels):
     if "4b" in panels:
         from .wordclasses import MODELS as TAGGERS
 
-        missing = [
-            lang for lang in TAGGERS if not (ctx.models / "upos-models" / (lang + ".udpipe")).is_file()
-        ]
-        require(not missing, f"Missing UDPipe models for {', '.join(missing)}. Run python -m src.experiments --panel 4b --prepare --with-weights.")
+        files([ctx.models / "upos-models" / item["file"] for item in TAGGERS.values()])
     if refs:
         if ctx.frames:
             for (ds, sid), (text, _) in groups.items():
                 load_frames(ctx.frames, ds, sid, text)
         else:
+            folder = ctx.models / "stanza"
+            files([folder / "resources.json"])
+            processors = ("tokenize", "mwt", "pos", "lemma", "depparse", "ner")
+            missing = [
+                name for name in processors
+                if not any(p.is_file() and p.stat().st_size for p in (folder / "en" / name).glob("*.pt"))
+            ]
             require(
-                (ctx.models / "stanza/resources.json").is_file(),
-                "Missing Stanza model files under --models/stanza",
+                not missing,
+                "Missing English Stanza weights for " + ", ".join(missing) + ". Repeat --prepare --with-weights.",
             )
             import stanza  # noqa: F401
-        require((ctx.models / MINILM / "config.json").is_file(), "Missing local " + MINILM)
-        import torch  # noqa: F401
+        check_model(ctx.models / MINILM)
+        import torch
         from transformers import AutoModel, AutoTokenizer  # noqa: F401
+
+        require(
+            ctx.device != "cuda" or torch.cuda.is_available(),
+            "No CUDA device available for Figure 4. Use --device cpu or check CUDA.",
+        )
     return ctx.job(
         ",".join(panels),
         f"{len(groups)} matched sources, {len(models)} writers",

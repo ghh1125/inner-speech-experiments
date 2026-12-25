@@ -5,7 +5,7 @@ import os
 import subprocess
 import sys
 
-from src.experiments.core import ROOT, module, read, require, rows
+from src.experiments.core import ROOT, module, read, require, require_modules, rows
 
 HERE = Path(__file__).resolve().parent
 UTILITY = HERE / "fig03-utility"
@@ -15,10 +15,28 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 os.environ.setdefault("MPLCONFIGDIR", str(ROOT / "build/.mpl"))
 
 
+def representation_plot():
+    sys.path.insert(0, str(FORMATION))
+    try:
+        return module("representations", FORMATION / "plot_labeled_representation_cases_3d.py")
+    finally:
+        sys.path.remove(str(FORMATION))
+
+
 def check_plotting(panels):
-    import matplotlib  # noqa: F401
+    panels = set(panels) - {"1b", "4a"}
+    if not panels:
+        return
+    require_modules("matplotlib", "numpy", "PIL")
+    if panels & {"3c", "4b", "4c", "4d", "5a", "5d", "5e"}:
+        require_modules("pandas")
+    if panels & {"3d", "3e"}:
+        require_modules("pymupdf")
     if "2a" in panels:
+        require_modules("fontTools")
         module("fig02_run", HERE / "fig02-composition/plot_run.py").check_plotting()
+    if "5c" in panels:
+        representation_plot().check_fonts()
 
 
 def script(path, *args):
@@ -79,14 +97,10 @@ def draw(panel, data, output):
     elif panel == "5b":
         module("symbols", FORMATION / "plot_whole_output_symbol_probability.py").render(data, output)
     elif panel == "5c":
-        sys.path.insert(0, str(FORMATION))
-        try:
-            plot = module("representations", FORMATION / "plot_labeled_representation_cases_3d.py")
-            coords = plot.coordinates(output, vector_file=data / "visual-vectors.npz",
-                                      manifest_file=data / "visual-manifest.json")
-            plot.render(*coords, output=output)
-        finally:
-            sys.path.remove(str(FORMATION))
+        plot = representation_plot()
+        coords = plot.coordinates(output, vector_file=data / "visual-vectors.npz",
+                                  manifest_file=data / "visual-manifest.json")
+        plot.render(*coords, output=output)
     elif panel in ("5d", "5e"):
         plot = module("posttraining_" + panel, FORMATION / "plot_posttraining_pairs.py")
         if panel == "5d":

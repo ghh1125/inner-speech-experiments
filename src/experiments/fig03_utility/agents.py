@@ -72,6 +72,8 @@ def hiddenbench(ctx):
                     results.append(
                         dict(
                             model=model_id,
+                            model_alias=model,
+                            model_name=ctx.name(model),
                             dataset="HiddenBench",
                             agents=n,
                             condition=arm,

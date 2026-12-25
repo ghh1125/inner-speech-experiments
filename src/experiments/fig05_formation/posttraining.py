@@ -9,10 +9,12 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 
-from src.experiments.core import PROMPT, atomic, dump, lines, module, read, require, rows, sha, table
+from src.experiments.core import (
+    PROMPT, atomic, dump, lines, module, read, require, require_modules, rows, sha, table,
+)
 from .formation import EXP
 from src.data.inputs import long_texts, xlsum
-from src.experiments.native import check_hashes, check_model, cuda, files, launch
+from src.experiments.native import check_hashes, check_model, cuda, files, gpu_env, launch
 
 STUDY = EXP / "semantic-ability-inner-speech/measured"
 NEWS = EXP / "pawsx-neutral-news"
@@ -96,8 +98,26 @@ def expand(prep):
     return xfile.read_text(encoding="utf-8"), data
 
 
+def check_host_memory():
+    """Mirror the measured worker's load-time guard before preparing either cohort."""
+    path = Path("/proc/meminfo")
+    require(path.is_file(), "Panels 5d and 5e need a Linux GPU host with /proc/meminfo")
+    available = next(
+        (int(line.split()[1]) for line in path.read_text().splitlines() if line.startswith("MemAvailable:")),
+        None,
+    )
+    require(available is not None, "Cannot read MemAvailable from /proc/meminfo")
+    require(
+        available >= 64 * 1024**2,
+        f"Need 64 GiB of available host RAM, found {available / 1024**2:.1f} GiB",
+    )
+
+
 def prepare(ctx, panel):
     require(not ctx.limit, f"{panel} requires the full paired cohort. Omit --limit.")
+    require_modules("pyarrow", "torch", "vllm", "transformers", "tokenizers")
+    check_host_memory()
+    cuda(ctx, free_fraction=0.62 if panel == "5d" else 0.52 + 0.025)
     if panel == "5d":
         data = news(ctx)
         title = "1,500 paired news articles × 10 checkpoints"
@@ -109,7 +129,6 @@ def prepare(ctx, panel):
     files([m / name for m in dirs for name in ("config.json", "tokenizer.json")])
     for path in dirs:
         check_model(path)
-    cuda(ctx)
     import vllm  # noqa: F401
 
     def run():
@@ -123,7 +142,7 @@ def prepare(ctx, panel):
                 models,
                 action,
                 key,
-                extra={"VLLM_WORKER_MULTIPROC_METHOD": "spawn", "FIG5G_FAST": "1"},
+                extra={**gpu_env(), "VLLM_WORKER_MULTIPROC_METHOD": "spawn", "FIG5G_FAST": "1"},
             )
 
         if panel == "5d":

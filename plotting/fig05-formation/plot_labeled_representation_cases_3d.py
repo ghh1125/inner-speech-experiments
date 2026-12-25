@@ -38,9 +38,30 @@ def common_view():
     return np.stack((right, up)), sight
 
 
+def emoji_font():
+    path = os.getenv("FIGURE_EMOJI_FONT", "/System/Library/Fonts/Apple Color Emoji.ttc")
+    size = os.getenv("FIGURE_EMOJI_SIZE", "109" if "NotoColorEmoji" in path else "160")
+    try:
+        return ImageFont.truetype(path, int(size))
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"Cannot open {path} at size {size}. Set FIGURE_EMOJI_FONT and FIGURE_EMOJI_SIZE.") from exc
+
+
+def check_fonts():
+    from matplotlib.ft2font import FT2Font
+
+    try:
+        font = FT2Font(CHINESE.get_file())
+        if not font.get_char_index(ord("中")):
+            raise ValueError("No Chinese glyphs")
+    except (OSError, RuntimeError, ValueError) as exc:
+        raise ValueError(f"Set FIGURE_CJK_FONT to a Chinese font. Cannot use {CHINESE.get_file()}.") from exc
+    emoji_font()
+
+
 @lru_cache(maxsize=8)
 def emoji_image(glyph):
-    font = ImageFont.truetype(os.getenv("FIGURE_EMOJI_FONT", "/System/Library/Fonts/Apple Color Emoji.ttc"), int(os.getenv("FIGURE_EMOJI_SIZE", "160")))
+    font = emoji_font()
     im = Image.new("RGBA", (195, 195))
     ImageDraw.Draw(im).text((8, 8), glyph, font=font, embedded_color=True)
     return np.asarray(im.crop(im.getbbox()).resize((96, 96), Image.Resampling.LANCZOS))

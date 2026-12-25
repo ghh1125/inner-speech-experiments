@@ -143,7 +143,6 @@ def main():
     out=root/'runs'/('stage-b-smoke' if args.smoke else args.mode);out.mkdir(exist_ok=True)
     lock=(out/'.train.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
     if (out/'complete.json').exists():raise RuntimeError('Already complete')
-    if torch.cuda.device_count()!=1:raise RuntimeError('Exactly one visible GPU required')
     torch.cuda.set_device(0);torch.set_num_threads(4);torch.set_float32_matmul_precision('high')
     signal.signal(signal.SIGTERM,stop);signal.signal(signal.SIGINT,stop)
     start=time.monotonic();random.seed(42);np.random.seed(42);torch.manual_seed(42)

@@ -75,6 +75,19 @@ def sources(ctx):
     }
 
 
+def check_inputs(ctx):
+    """Catch missing or partial downloads before parsing multi-GB datasets."""
+    selected = sources(ctx)
+    try:
+        files([ctx.raw / name for name in selected])
+        for name, spec in selected.items():
+            if spec.get("size"):
+                path = ctx.raw / name
+                require(path.stat().st_size == spec["size"], f"Unexpected file size for {path}")
+    except Stop as exc:
+        raise Stop(f"{exc}. Check the download directory and the --prepare step for this selection.") from exc
+
+
 def verify(path, spec):
     files([path])
     message = f"Unexpected release or incomplete file: {path}. Check its source and checksum before retrying."
